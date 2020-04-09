@@ -1,0 +1,1 @@
+[Best Practices](https://github.com/techameed/reactthervu/wiki/Best-practices)
