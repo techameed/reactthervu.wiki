@@ -13,7 +13,7 @@
 
             1.2. parameter is provided
                  possibilities:
-                    1.2.1. Parameter contains alphanumberic values
+                    1.2.1. Parameter contains alphanumeric values
                             Jobs to be done:
                                 * Show alert message " parameter should not contain alphanumeric values "
                                 * Clear the input field
