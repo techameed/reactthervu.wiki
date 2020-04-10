@@ -20,4 +20,5 @@ EVENTS & POSSIBILITIES:
 	- There will an arrow point near MasterData(<)
 	- When the respective arrow is clicked it should display the inner menus in drop-down 
 	- And the arrow should be changed to (V) position
-	- When Logout menu is clicked by user, the user will be exit from the thervu application.
+	- When Logout menu is clicked by user, the user will be exit from the thervu application
+        - Respective menus should be highlighted to show difference between selected and non-selected menus.
