@@ -21,4 +21,5 @@ EVENTS & POSSIBILITIES:
 	- When the respective arrow is clicked it should display the inner menus in drop-down 
 	- And the arrow should be changed to (V) position
 	- When Logout menu is clicked by user, the user will be exit from the thervu application
-    - Respective menus should be highlighted to show difference between selected and non-selected menus.
+    - Respective menus should be highlighted to show difference between selected and non-selected menus
+	- When hamburger icon is clicked from the header the Left-Side-Panel will move inside right to left and only the Icons are viewed.
