@@ -19,5 +19,5 @@ EVENTS & POSSIBILITIES:
 	- To route to the respective pages which will render in the Right-Side-Panel(RSP)
 	- There will an arrow point near MasterData(<)
 	- When the respective arrow is clicked it should display the inner menus in drop-down 
-	- And the arrow is changed to (V) position
-	- When Logout menu is clicked by user, the user will be exit from the thervu application
+	- And the arrow should be changed to (V) position
+	- When Logout menu is clicked by user, the user will be exit from the thervu application.
