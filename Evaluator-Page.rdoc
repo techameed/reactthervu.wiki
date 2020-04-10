@@ -1,4 +1,4 @@
-* Problem statement: 
+* Problem statement:
 * To add the evaluator with selective course and subcourse by the admin.
 
 * Jobs to be done:
