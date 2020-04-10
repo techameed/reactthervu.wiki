@@ -1,8 +1,9 @@
-**Problem Statement**: To add, remove and edit a parameter
+# **Problem Statement**: To add, remove and edit a parameter
 
-**Event**: onSelectButton()
+## Event: onSelectButton()
 
-Possibilities:
+### Possibilities:
+
     1. Selected button is add.
 
         possibilities:
