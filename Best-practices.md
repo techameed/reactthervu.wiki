@@ -18,3 +18,10 @@
 * Each functions can reach maximum 15 lines, if exceeded split it
 * Dont use arrow functions everywhere, use it only for callback, js functions
 * Use prop types
+
+# References
+* [Thinking in react](https://reactjs.org/docs/thinking-in-react.html)
+* [Reconcilation](https://reactjs.org/docs/reconciliation.html)
+* [Unneeded State](https://reactkungfu.com/2015/09/common-react-dot-js-mistakes-unneeded-state/)
+* [Functional Revolution](https://web.archive.org/web/20171020192305/http://blog.reactandbethankful.com/posts/2015/09/15/understanding-the-functional-revolution/)
+* [Design principles](https://reactjs.org/docs/design-principles.html)
