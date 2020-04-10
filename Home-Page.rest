@@ -1,0 +1,22 @@
+Problem statement : 
+    To create the header
+
+Jobs to be done :
+    * create a component which named as header,which return a jsx ,
+    * Inside the return scope create one wrapper header div element, 
+    * create another div element for having thervu(assignment) logo in left side of header wrapper,for logo we will use 
+      cdn or material ui icons.
+    * Next to the logo div create another div for project name (THERVU) it should display in same line.
+    * Next to the project name div element create another div element for hamburger icon, for hamburger icon we will use 
+      cdn or material ui icons also it should display in same line.
+    * create another div element for display the current logged on user name it should be in right side of header wrapper 
+      and in same line.
+
+Possibilities:
+    Compress header:
+        when hamburger icon is clicked, right side of hamburger will translate to left, it should overlay the project name 
+        so in header we will see in left side ( thervu logo, hamburger icon ) and right side ( logged on username )
+    Expand header:
+	when hamburger icon is clicked, right side of hamburger will translate to right, it should underlay the project 
+        name so in header we will see  left side ( thervu logo, project name ,hamburger icon ) and right side ( logged on 
+        username ).
