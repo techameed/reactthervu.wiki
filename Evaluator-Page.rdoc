@@ -1,14 +1,14 @@
-* Problem statement:
+ Problem statement:
 * To add the evaluator with selective course and subcourse by the admin.
 
-* Jobs to be done:
+ Jobs to be done:
 * Should display a text box in which evaluator name is to be entered.
 * Checkbox should be displayed for selecting course,and dropdown fo selecting subcourse.     
 * Add button should be displayed to add evaluator with course and subcourse
 * After onclick on add button the grid with evaluator name and course should be displayed.
 * The grid has to perform actions like delete and edit the row.
 
-*Events and Possibilities: 
+ Events and Possibilities: 
 * Displays evaluator name in the text box if name is not entered.
 * on click on check box selects particular course.
 * The dropdown in select course performs the sub courses of the particular course.
