@@ -1,1 +1,2 @@
-[Best Practices](https://github.com/techameed/reactthervu/wiki/Best-practices)
+* [Best Practices](https://github.com/techameed/reactthervu/wiki/Best-practices)
+* [Base Setup](https://github.com/techameed/reactthervu/wiki/Base-setup)
