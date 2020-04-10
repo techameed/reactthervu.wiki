@@ -2,7 +2,7 @@
 
 **Event**: onSelectButton()
 
-**Possibilities**:
+Possibilities:
     1. Selected button is add.
 
         possibilities:
