@@ -14,8 +14,8 @@ Jobs To Be Done:
 Implementation Plan:
 
 	To create a dynamic left side panel 
-		Folder Name -  common
-			   -  LeftSidePanel.Component.js  file should be maintained in the common folder as a function component
+		Folder Name -  menu
+			   -  LeftSidePanel.Component.js  file should be maintained in the menu folder as a function component
 			   -  const items -> To maintain my menus as an array of  objects in respective class file(App.js) as a state
 			   -  Access my state properties by props keyword in   LeftSidePanel.Component.js function component
 			   -  function leftSidePanel() {
