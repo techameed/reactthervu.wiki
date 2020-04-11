@@ -11,11 +11,11 @@
 ## Possibilities :
     1. Compress project name : 
            - when hamburger icon is clicked, right side of hamburger will translate to left, it 
-             should overlay the project name so in we will see in left side of header (thervu logo,
+             should overlay the project name so we will see in left side of header (thervu logo,
              hamburger icon) and right side (logged in username).
     2. Expand project name : 
            - when hamburger icon is clicked, right side of hamburger will translate to right, it
-             should underlay the project name so in we will see left side of header (thervu logo, 
+             should underlay the project name so we will see in left side of header (thervu logo, 
              project name, hamburger icon) and right side (logged in username).
     3. Displaying the user name dynamically :
            - Getting the username via props it may give admin,trainee,evaluator name as of now
