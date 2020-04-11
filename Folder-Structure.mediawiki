@@ -1,18 +1,18 @@
 Folder Structure :
-    src -|
-         |_ app related files
-         |
-         |_ module related folder -|
-                                   |_ module.container.js
-                                   |_ module.component.js
-                                   |_ module.css
-                                   |_ module.utility.js
-                                   |_ module.reducer.js
-                                   |_ module.action.js
-                                   |_ tests folder -|
-                                                    |_ test files
-                                                    |_ configuration folder -|
-                                                                             |_ data files and configuration files
-         |_ controls folder - all controls related files like input, button
+ src -|
+      |_ app related files
+      |
+      |_ module related folder -|
+                                |_ module.container.js
+                                |_ module.component.js
+                                |_ module.css
+                                |_ module.utility.js
+                                |_ module.reducer.js
+                                |_ module.action.js
+                                |_ tests folder -|
+                                                 |_ test files
+                                                 |_ configuration folder -|
+                                                                          |_ data files and configuration files
+      |_ controls folder - all controls related files like input, button
 
 
