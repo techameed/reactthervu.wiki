@@ -9,6 +9,7 @@
    * Table component to set the parameters in the grid
    
 ## Possibilities :
+
 Event : onSelectButton()
 Possibilities:
 
@@ -113,36 +114,14 @@ Possibilities:
   render() {
     return (
       <div>
-        <Form handleFormSubmit={ this.handleAdd }/>
-        <Table values={ this.state.values }/>
+        <Form {pass the props}/>
+        <Table values={ pass the props }/>
       </div>
     );
   }
 }
 export default EvaluationParameter;
-	
-	
-./Form.js
-
-// import the required dependencies for this component
-import React, { Component } from 'react';
-
-class Form extends React.Component {
-// render the Form
-  render() {
-    return (
-      <div>
-        <form {this.props.handleAdd}>
-          <input type="text" value={this.props.parameter} />
-          <button type="submit" value="Add">Add</button>
-        </form>
-      </div>
-    );
-  }
-}
-export default Form;		
-
-					
+		
 ./Table.js
 		
 	//  import required dependencies  
@@ -168,6 +147,27 @@ export default Form;
   }
 }
 export default Table;
+
+
+./Form.js
+
+// import the required dependencies for this component
+import React, { Component } from 'react';
+
+class Form extends React.Component {
+// render the Form
+  render() {
+    return (
+      <div>
+        <form {this.props.handleAdd}>
+          <input type="text" value={this.props.parameter} />
+          <button type="submit" value="Add">Add</button>
+        </form>
+      </div>
+    );
+  }
+}
+export default Form;		
 				
 				
 				
