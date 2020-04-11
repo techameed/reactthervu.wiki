@@ -15,7 +15,8 @@ Implementation Plan:
 
 	To create a dynamic left side panel 
 		Folder Name -  menu
-			   -  LeftSidePanel.Component.js  file should be maintained in the common folder as a function component
+			   -  LeftSidePanel.Component.js  file should be maintained in the common folder as a function component 
+			   -  LeftSidePanel.Component.css to maintain styles for the left side menus
 			   -  const menus -> To maintain my menus as an array of  objects in respective class file(App.js) as a state
 			   -  Access my state properties by props keyword in   LeftSidePanel.Component.js function component
 			   -  function leftSidePanel() {
