@@ -7,9 +7,9 @@
 
 **Jobs To Be Done:**
 
-	- To create a dynamic left side panel 
-	- It should have collapsible and non collapsible menus in it
-	- Each menus should perform an action
+	* To create a dynamic left side panel 
+* 	It should have collapsible and non collapsible menus in it
+* 	Each menus should perform an action
 
 **Possibilities:**
 	
