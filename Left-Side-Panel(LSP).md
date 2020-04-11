@@ -38,7 +38,7 @@ Possibilities:
 	- Menus in the left panel will perform an action according to functionalities
 	- But logout menu will help to exit from the application
 	- Other than the menus if we click the empty space it will not change anything in page
-	- If admin login to the application, all the menus will be displayed
+	- If admin login to the application, all the menus will be displayed as their left panel 
 	- If evaluator logins,they can only view the evaluate and logout as their left panel
 	- If trainee logins,they can only view the view evaluation and logout as their left panel
 	
