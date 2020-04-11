@@ -105,15 +105,11 @@ Possibilities:
        }
 
         handleAdd = (event) => {
-	
 		//will get the parameter from user
-		
 		//store the entered parameter to a variable 
 		 let values = [ this.state.values];
-		
 		// Push the stored parameter to the table   
         }
-  
   render() {
     return (
       <div>
@@ -123,11 +119,11 @@ Possibilities:
     );
   }
 }
-
 export default EvaluationParameter;
 	
 	
 ./Form.js
+
 // import the required dependencies for this component
 import React, { Component } from 'react';
 
@@ -145,6 +141,7 @@ class Form extends React.Component {
   }
 }
 export default Form;		
+
 					
 ./Table.js
 		
