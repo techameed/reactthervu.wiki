@@ -1,17 +1,17 @@
-Problem Statement:
+**Problem Statement:**
 	
 	Create a left panel it should be static for all other pages in thervu application 
            	            - Master data must be collapsible and others are non collapsible menus
            	            - Master data has a inner icons or images
           	            - Inner images should not have any icons or images 
 
-Jobs To Be Done:
+**Jobs To Be Done:**
 
 	- To create a dynamic left side panel 
 	- It should have collapsible and non collapsible menus in it
 	- Each menus should perform an action
 
-Possibilities:
+**Possibilities:**
 	
 	- On clicking the hamburger menu ( left side panel ) should move right to left
 	- After left side panel is moved it should be display only the icons
@@ -23,7 +23,7 @@ Possibilities:
 	- If trainee logins,they can only view the view evaluation and logout as their left panel
 	
 
-Implementation Plan:
+**Implementation Plan:**
 
 	To create a dynamic left side panel 
 		Folder Name -  menu
