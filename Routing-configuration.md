@@ -27,8 +27,8 @@
               1. Wrap App with Browser Router from react-router-dom
               2. Define routes 
               3. If random path is given, '404 NOT FOUND' message should come
-   3. Accessing allowed Path
-          Jobs to Done:
+    3. Accessing allowed Path
+           Jobs to Done:
               1. Get Path
               2. Validate path based on role
               3. If path is for role, render corresponding component
