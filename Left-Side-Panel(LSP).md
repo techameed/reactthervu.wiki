@@ -25,7 +25,7 @@
 
 **Implementation Plan:**
 
-### _To create a dynamic left side panel_ 
+1. _To create a dynamic left side panel_ 
 **Folder Name** -  menu
 * LeftSidePanel.Component.js  file should be maintained in the common folder as a function component 
 * LeftSidePanel.Component.css to maintain styles for the left side menus
@@ -35,7 +35,7 @@
   return (
 	JSX Code
   )}  
-### _It should have collapsible and non collapsible menus in it_
+2. _It should have collapsible and non collapsible menus in it_
 * Master data menu is collapsible to show the inner menus
 * Other four menus are non-collapsible 
 * These things are also will maintain in the  LeftSidePanel.Component.js file
