@@ -5,11 +5,11 @@
 2. Validate path based on user role
 ### Possibilities
 1. Accessing Denied Path
-       Jobs to Done:
+        1. Jobs to Done:
            1. Get Path
            2. Validate path based on role
            3. If path is not for role, Redirect to previous page
-       Implementation:
+        Implementation:
           1. Wrap App with Browser Router from react-router-dom
           2. Define protected routes 
           3. Create validate.js to validate routes
