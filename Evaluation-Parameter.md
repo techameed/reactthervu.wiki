@@ -60,7 +60,6 @@ Possibilities:
         2.2. More than one parameter in the grid
                 Jobs to be done:
                     * remove the parameter from the grid
-       
 
 3. selected button is edit. 
 
@@ -98,14 +97,12 @@ Possibilities:
 	class EvaluationParameter extends Component {
 		constructor() {
 		super();
-
        // initialize the state 
        this.state = {
           parameter: '', //it receives the parameter
 	  values: []  // array,that have existing parameters
        }
-
-        handleAdd = (event) => {
+       handleAdd = (event) => {
 		//will get the parameter from user
 		//store the entered parameter to a variable 
 		 let values = [ this.state.values];
@@ -121,10 +118,11 @@ Possibilities:
   }
 }
 export default EvaluationParameter;
-		
+	
+	
 ./Table.js
 		
-	//  import required dependencies  
+        //  import required dependencies  
 	import React, { Component } from 'react';
     
 	// create class based component
@@ -132,7 +130,7 @@ export default EvaluationParameter;
 	
 	// render the table
 	render() {
-    const parameters = this.props.parameters;
+       const parameters = this.props.parameters;
     return (
 	//Evaluation parameter grid with headers
       <div>
@@ -150,7 +148,6 @@ export default Table;
 
 
 ./Form.js
-
 // import the required dependencies for this component
 import React, { Component } from 'react';
 
