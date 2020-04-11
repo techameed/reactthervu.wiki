@@ -7,7 +7,7 @@
     - Display the logo content on left side of wrapper.
     - Display a project name content next to logo.
     - Display a hamburger icon content next to project name.    
-   -  Display a current logged in user name in right side of wrapper. 
+    - Display a current logged in user name in right side of wrapper. 
 ## Possibilities :
     1. Compress project name : 
            - when hamburger icon is clicked, right side of hamburger will translate to left, it should overlay the project 
