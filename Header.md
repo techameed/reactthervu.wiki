@@ -16,7 +16,8 @@
                - create a array name it as sideDrawerClassName and initialize it 
                  with side-drawer.
                - create a array name it as navBarClassName and initialize it with nav-bar.
-               - Give the class name of side drawer and nav bar dynamically using array.       
+               - Give the class name of side drawer and nav bar dynamically using 
+                 sideDrawerClassName array.       
     2. Compress side drawer : 
            Jobs to be done :
                - Get the props.isCloseSideDrawer for compress the side drawer and expand 
@@ -50,8 +51,9 @@
         give css class name of header it contains height 15% of the thervu page and
         100% of width.
 ### create the wrapper for side drawer :
-        create a div element for side drawer wrapper and give css class name of side-drawer
-        which initially expanded so give width of 15% of header and horizontal translate 0.
+        create a div element for side drawer wrapper and class name for side drawer will 
+        come dynamically (sideDrawerClassName variable) but initially onload expanded so 
+        its side-drawer contains width 15% of header and horizontal translate 0.
         
         create the logo content :
             Inside the wrapper create a div element for thervu logo make it as left of 
@@ -62,8 +64,9 @@
             Make some space from logo create div element for project name THERVU and give
             css class name of project-name-content.
 ### create a wrapper for nav bar : 
-        create a div element for nav bar give a css class name of nav-bar which initially 
-        expanded so give width of 84% of header, horizontal translate 0 and border right 1% .
+        create a div element for nav bar class name for nav bar will come dynamically 
+        (nav-bar) but initially onload is compressed so its nav-bar contains width of 84% 
+        of header, horizontal translate 0 and border right 1% .
     
     create a hamburger icon content :
         create a div for hamburger icon, inside that hamburger div use material ui icons or 
