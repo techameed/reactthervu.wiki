@@ -30,8 +30,9 @@
       3. create a wrapper for error handling
       
         * The error handling file is located at app level and the file is named as "error.boundary.js". 
-        * error.boundary.js uses "componentDidCatch(error, info)" 
-          and static method "getDerivedStateFromError(error)" life cycle method to handle errors. 
-          This life cycle method is invoked with an error.
-        * The errors are handled here.
+        * error.boundary.js uses the following lifecycles
+                          3.1 "componentDidCatch(error, info)" 
+                          3.2  static method "getDerivedStateFromError(error)". 
+          
+        
         
