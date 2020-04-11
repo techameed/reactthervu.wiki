@@ -23,8 +23,6 @@ Implementation Plan:
 		                                  JSX Code
 			          )}
 
-export default Sidebar
-
  	   	It should have collapsible and non collapsible menus in it
 			- Master data menu is collapsible to show the inner menus
 			- Other four menus are non-collapsible 
