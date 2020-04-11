@@ -1,8 +1,8 @@
-PROBLEM STATEMENT:
-	# Create a left panel it should be static for all other pages in thervu application 
-            ## Master data must be collapsible and others are non collapsible menus
-            ## Master data has a inner icons or images
-            ## Inner images doesn't have any icons 
+_**PROBLEM STATEMENT:**_
+	* Create a left panel it should be static for all other pages in thervu application 
+           * Master data must be collapsible and others are non collapsible menus
+           * Master data has a inner icons or images
+           * Inner images doesn't have any icons 
 JOBS TO BE DONE:
 
 	- Create a left panel it should be static for all other pages in thervu application
