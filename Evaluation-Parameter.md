@@ -11,6 +11,7 @@
 ## Possibilities :
 
 Event : onSelectButton()
+
 Possibilities:
 
 1. Selected button is add.
@@ -112,7 +113,8 @@ Possibilities:
     return (
       <div>
         <Form {pass the props}/>
-        <Table values={ pass the props }/>
+
+        <Table { pass the props }/>
       </div>
     );
   }
@@ -124,7 +126,6 @@ export default EvaluationParameter;
 		
         //  import required dependencies  
 	import React, { Component } from 'react';
-    
 	// create class based component
 	class Table extends React.Component {
 	
