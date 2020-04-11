@@ -21,7 +21,7 @@
            - Getting the username via props it may give admin,trainee,evaluator name as of now
              three user so three possibilities.
 ## Implementation Plan : 
-    - create a js file for header in common module folder and name it as header.component.js
+    - create a js file for header in header folder and name it as header.component.js
     - create header of type const and initialize the header to function which accepts props as 
       parameter and return jsx.
     - Inside the return scope create a div element it should be like wrapper, all the header 
