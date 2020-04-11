@@ -15,4 +15,4 @@
 * Create a function which accepts props and return jsx.
 * Create a div element in which the textbox and course table should be present next to eachother in evaluator.component.js file.
 * Create another div element for Add button which is to be present under the first div element. 
-* Create another div for the grid in which the evaluator with course/subcourse details present.
+* Create another div for the grid in which the evaluator with course/subcourse details present only after on click on add button.
