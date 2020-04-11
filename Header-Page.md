@@ -2,8 +2,8 @@
     To create a header page it should be static for all the pages in thervu application.
 ## Jobs to be done :
     - create a functional component.
-    - create a wrapper for header, all the header contents must be inside this wrapper and contents 
-      placed next to each other
+    - create a wrapper for header, all the header contents must be inside this wrapper and 
+      contents placed next to each other
     - Display the logo content on left side of wrapper.
     - Display a project name content next to logo.
     - Display a hamburger icon content next to project name.    
@@ -18,19 +18,19 @@
              should underlay the project name so in header we will see  left side (thervu logo, 
              project name, hamburger icon) and right side (logged in username).
     3. Displaying the user name dynamically :
-           - Getting the username via props it may give admin,trainee,evaluator name as of now three
-             user so three possibilities.
+           - Getting the username via props it may give admin,trainee,evaluator name as of now
+             three user so three possibilities.
 ## Implementation Plan : 
     - create a js file for header in common module folder and name it as header.component.js
     - create header of type const and initialize the header to function which accepts props as 
       parameter and return jsx.
-    - Inside the return scope create a div element it should be like wrapper, all the header contents 
-      must be inside this wrapper and its placed in next to each other.
-    - Inside the wrapper create a div element for thervu logo make it as left of header wrapper, inside
-      that logo div use 
-      thervu logo (for that logo use material ui icons or other images).
+    - Inside the return scope create a div element it should be like wrapper, all the header 
+      contents must be inside this wrapper and its placed in next to each other.
+    - Inside the wrapper create a div element for thervu logo make it as left of header wrapper, 
+      inside that logo div use thervu logo (for that logo use material ui icons or other images).
     - Make some space from logo create div element for project name Thervu.
-    - create a div for hamburger icon, inside that hamburger div use material ui icons or image for hamburger. 
+    - create a div for hamburger icon, inside that hamburger div use material ui icons or 
+      image for hamburger. 
     - create a div for current logged in user name make it as right of header wrapper, display 
       the user name by getting via props .
  
