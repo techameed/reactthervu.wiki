@@ -15,9 +15,9 @@ Implementation Plan:
 
 	To create a dynamic left side panel 
 		Folder Name -  common
-			   -  LeftSidePanel.js  file should be maintained in the common folder as a function component
+			   -  LeftSidePanel.Component.js  file should be maintained in the common folder as a function component
 			   -  const items -> To maintain my menus as an array of  objects in respective class file(App.js) as a state
-			   -  Access my state properties by props keyword in  LeftSidePanel.js function component
+			   -  Access my state properties by props keyword in   LeftSidePanel.Component.js function component
 			   -  function leftSidePanel() {
 			          return (
 		                                  JSX Code
@@ -26,7 +26,7 @@ Implementation Plan:
  	   	It should have collapsible and non collapsible menus in it
 			- Master data menu is collapsible to show the inner menus
 			- Other four menus are non-collapsible 
-			- These things are also will maintain in the LeftSidePanel.js file
+			- These things are also will maintain in the  LeftSidePanel.Component.js file
 
 Possibilities:
 	
