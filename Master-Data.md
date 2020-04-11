@@ -1,5 +1,3 @@
 * [Evaluation Parameter](https://github.com/techameed/reactthervu/wiki/Evaluation-Parameter)
-* [route config](https://github.com/techameed/reactthervu/wiki/Routing-configuration)
 * [Evaluator page](https://github.com/techameed/reactthervu/wiki/Evaluator-Page)
-* [Axios and Error handling](https://github.com/techameed/reactthervu/wiki/Axios-and-Error-handling)
 * [course page](https://github.com/techameed/reactthervu/wiki/Course-Page)
