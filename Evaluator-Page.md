@@ -1,18 +1,79 @@
-### Problem statement: 
-* To add the evaluator with selective course and subcouse by the admin.
+## Problem Statement: 
+To add the evaluator with selective course and subcouse by the admin.
 
-### Jobs to be done: 
-* A text box is to be dislayed by default to enter evaluator name.
-* Course table with checkbox should be created for selecting course and dropdown for selecting subcourse.
-* Add button has to be created for adding evaluator with course/subcourse which has to be displayed like a grid with edit and delete icons.
+## Jobs to be done:
+1.Create a container Evaluator.js which uses to manage state and handle events. 
+1.Create a child component in which a text box is to be dislayed by default to enter evaluator name ,the component handle parameters from the input field .
+2.Create another child component in which Course table with checkbox should be created for selecting course and dropdown for selecting subcourse.
+3.Add button has to be created for adding evaluator with course/subcourse
+which has to be displayed like a grid with edit and delete icons.
 
-### Possibilities:
-* If the user clicks the add button without entering evaluator name and course a popup should be displayed that 'please enter the evaluator name or please enter course'.
+## Possibilities:
+1.No parameters are provided in the input box by default.(user has to enter the evaluator name).
+1.1 Parameter contains alphanumeric values anad uppercase values.
+2.If the user clicks the add button without entering evaluator name and course a popup should be displayed that 'please enter the evaluator name or please enter course'.
+3.Only after the user enters the another evaluator the grid row will add anothe row.
 
 
-### Implementation:
-* Create a js file for evaluator in module and name it as evaluator.component.js
-* Create a function which accepts props and return jsx.
-* Create a div element in which the textbox and course table should be present next to eachother in evaluator.component.js file.
-* Create another div element for Add button which is to be present under the first div element. 
-* Create another div for the grid in which the evaluator with course/subcourse details present only after on click on add button.
+## Implementation:
+	//import React, { Component } from 'react';
+1.import required dependencies.
+2.Create a class based component
+	//import Table from './Table';
+	//import classes from 'Evaluator.css';
+2.2 The class evaluator extends Component
+2.2.1 Add a constructor() to this class
+3. Initialize the state which receives the evaluators from exixting evaluators.
+Validation.
+4.Create a const validator to validate the pattern to alphanumeric value
+4.1 The entered parameter should match with validator.
+4.2 else {
+	//evaluator in invalid.
+5.Create a div element for table select course with checkbox with const course.
+5.1 Create render() to render the table to DOM.
+6. Create add button, highlight add button.
+6.1 AddButton = (event) =>
+ To validate the evaluator from user and to store evaluator to the table.
+} export default evaluator;
+7. 	./Table.js
+	//import required dependencies
+	//import React, { Component } from 'react';
+7.1 class Grid extends React.Component {
+7.2 render the grid into DOM render() {
+7.3	//const evaluator = this.props.evaluator
+ 	//const course = this.props.course;
+7.4 Return course grid with headers
+7.5 Create a div element for the grid
+	<div>
+	    <table>
+		<tr>
+		    <th>evaluator name</th>
+		    <th>course/subcourse</th> 	 
+		    <th>Actioins</th>
+		 </tr>  	
+	     </table>
+	</div>
+7.6 export default Table;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
