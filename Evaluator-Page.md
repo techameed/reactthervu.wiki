@@ -19,7 +19,7 @@ To add the evaluator with selective course and subcouse by the admin.
 
 
 * **  Implementation:
-* 1. 	//import React, { Component } from 'react';
+* 1. 	   //import React, { Component } from 'react';
 * 1. import required dependencies.
 * 1. Create a class based component.
 *  	//import Table from './Table';
