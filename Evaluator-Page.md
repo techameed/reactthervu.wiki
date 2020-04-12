@@ -19,44 +19,44 @@ To add the evaluator with selective course and subcouse by the admin.
 
 
 ## Implementation:
-	//import React, { Component } from 'react';
-1.import required dependencies.
-2.Create a class based component
-	//import Table from './Table';
-	//import classes from 'Evaluator.css';
-2.2 The class evaluator extends Component
-2.2.1 Add a constructor() to this class
-3. Initialize the state which receives the evaluators from exixting evaluators.
-Validation.
-4.Create a const validator to validate the pattern to alphanumeric value
-4.1 The entered parameter should match with validator.
-4.2 else {
-	//evaluator in invalid.
-5.Create a div element for table select course with checkbox with const course.
-5.1 Create render() to render the table to DOM.
-6. Create add button, highlight add button.
-6.1 AddButton = (event) =>
- To validate the evaluator from user and to store evaluator to the table.
-} export default evaluator;
-7. 	./Table.js
-	//import required dependencies
-	//import React, { Component } from 'react';
-7.1 class Grid extends React.Component {
-7.2 render the grid into DOM render() {
-7.3	//const evaluator = this.props.evaluator
- 	//const course = this.props.course;
-7.4 Return course grid with headers
-7.5 Create a div element for the grid
-	<div>
-	    <table>
-		<tr>
-		    <th>evaluator name</th>
-		    <th>course/subcourse</th> 	 
-		    <th>Actioins</th>
-		 </tr>  	
-	     </table>
-	</div>
-7.6 export default Table;
+1. 	//import React, { Component } from 'react';
+1. import required dependencies.
+1. Create a class based component.
+ 	//import Table from './Table';
+ 	//import classes from 'Evaluator.css';
+1.  The class evaluator extends Component
+1.  Add a constructor() to this class
+1.  Initialize the state which receives the evaluators from exixting evaluators.
+    Validation.
+1.  Create a const validator to validate the pattern to alphanumeric value
+1.  The entered parameter should match with validator.
+1.  else {
+ 	//evaluator in invalid.
+1.  Create a div element for table select course with checkbox with const course.
+1.  Create render() to render the table to DOM.
+1.  Create add button, highlight add button.
+1.  AddButton = (event) =>
+    To validate the evaluator from user and to store evaluator to the table.
+    } export default evaluator;
+1.  	./Table.js
+ 	//import required dependencies
+ 	//import React, { Component } from 'react';
+1.  class Grid extends React.Component {
+1.  render the grid into DOM render() {
+1. 	//const evaluator = this.props.evaluator
+  	//const course = this.props.course;
+1.  Return course grid with headers
+1.  Create a div element for the grid
+ 	<div>
+ 	    <table>
+ 		<tr>
+ 		    <th>evaluator name</th>
+ 		    <th>course/subcourse</th> 	 
+ 		    <th>Actioins</th>
+ 		 </tr>  	
+ 	     </table>
+ 	</div>
+1.  export default Table;
 
 
 
