@@ -1,1 +1,0 @@
-[Course Page](https://github.com/techameed/reactthervu/wiki/Course-Page)
