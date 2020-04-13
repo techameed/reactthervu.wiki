@@ -10,7 +10,7 @@
           * create the logo content on left side of side drawer wrapper.
           * create a project name content next to the logo.
     - create a wrapper for nav bar it contains hamburger, current logged in user name.
-          * create a hamburger icon content next to project name.    
+          * create a hamburger icon content next to project name.   
           * create a current logged in username content in right side of nav bar wrapper. 
 ## Possibilities :
     1. should able to expand side drawer and compress the nav bar.
@@ -65,8 +65,12 @@
         navBarClassName array.
  
     create a hamburger icon content :
-        create a div for hamburger icon, inside that hamburger div use material ui icons or 
-        image for hamburger.    
+        - create a div for hamburger icon, inside that hamburger div use material ui icons or 
+          image for hamburger.
+        - get function props.onChangeSideDrawerHandler and set as reference for onClick 
+          attribute of hamburger, onChangeSideDrawerHandler is the responsible to change 
+          isCloseSideDrawer variable to true or false. Simply inside of function like this
+          isCloseSideDrawer = !isCloseSideDrawer.    
     create a username content :
         create a div for current logged in user name make it as right of nav bar wrapper,
         display the user name by getting via props .
