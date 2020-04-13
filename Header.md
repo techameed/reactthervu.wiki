@@ -11,7 +11,7 @@
           * create a project name content next to the logo.
     - create a wrapper for nav bar it contains hamburger, current logged in user name.
           * create a hamburger icon content next to project name.    
-          * create a current logged in username in right side of wrapper. 
+          * create a current logged in username content in right side of nav bar wrapper. 
 ## Possibilities :
     1. Expand side drawer and compress the nav bar.
     2. Compress side drawer and expand the nav bar.      
@@ -25,23 +25,24 @@
         create header of type const and initialize the header to function which accepts
         props as parameter and return jsx.
 ### create an array : 
-        - create an array name it as sideDrawerClassName for giving css class names
-          dynamically, initially side drawer is extended so make a first value of array
-          as side-drawer.side-drawer class contains width 15% of header and 
+        - create an array name it as sideDrawerClassName for giving side drawer css class
+          names dynamically, initially side drawer is extended so make a first value of 
+          array as side-drawer.side-drawer class contains width 15% of header and 
           horizontal translate 0.
-        - create an array name it as navBarClassName for giving css class names 
+        - create an array name it as navBarClassName for giving nav bar css class names 
           dynamically, initially nav bar is compressed so make a first value of array
           as nav-bar.nav-bar class contains width 84% of header, 1% of border right
           and horizontal translate 0.
 ### push a value to an array conditionally : 
-        - check if the props.isCloseSideDrawer is true the push a values to 
-          sideDrawerClassName and navBarClassName.
+        - Get the props.isCloseSideDrawer and check if it's true then push a values to 
+          sideDrawerClassName and navBarClassName arrays.
               * push the value to an sideDrawerClassName array like close.close css 
                 class contains decrease the horizontal translate for side drawer 
-                which means overriding translate property.
+                which means overriding translate property of side-drawer class.
               * push the value to an navBarClassName array like open.open css class 
                 contains decrease the horizontal translate, increasing width for 
-                nav bar which means overriding translate and width property.
+                nav bar which means overriding translate and width property
+                of nav-bar class.
 ### create a wrapper for header :
         Inside the return scope create a div element it should be like wrapper, all the 
         header contents must be inside this wrapper and its placed in next to each other
