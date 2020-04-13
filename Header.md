@@ -73,5 +73,9 @@
           using setstate method change property isCloseSideDrawer to 
           negotiation of isCloseSideDrawer.    
     create a username content :
-        create a div for current logged in user name make it as right of nav bar wrapper,
-        display the user name by getting via props .
+        - create a div for current logged in user name make it as right of nav bar wrapper.
+        - display the user name by getting props.userName that props current logged in user
+          name is given by backend when authentication call goes to backend we will receive 
+          an object which contains user details, authenticated session id and role so will 
+          store that data in local storage for every api call its needed so from that object
+          username will be show to nav bar current logged in user name.   
