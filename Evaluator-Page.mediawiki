@@ -1,5 +1,5 @@
 ## Problem Statement: 
-To add the evaluator with selective course and subcouse by the admin.
+To add the evaluator with  subcouse by the admin.
 
 ## Jobs to be done:
 1.  Create a container Evaluator.js which uses to manage state and handle events. 
@@ -19,26 +19,119 @@ To add the evaluator with selective course and subcouse by the admin.
 
 
 ## Implementation:
-      ./Evaluator.js
+    ./Evaluator.js
            import required dependencies from the component
       	   //import React, { Component } from 'react';    
-      Create a class based component.
+    Create a class based component.
     	  //import Table from './Table';
           //import Form from './Form';
    	  //import classes from 'Evaluator.css';
+    Create a class based component
+    class Evaluator extends Component {
+          constructor() { 
+    Initialize the state which receives the evaluators from 
+    exixting evaluators.
+           this.state = {
+              evaluator:'',
+    It receives the evaluator.
+    create a array that has existing evaluator names
+           existingEvaluator: [];
+    If error occurs it stores in 
+           errors: {}
+    };
+    
+    Validation.
+           let validation = () => {
+    Create a const patternValidation to validate upper and 
+    lowercase, and alphanumeric values.
+           const patternValidation = '';
+    If entered evaluator name matches with patternValidation.
+            if(validation accepts evaluator) {
+    display message"Given evaluator is invalid"
+            } else {
+            evaluator is valid,highlights add button
+            }
+         } 
+    Create a div element for table to select course with checkbox 
+    with const course.
+             <div>
+                <table>
+                      ...
+                </table>
+             <div>
+    Create render() to render the table to DOM.
+    
+    Event: 
+          onAddButton = (event) =>
+    To validate the evaluator from user 
+    Will get the evaluator from the user and store the 
+    entered evaluator name to the user.
+          let existingEvaluator = [this.state.evaluator];
+    To push the stored evaluator to the table.
+          existingEvaluator.push({evaluator:this.state.evaluator });
+         }
+     Now render the form and table n a div element
+         render() {
+	      return (
+	            <div>
+	               <Form OnAddButton = { this.OnAddButton }/>
+	               <Table existingEvaluator = { this.state.existingEvaluator }/>
+	            </div>
+	          );
+      }
+} export default Evaluator;
 
-* 1.  Add a constructor() to this class
-* 1.  Initialize the state which receives the evaluators from exixting evaluators.
-*     Validation.
-* 1.  Create a const validator to validate the pattern to alphanumeric value
-* 1.  The entered parameter should match with validator.
-* 1.  else {
-*  	  //evaluator in invalid.
-* 1.  Create a div element for table select course with checkbox with const course.
-* 1.  Create render() to render the table to DOM.
-* 1.  Create add button, highlight add button.
-* 1.  AddButton = (event) =>
-*     To validate the evaluator from user and to store evaluator to the table.
+      ./Form.js
+      import React, { Component } from 'react';
+      class Form extends React.Component {
+      render the Form to the DOM
+	render() {
+		return (
+		<div>
+			<form onAdd = { this.props.OnAddButton }>
+			<input type = "text" value = { this.props.evaluator } />
+			<button type = "submit" value = "Add">Add</button>
+			</form>
+		</div>
+		);
+	}
+      }
+       export default Form;
+      
+       ./Table.js
+        Create a Table.js as common grid component in controls 
+        folder which can be used across screens.
+              import React, { Component } from 'react';
+        Create a class
+              class Table extends React.Component {
+        Render the table to the react dom
+               render() {
+        create a const evaluator
+               const evaluator = this.props.evaluator;
+               const subCourse = this.props.subCourse;
+        return the evaluator table grid with headers
+                <div>
+	             <table>
+		            <tr>
+			        <th>Evaluator Name</th>
+				<th>Sub Course</th>
+                                <th>Actions</th>
+		            </tr>
+		     </table>
+		 </div>
+	      );
+           }
+         }
+         export default Table;
+                
+          
+            
+
+
+
+
+
+
 *     } export default evaluator;
 * 1.  	 ./Table.js
 *  	 //import required dependencies
