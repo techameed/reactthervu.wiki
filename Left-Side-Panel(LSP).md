@@ -27,12 +27,12 @@ Create a left panel it should be static for all other pages in thervu applicatio
 
 1. **_To create a dynamic left side panel_** 
 
-* Folder Name -  menu
-* LeftSidePanel.Component.js  file should be maintained in the common folder as a function component 
-* LeftSidePanel.Component.css to maintain styles for the left side menus
+* Folder Name -  **menu**
+* **LeftSidePanel.Component.js**  file should be maintained in the common folder as a function component 
+* **LeftSidePanel.Component.css** to maintain styles for the left side menus
 * Left panel which occupies 20% of width and 85% of height
 * **const menus** -> To maintain my menus as an array of  objects in respective class file(App.js) as a state
-* Access my state properties by props keyword in   LeftSidePanel.Component.js function component
+* Access my state properties by props keyword in   **LeftSidePanel.Component.js** function component
 * function leftSidePanel() {
   return (
 	JSX Code
@@ -41,7 +41,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
 
 * Master data menu is collapsible to show the inner menus
 * Other four menus are non-collapsible 
-* These things are also will maintain in the  LeftSidePanel.Component.js file
-* Inside the return scope create a div element it should be like wrapper, all the mencontents must be inside this wrapper and its placed in next to each other.
+* These things are also will maintain in the  **LeftSidePanel.Component.js** file
+* Inside the return scope create a div element it should be like wrapper, all the menu contents must be inside this wrapper and its placed in next to each other.
 * Inside the div each menu is binded with the respective logo (for that logo use material ui icons or other images).
 
