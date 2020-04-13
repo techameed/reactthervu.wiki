@@ -32,8 +32,8 @@ Create a left panel it should be static for all other pages in thervu applicatio
 * **LeftSidePanel.Component.css** to maintain styles for the left side menus
 * Left panel which occupies 20% of width and 85% of height
 * **const menus** -> To maintain my menus as an array of  objects in respective class file(App.js) as a state
-* Access my state properties by props keyword in   **LeftSidePanel.Component.js** class component
-* class LeftSidePanel extends React.component {
+* Access my state properties by props keyword in   **LeftSidePanel.Component.js** Class component
+* Class LeftSidePanel extends React.component {
         render(){
             return (
 	         JSX Code
