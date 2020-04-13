@@ -35,8 +35,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
 * **const menus** -> To maintain my menus as an array of  objects in respective class file(App.js) as a state
 * Access my state properties by props keyword in   **LeftSidePanel.Component.js** Class component
  
-Class LeftSidePanel extends React.component {
-        
+   Class LeftSidePanel extends React.component {
         constructor(props) {
           super(props);
           this.state = { menus: "Master Data " };
