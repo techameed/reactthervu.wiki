@@ -44,7 +44,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
         render(){
             return (
                <div>
-	           // JSX Code
+	             // JSX Code
                </div>
             )} 
         } 
