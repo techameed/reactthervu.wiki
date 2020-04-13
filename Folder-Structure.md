@@ -1,3 +1,4 @@
+
 Folder Structure :
  src -|
       |_ app related files
@@ -19,5 +20,6 @@ Folder Structure :
                             
 
 The above folder structure has to be followed throughout the application so that the files related to particular module can be easily searched and it makes the module readable and maintainable
+
 
 
