@@ -15,12 +15,14 @@ To add the evaluator with selective course and subcouse by the admin.
 1.   Parameter contains alphanumeric values anad uppercase values.
 1.   If the user clicks the add button without entering evaluator name and course a popup should be displayed that 'please 
      enter the evaluator name or please enter course'.
-1.   Only after the user enters the another evaluator the grid row will add anothe row.
+1.   Only after the user enters the another evaluator the grid row will add another row.
 
 
 ##   Implementation:
-*  	   //import React, { Component } from 'react';
-*     import required dependencies.
+*      ./Evaluator.js
+*      import required dependencies from the component
+*   	   //import React, { Component } from 'react';
+    
 *  Create a class based component.
 *  	  //import Table from './Table';
 *  	  //import classes from 'Evaluator.css';
