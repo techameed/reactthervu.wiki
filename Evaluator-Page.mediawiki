@@ -19,13 +19,13 @@ To add the evaluator with selective course and subcouse by the admin.
 
 
 ## Implementation:
-* *      ./Evaluator.js
-* *          import required dependencies from the component
-* *      	   //import React, { Component } from 'react';    
-* *      Create a class based component.
-* *    	  //import Table from './Table';
-* *         //import Form from './Form';
-* *   	  //import classes from 'Evaluator.css';
+      ./Evaluator.js
+           import required dependencies from the component
+      	   //import React, { Component } from 'react';    
+      Create a class based component.
+    	  //import Table from './Table';
+          //import Form from './Form';
+   	  //import classes from 'Evaluator.css';
 
 * 1.  Add a constructor() to this class
 * 1.  Initialize the state which receives the evaluators from exixting evaluators.
