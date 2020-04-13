@@ -82,6 +82,7 @@ To add the evaluator with  subcouse by the admin.
 } export default Evaluator;
 
       ./Form.js
+
       import React, { Component } from 'react';
       class Form extends React.Component {
       render the Form to the DOM
@@ -129,29 +130,6 @@ To add the evaluator with  subcouse by the admin.
 
 
 
-
-
-
-*     } export default evaluator;
-* 1.  	 ./Table.js
-*  	 //import required dependencies
-*  	 //import React, { Component } from 'react';
-* 1.  class Grid extends React.Component {
-* 1.  render the grid into DOM render() {
-* 1. 	 //const evaluator = this.props.evaluator
-*   	 //const course = this.props.course;
-* 1.  Return course grid with headers
-* 1.  Create a div element for the grid
-  	<div>
-  	    <table>
-  		<tr>
-  		    <th>evaluator name</th>
-  		    <th>course/subcourse</th> 	 
-  		    <th>Actioins</th>
- 		 </tr>  	
-  	     </table>
-  	</div>
-  1.  export default Table;
 
 
 
