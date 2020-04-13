@@ -68,7 +68,7 @@ To add the evaluator with  subcouse by the admin.
     entered evaluator name to the user.
           let existingEvaluator = [this.state.evaluator];
     To push the stored evaluator to the table.
-          existingEvaluator.push({evaluator:this.state.evaluator });
+          existingEvaluator.push ({evaluator:this.state.evaluator });
          }
      Now render the form and table n a div element
          render() {
