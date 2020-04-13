@@ -31,7 +31,7 @@
           horizontal translate 0.
         - create an array name it as navBarClassName for giving nav bar css class names 
           dynamically, initially nav bar is compressed so make a first value of array
-          as nav-bar.nav-bar class contains width 84% of header, 1% of border right
+          as nav-bar.nav-bar class contains width 84% of header, 1% of border left
           and horizontal translate 0.
 ### push a value to an array conditionally : 
         - Get the props.isCloseSideDrawer and check if it's true then push a values to 
