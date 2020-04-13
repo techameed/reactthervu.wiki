@@ -27,12 +27,12 @@
 ### create an array : 
         - create an array name it as sideDrawerClassName for giving side drawer css class
           names dynamically, initially side drawer is extended so make a first value of 
-          array as side-drawer.side-drawer class contains width 15% of header and 
-          horizontal translate 0.
+          array as side-drawer.side-drawer class contains width 15% of header ,
+          horizontal translate 0 and transform 1s.
         - create an array name it as navBarClassName for giving nav bar css class names 
           dynamically, initially nav bar is compressed so make a first value of array
-          as nav-bar.nav-bar class contains width 84% of header, 1% of border left
-          and horizontal translate 0.
+          as nav-bar.nav-bar class contains width 84% of header, 1% of border left,
+          horizontal translate 0 and transform 1s.
 ### push a value to an array conditionally : 
         - Get the props.isCloseSideDrawer and check if it's true then push a values to 
           sideDrawerClassName and navBarClassName arrays.
