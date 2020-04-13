@@ -18,8 +18,8 @@
         * state has a property named "datas".
         * update state(in componenDidMount()) when it returns a response.
         * render the output.
-      2. Create interceptors
-      
+
+      2. Create interceptor
        * interceptors manage different urls.
        * interceptor is added in role.baseURL.js file.
        * axios.create will create a instance of axios 
@@ -31,11 +31,10 @@
     
 
       3. create a wrapper for error handling
-      
         * The error handling file is located at app level and the file is named as "error.boundary.js". 
         * error.boundary.js uses the following lifecycles
                           3.1 "componentDidCatch(error, info)" 
                           3.2  static method "getDerivedStateFromError(error)". 
-          
-        
+        * Show user end messages.
+        * Error messages are dialogues, should appear with a OK button.
         
