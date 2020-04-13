@@ -34,9 +34,11 @@ Create a left panel it should be static for all other pages in thervu applicatio
 * **const menus** -> To maintain my menus as an array of  objects in respective class file(App.js) as a state
 * Access my state properties by props keyword in   **LeftSidePanel.Component.js** function component
 * function leftSidePanel() {
-  return (
+    render(){
+      return (
 	JSX Code
-  )}  
+      )} 
+    } 
 2. **_It should have collapsible and non collapsible menus in it_**
 
 * Master data menu is collapsible to show the inner menus
