@@ -5,7 +5,7 @@
 2. Validate route based on permission
 # Implementation Plan
 ## Create Protected Route
-1. Created protectedRoute.component.js in shared module
+1. Create protectedRoute.component.js in shared module
 2. Create component **ProtectedRoute**
 3. Pass arguments like component as **Component**, **permission**, **path**, properties of component using rest operator **..rest**
 4. **ProtectedRoute** should return a **Route**
