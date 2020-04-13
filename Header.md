@@ -70,7 +70,7 @@
         - get function props.onChangeSideDrawerHandler and set as reference for onClick 
           attribute of hamburger, onChangeSideDrawerHandler is the responsible to change 
           isCloseSideDrawer variable to true or false. Simply inside of function like this
-          isCloseSideDrawer = !isCloseSideDrawer.    
+          using setstate method change isCloseSideDrawer to negotiation of isCloseSideDrawer .    
     create a username content :
         create a div for current logged in user name make it as right of nav bar wrapper,
         display the user name by getting via props .
