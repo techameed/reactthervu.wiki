@@ -13,9 +13,9 @@
           * create a hamburger icon content next to project name.    
           * create a current logged in username content in right side of nav bar wrapper. 
 ## Possibilities :
-    1. Expand side drawer and compress the nav bar.
-    2. Compress side drawer and expand the nav bar.      
-    3. Displaying the user name dynamically 
+    1. should able to expand side drawer and compress the nav bar.
+    2. should able to compress side drawer and expand the nav bar.      
+    3. Displaying the user name dynamically. 
           
 ## Implementation Plan : 
 ### files creation :
