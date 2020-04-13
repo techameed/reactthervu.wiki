@@ -16,7 +16,7 @@
                           1.3. delete 
         * componentDidMount() lifecycle is used.
         * state has a property named "datas".
-        * update state(in componenDidMount()) when it returns a response.
+        * update state in componenDidMount().
         * render the output.
 
       2. Create interceptor
@@ -36,5 +36,5 @@
                           3.1 "componentDidCatch(error, info)" 
                           3.2  static method "getDerivedStateFromError(error)". 
         * Show user end messages.
-        * Error messages are dialogues, should appear with a OK button.
+        * Error messages are dialogues(alert dialogue boxes), should appear with a OK button.
         
