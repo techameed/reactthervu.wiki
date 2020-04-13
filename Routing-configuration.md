@@ -14,12 +14,9 @@
 2. Define a **validatePath** method in protectedRoute.component.js
 3. Pass **permission**, **role**, **path** as arguments to **validatePath** method
 4. In **validatePath(permission, role, path)**
-    1. Create a for-loop to check whether given path is allowed for user
-    2. Inside loop initialize variable **'index = 0'**
-    3. Then condition, **'index'** should less that length of given role's path length
-    4. Check whether given path is for user
-    5. If path is for user, then return true
-    6. Else return false
+    1. Get index of given **path** by **indexOf()** and store it in a variable **index**
+    2. If index is not equal to -1, return true
+    3. Else return false
 5. Get the return value by invoking **validatePath(permission, role, path)** and store in a variable **isAllowed**
 6. Pass **path** and **properties of component** to **Route** in render() method of ProtectedRoute component.
 7. If **isAllowed** is **true**, then render **<****Component****>** 
