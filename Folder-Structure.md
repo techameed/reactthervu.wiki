@@ -1,4 +1,3 @@
-
 Folder Structure :
  src -|
       |_ app related files
