@@ -31,6 +31,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
 * **LeftSidePanel.Component.js**  file should be maintained in the common folder as a function component 
 * **LeftSidePanel.Component.css** to maintain styles for the left side menus
 * Left panel which occupies 20% of width and 85% of height
+* Each menus in left panel should change its background color and text color when it gets hover & clicked 
 * **const menus** -> To maintain my menus as an array of  objects in respective class file(App.js) as a state
 * Access my state properties by props keyword in   **LeftSidePanel.Component.js** Class component
 * Class LeftSidePanel extends React.component {
