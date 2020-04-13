@@ -52,21 +52,8 @@ const AddButton = () => {
 
 export default AddButton;
 
-import React from 'react';
 
-const CourseTable = () => {
 
-      return
-       <div>
-       <div className="heading">
-       <div>Course </div>
-       <div>Actions</div>
-       <div>
-       <div className="row">
-       <div> Eg.Java </div>
-       <div> Edit and delete icon </div>
-       </div>
-}
 
 
 
