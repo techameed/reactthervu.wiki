@@ -23,7 +23,7 @@
         create a css file for header in header folder and name it as header.css
 ### create a functional component :
         create header of type const and initialize the header to function which accepts
-        props as parameter and return jsx.
+        props as parameter and return jsx and export default as header.
 ### create an array : 
         - create an array name it as sideDrawerClassName for giving side drawer css class
           names dynamically, initially side drawer is extended so make a first value of 
