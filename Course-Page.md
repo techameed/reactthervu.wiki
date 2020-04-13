@@ -5,6 +5,7 @@
 1. Create one textbox in which user can give course name
 1. Text box must contain a placeholder
 1. Create Add button
+1. When Add button is clicked without giving course name, an alert should appear to enter the course name
 1. Create a course table consists of two columns namely Course and Actions
 1. Course column consists of course names and Actions column consists of edit and delete icon
 1. When add button is clicked after giving course name, the course should be prepopulated in the course table
