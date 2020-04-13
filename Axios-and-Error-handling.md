@@ -8,13 +8,16 @@
     1. create a wrapper for axios
       
         * The axios file is located at app level and the file is named as "app.axios.js".
-        * Axios is a third party library, so install axios in our react application(npm install axios --save).
+        * Axios is a third party library, so install axios in our react application
+          (npm install axios --save).
         * The axios have the following functionalities 
-                          1.1. get -> gets the data from the server
-                          1.2. post -> posts the data to the server.
-                          1.3. delete -> delete a particular data. 
-      
-      
+                          1.1. get 
+                          1.2. post 
+                          1.3. delete 
+        * componentDidMount() lifecycle is used.
+        * state has a property named "datas".
+        * update state(in componenDidMount()) when it returns a response.
+        * render the output.
       2. Create interceptors
       
        * interceptors manage different urls.
