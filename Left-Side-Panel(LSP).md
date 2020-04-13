@@ -34,13 +34,22 @@ Create a left panel it should be static for all other pages in thervu applicatio
 * Each menus in left panel should change its background color and text color when it gets hover & clicked 
 * **const menus** -> To maintain my menus as an array of  objects in respective class file(App.js) as a state
 * Access my state properties by props keyword in   **LeftSidePanel.Component.js** Class component
-* Class LeftSidePanel extends React.component {
+ 
+Class LeftSidePanel extends React.component {
+        
+        constructor(props) {
+          super(props);
+          this.state = { menus: "Master Data " };
+        
         render(){
             return (
-	         JSX Code
+               <div>
+	           // JSX Code
+               </div>
             )} 
         } 
   }
+
 2. **_It should have collapsible and non collapsible menus in it_**
 
 * Master data menu is collapsible to show the inner menus
