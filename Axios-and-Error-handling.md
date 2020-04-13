@@ -21,7 +21,7 @@
       2. Create interceptors
       
        * interceptors manage different urls.
-       * interceptor is added in other js file.
+       * interceptor is added in role.baseURL.js file.
        * axios.create will create a instance of axios 
        * each url is stored in constants namely
                           2.1. admin
