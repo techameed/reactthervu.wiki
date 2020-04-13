@@ -23,8 +23,8 @@ To add the evaluator with  subcouse by the admin.
            import required dependencies from the component
       	   //import React, { Component } from 'react';    
     Create a class based component.
-    	  //import Table from './Table';
-          //import Form from './Form';
+    	  //import Table from '../controls/Table.js';
+          //import Form from './controls/Form.js';
    	  //import classes from 'Evaluator.css';
     Create a class based component
     class Evaluator extends Component {
@@ -42,14 +42,13 @@ To add the evaluator with  subcouse by the admin.
     
     Validation.
            let validation = () => {
-    Create a const patternValidation to validate upper and 
-    lowercase, and alphanumeric values.
-           const patternValidation = '';
+    Create a const patternValidation to validate alphanumeric, 
+           const patternValidation = "[a-ZA-Z]";
     If entered evaluator name matches with patternValidation.
             if(validation accepts evaluator) {
-    display message"Given evaluator is invalid"
+    display message"Given evaluator is valid"
             } else {
-            evaluator is valid,highlights add button
+            evaluator is invalid,highlights add button
             }
          } 
     Create a div element for table to select course with checkbox 
@@ -62,10 +61,13 @@ To add the evaluator with  subcouse by the admin.
     Create render() to render the table to DOM.
     
     Event: 
-          onAddButton = (event) =>
+    onclick on add button will call event
+          onAddButton = (event) => {
     To validate the evaluator from user 
+    The evaluator name in the input field and subcourse is saved using setstate
+          this.setState ({ evaluator:event.target.value })  
     Will get the evaluator from the user and store the 
-    entered evaluator name to the user.
+    entered evaluator name to the variable.
           let existingEvaluator = [this.state.evaluator];
     To push the stored evaluator to the table.
           existingEvaluator.push ({evaluator:this.state.evaluator });
@@ -81,7 +83,7 @@ To add the evaluator with  subcouse by the admin.
       }
 } export default Evaluator;
 
-      ./Form.js
+      ..//controls/Form.js
 
       import React, { Component } from 'react';
       class Form extends React.Component {
@@ -99,7 +101,7 @@ To add the evaluator with  subcouse by the admin.
       }
        export default Form;
       
-       ./Table.js
+       ..//controls/Table.js
         Create a Table.js as common grid component in controls 
         folder which can be used across screens.
               import React, { Component } from 'react';
