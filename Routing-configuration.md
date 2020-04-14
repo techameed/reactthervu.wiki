@@ -11,7 +11,7 @@
 4. **ProtectedRoute** should return a **Route**
 ## Validate route based on permission
 1. Import **'path.json'** file as **permission** 
-2. Define a **validatePath** method in protectedRoute.component.js
+2. Define a **validatePath** method in add.route.js
 3. Pass **permission**, **role**, **path** as arguments to **validatePath** method
 4. In **validatePath(permission, role, path)**
     1. Get index of given **path** by **indexOf()** and store it in a variable **index**
