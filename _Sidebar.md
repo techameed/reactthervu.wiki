@@ -3,4 +3,4 @@
 * [Course](https://github.com/techameed/reactthervu/wiki/Course)
 * [Evaluator](https://github.com/techameed/reactthervu/wiki/Evaluator)
 * [Evaluation](https://github.com/techameed/reactthervu/wiki/Evaluation)
-* [Trainee] (https://github.com/techameed/reactthervu/wiki/Trainee/_edit)
+* https://github.com/techameed/reactthervu/wiki/Trainee
