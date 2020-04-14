@@ -34,6 +34,8 @@ To add the evaluator with  subcouse by the admin.
            this.state = {
               evaluator:'',
     It receives the evaluator.
+     Enable button if entered values id true 
+           disableAddButton: true // false disable
     create a array that has existing evaluator names
            existingEvaluator: [];
     If error occurs it stores in 
@@ -41,7 +43,7 @@ To add the evaluator with  subcouse by the admin.
     };
     
     Validation.
-           let validation = () => {
+           let validateEvaluatorName = () => {
     Create a const patternValidation to validate alphanumeric, 
            const patternValidation = "[a-ZA-Z]";
     If entered evaluator name matches with patternValidation.
@@ -61,27 +63,30 @@ To add the evaluator with  subcouse by the admin.
     Create render() to render the table to DOM.
     
     Event: 
-    onclick on add button will call event
-          onAddButton = (event) => {
+    A click on add button will call event
+          AddButton = (event) => {
     To validate the evaluator from user 
     The evaluator name in the input field and subcourse is saved using setstate
-          this.setState ({ evaluator:event.target.value })  
+          this.setState ({ evaluator:event.target.value })
+    To validate evaluator, enable the add button
+          this.setState({ enabled: true});
     Will get the evaluator from the user and store the 
     entered evaluator name to the variable.
           let existingEvaluator = [this.state.evaluator];
     To push the stored evaluator to the table.
           existingEvaluator.push ({evaluator:this.state.evaluator });
          }
-     Now render the form and table n a div element
+     Now render the form and table in a div element
          render() {
 	      return (
 	            <div>
-	               <Form OnAddButton = { this.OnAddButton }/>
-	               <Table existingEvaluator = { this.state.existingEvaluator }/>
-	            </div>
-	          );
-      }
-} export default Evaluator;
+	               <Form Submit = {this.AddButton/>
+                 will get the evaluator already exists in the table
+                       <Table existingEvaluator = { this.state.existingEvaluator }/>
+	          </div>
+	      );
+          }
+    } export default Evaluator;
 
       ..//controls/Form.js
 
@@ -91,14 +96,21 @@ To add the evaluator with  subcouse by the admin.
 	render() {
 		return (
 		<div>
-			<form onAdd = { this.props.OnAddButton }>
-			<input type = "text" value = { this.props.evaluator } />
-			<button type = "submit" value = "Add">Add</button>
+                     <form>
+			<input type = "text"  placeholder="Enter Evaluator Name"
+                                            value = { this.props.evaluator } onChange = { this.props.AddButton } />
+                     //course gets selected by clicking on checkbox	
+                          <input type="checkbox" id="course" name="Course" checked>
+                          <label for="course">Course</label>             
+                                   //Add button gets Highlighted when input parameter is valid
+				<Button class="Button color changes" 
+                                            Add={this.AddButton}
+                                            enabled={this.state.enableAddButton}
+				</Button>
 			</form>
 		</div>
 		);
 	}
-      }
        export default Form;
       
        ..//controls/Table.js
@@ -107,28 +119,64 @@ To add the evaluator with  subcouse by the admin.
               import React, { Component } from 'react';
         Create a class
               class Table extends React.Component {
-        Render the table to the react dom
-               render() {
-        create a const evaluator
-               const evaluator = this.props.evaluator;
-               const subCourse = this.props.subCourse;
-        return the evaluator table grid with headers
-                <div>
-	             <table>
-		            <tr>
-			        <th>Evaluator Name</th>
-				<th>Sub Course</th>
-                                <th>Actions</th>
-		            </tr>
-		     </table>
-		 </div>
-	      );
-           }
-         }
-         export default Table;
-                
-          
-            
+                 renderHeadingRow = (cell, cellIndex) => {
+        const {headings} = this.props;
+
+               return (
+             <div
+        
+	key={`evaluator-${cellIndex}`}
+        content={Evaluator name[cellIndex]}
+        
+	key={`course-${cellIndex}`}
+        content={Evaluator name[cellIndex]}
+ 
+ 	key={`Actions-${cellIndex}`}
+        content={icons[cellIndex]}
+       
+      </div>
+     )
+     };
+  
+  renderRow = (_row, rowIndex) => {
+    const {rows} = this.props;
+
+    return (
+      <tr key={`row-${rowIndex}`}>
+        {rows[rowIndex].map((_cell, cellIndex) => {
+          return (
+            <Cell
+              key={`${rowIndex}-${cellIndex}`}
+              content={rows[rowIndex][cellIndex]}
+            />
+          )
+        })}
+      </tr>
+    )
+  };
+
+  render() {
+    const {headings, rows} = this.props;
+
+    this.renderHeadingRow = this.renderHeadingRow.bind(this);
+    this.renderRow = this.renderRow.bind(this);
+
+     const tableheadingRow = (
+      <tr key="heading">
+        {headings.map(this.renderHeadingRow)}
+      </tr>
+    );
+
+    const tablebodyRow = rows.map(this.renderRow);
+    
+    return (
+      <table className="Table">
+        <tableheading>{tableheadingRow}</thead>
+        <tablebody>{tablebodyRow}</tbody>
+      </table>
+    );
+  }
+}         
 
 
 
