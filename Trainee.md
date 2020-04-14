@@ -1,1 +1,1 @@
-Trainee
+* https://github.com/techameed/reactthervu/wiki/View-Trainee
