@@ -61,6 +61,8 @@ Create a left panel it should be static for all other pages in thervu applicatio
 2. **_It should have collapsible and non collapsible menus in it_**
 
 * Master data menu is collapsible to show the inner menus
+* Inner menus will maintained as a un-ordered list below the Master data 
+* Inner menus will appear when the dropdown button is clicked* 
 * Other four menus are non-collapsible 
 * These things are also will maintain in the  **LeftSidePanel.Component.js** file
 * Inside the return scope create a div element it should be like wrapper, all the menu contents must be inside this wrapper and its placed in next to each other.
