@@ -27,8 +27,8 @@
 ### create an array : 
         - create an array name it as projectNameClassName for giving project name 
           css class names dynamically, initially side drawer is extended so make a 
-          first value of array as project-name-content .project-name class contains
-          horizontal translate 0 and transform 1s
+          first value of array as project-name-content .project-name-content class
+          contains horizontal translate 0 and transform 1s
         - create an array name it as navBarClassName for giving nav bar css class names 
           dynamically, initially nav bar is compressed so make a first value of array
           as nav-bar.nav-bar class contains width 84% of header, 1% of border left,
@@ -51,7 +51,7 @@
         100% of width.
 ### create the wrapper for side drawer :
         create a div element for side drawer wrapper and give a class name as 
-        side-drawer.
+        side-drawer contains 15% of header.
         
         create the logo content :
             Inside the wrapper create a div element for thervu logo make it as left of 
