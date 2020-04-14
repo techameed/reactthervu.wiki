@@ -9,8 +9,10 @@
    * Form component to handle the parameters from the input field
    * Table component to set the parameters in the grid
 
+
 ## Possibilities:
-### Event : OnAddButton()
+
+**Event** : OnAdd()
 
 Possibilities:
 
@@ -35,7 +37,7 @@ Possibilities:
 
                 1.2.4. parameter grid is empty
 				
-### Event : OnRemove()
+Event : OnRemove()
 
 Possibilities:
 
@@ -46,7 +48,7 @@ Possibilities:
 	
 			1.2. More than one parameter in the grid
 
-### Event : OnEdit() 
+Event : OnEdit() 
 
 Possibilities:
 	1. selected button is edit.
@@ -60,7 +62,7 @@ Possibilities:
 		1.2. Parameter is not provided
 
 
-## Implementation Plan:
+Implementation Plan:
 
 /EvaluationParameter.js
 
@@ -80,12 +82,12 @@ Possibilities:
     // initialize the state
     this.state = {
       parameter: '', //it receives the parameter
-	  disableAddButton: true  //Enable or disable button accordingly
+	  disableAdd: true  //Enable or disable button accordingly
 	  existingParameter: []  // array,that have existing parameters
 	  errors:{} // If error occurs, it will store error details
 	};
 
-	let validation = () => {
+	let patternValidation = () => {
 
 		const  patternValidator = "[a-zA-Z]+"; // Pattern to validate alphanumeric, uppercase/lowercase
 		// If entered parameter matches with patternValidator
@@ -97,7 +99,7 @@ Possibilities:
 	}
 	
 	// a click  on the input field and starts typing, will call this eventHandler
-	OnAddButton = (event) => {
+	HandleSubmit = (event) => {
 		
 		//the current text in the input field is saved to state using setstate 
 		this.setState({ parameter: event.target.value })
@@ -117,7 +119,7 @@ Possibilities:
 	render() {
 		return (
 			<div>
-				<Form OnAddButton = { this.OnAddButton }/>
+				<Form OnSubmit = { this.HandleSubmit/>
 				<Table existingParameter = { this.state.existingParameter }/>
 			</div>
 		);
@@ -140,14 +142,13 @@ export default EvaluationParameter;
 			<div>
 				<form>
 				//Parameter is initalized and set to an empty string.
-					<input type = "text"  
-                                               placeholder="Enter parameter" 
-                                               value = { this.props.parameter } 
-                                               onChange = { this.props.OnAddButton } />
+					<input type = "text"  placeholder="Enter parameter"
+                                                value = { this.props.parameter } onChange = { this.props.HandleSubmit } />
 					//Add button gets Highlighted when input parameter is valid
-					<Button class="Button color changes" onClick={this.onAddButton}
-                                                disabled={this.state.disabled}> 
-				            Add
+					<Button class="Button color changes" 
+                                                OnAdd={this.HandleSubmit}
+                                                 disabled={this.state.disableAdd}> 
+				        Add
 					</Button>
 				</form>
 			</div>
