@@ -39,7 +39,15 @@ Create a left panel it should be static for all other pages in thervu applicatio
         
         constructor(props) {
           super(props);
-          this.state = { menus: "Master Data " };
+          state = {
+               isOpen: false
+          }
+
+        handleToggle = () => {
+          this.setState({
+          isOpen: !this.state.isOpen
+        });
+      };
         
         render(){
             return (
