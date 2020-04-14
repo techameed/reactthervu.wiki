@@ -14,8 +14,6 @@
                           1.2. post 
                           1.3. delete 
         * componentDidMount() lifecycle is used.
-        * update state in componenDidMount().
-        * render the output.   
 
       2. create a wrapper for error handling
         * The error handling file is located at app level and the file is named as "error.boundary.js". 
