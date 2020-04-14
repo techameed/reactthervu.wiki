@@ -1,1 +1,1 @@
-* https://github.com/techameed/reactthervu/wiki/View-Trainee
+*[View Trainee](https://github.com/techameed/reactthervu/wiki/View-Trainee)
