@@ -42,7 +42,7 @@ To add the evaluator with  subcouse by the admin.
            errors: {}
     };
     
-    Validation.
+    //Validation.
            let validateEvaluatorName = () => {
     Create a const patternValidation to validate alphanumeric, 
            const patternValidation = "[a-ZA-Z]";
