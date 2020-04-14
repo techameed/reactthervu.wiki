@@ -25,20 +25,21 @@
         create header of type const and initialize the header to function which accepts
         props as parameter and return jsx and export default as header.
 ### create an array : 
-        - create an array name it as sideDrawerClassName for giving side drawer css class
-          names dynamically, initially side drawer is extended so make a first value of 
-          array as side-drawer.side-drawer class contains width 15% of header ,
-          horizontal translate 0 and transform 1s.
+        - create an array name it as projectNameClassName for giving project name 
+          css class names dynamically, initially side drawer is extended so make a 
+          first value of array as project-name-content .project-name class contains
+          horizontal translate 0 and transform 1s
         - create an array name it as navBarClassName for giving nav bar css class names 
           dynamically, initially nav bar is compressed so make a first value of array
           as nav-bar.nav-bar class contains width 84% of header, 1% of border left,
           horizontal translate 0 and transform 1s.
 ### push a value to an array conditionally : 
         - Get the props.isCloseSideDrawer and check if it's true then push a values to 
-          sideDrawerClassName and navBarClassName arrays.
-              * push the value to an sideDrawerClassName array like close.close css 
-                class contains decrease the horizontal translate for side drawer 
-                which means overriding translate property of side-drawer class.
+          projectNameClassName and navBarClassName arrays.
+              * push the value to an projectNameClassName array like close.close css 
+                class contains decrease the horizontal translate, reduce the opacity
+                for project name which means overriding translate property of
+                project-name-content class.
               * push the value to an navBarClassName array like open.open css class 
                 contains decrease the horizontal translate, increasing width for 
                 nav bar which means overriding translate and width property
@@ -50,7 +51,7 @@
         100% of width.
 ### create the wrapper for side drawer :
         create a div element for side drawer wrapper and give a class name as 
-        sideDrawerClassName array.
+        side-drawer.
         
         create the logo content :
             Inside the wrapper create a div element for thervu logo make it as left of 
@@ -59,7 +60,7 @@
      
         create a project name content :
             Make some space from logo create div element for project name THERVU and give
-            css class name of project-name-content.
+            css class name of projectNameClassName.
 ### create a wrapper for nav bar : 
         create a div element for nav bar wrapper and give a class name as 
         navBarClassName array.
