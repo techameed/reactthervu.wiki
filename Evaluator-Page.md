@@ -20,164 +20,134 @@ To add the evaluator with  subcouse by the admin.
 
 ## Implementation:
     ./Evaluator.js
-           import required dependencies from the component
-      	   //import React, { Component } from 'react';    
-    Create a class based component.
-    	  //import Table from '../controls/Table.js';
+       import required dependencies from the component
+  	   //import React, { Component } from 'react';    
+Create a class based component.
+	  //import Grid from '../controls/Grid.js';
           //import Form from './controls/Form.js';
-   	  //import classes from 'Evaluator.css';
-    Create a class based component
-    class Evaluator extends Component {
-          constructor() { 
-    Initialize the state which receives the evaluators from 
-    exixting evaluators.
-           this.state = {
-              evaluator:'',
-    It receives the evaluator.
-     Enable button if entered values id true 
-           disableAddButton: true // false disable
-    create a array that has existing evaluator names
-           existingEvaluator: [];
-    If error occurs it stores in 
-           errors: {}
-    };
-    
-    //Validation.
-           let validateEvaluatorName = () => {
-    Create a const patternValidation to validate alphanumeric, 
-           const patternValidation = "[a-ZA-Z]";
-    If entered evaluator name matches with patternValidation.
-            if(validation accepts evaluator) {
-    display message"Given evaluator is valid"
-            } else {
-            evaluator is invalid,highlights add button
-            }
-         } 
-    Create a div element for table to select course with checkbox 
-    with const course.
-             <div>
-                <table>
-                      ...
-                </table>
-             <div>
-    Create render() to render the table to DOM.
-    
-    Event: 
-    A click on add button will call event
-          AddButton = (event) => {
-    To validate the evaluator from user 
-    The evaluator name in the input field and subcourse is saved using setstate
-          this.setState ({ evaluator:event.target.value })
-    To validate evaluator, enable the add button
-          this.setState({ enabled: true});
-    Will get the evaluator from the user and store the 
-    entered evaluator name to the variable.
-          let existingEvaluator = [this.state.evaluator];
-    To push the stored evaluator to the table.
-          existingEvaluator.push ({evaluator:this.state.evaluator });
-         }
-     Now render the form and table in a div element
-         render() {
-	      return (
-	            <div>
-	               <Form Submit = {this.AddButton/>
-                 will get the evaluator already exists in the table
-                       <Table existingEvaluator = { this.state.existingEvaluator }/>
-	          </div>
-	      );
-          }
-    } export default Evaluator;
+          //import classes from 'Evaluator.css';
+Create a class based component
+class Evaluator extends Component {
+      constructor() { 
+Initialize the state which receives the evaluators from 
+exixting evaluators.
+       this.state = {
+          evaluator:'',
+It receives the evaluator.
+disable button if entered values is true 
+       disableAddButton: true 
+create a array that has existing evaluator names
+       existingEvaluator: [];
+If error occurs it stores in 
+       errors: {}
+};
 
-      ..//controls/Form.js
+//Validation.
+       const validateEvaluatorName = () => {
+Create a const patternValidation to validate alphanumeric, 
+       const patternValidation = "[a-ZA-Z]";
+//If entered evaluator name matches with patternValidation.
+        if(validateEvaluatorname accepts) 
+           return;     
+        }
+//send the form...
+        };
+      render () {
+            return (
+         <form onAdd = {this.handleButton}>
+          </form>
+         );
+      } 
+//Create a div element for table to select course with checkbox 
+with const course.
+         <div>
+            <table>
+                  ...
+            </table>
+         <div>
+Create render() to render the table to DOM.
 
-      import React, { Component } from 'react';
-      class Form extends React.Component {
-      render the Form to the DOM
-	render() {
-		return (
-		<div>
-                     <form>
-			<input type = "text"  placeholder="Enter Evaluator Name"
-                                            value = { this.props.evaluator } onChange = { this.props.AddButton } />
-                     //course gets selected by clicking on checkbox	
-                          <input type="checkbox" id="course" name="Course" checked>
-                          <label for="course">Course</label>             
-                                   //Add button gets Highlighted when input parameter is valid
-				<Button class="Button color changes" 
-                                            Add={this.AddButton}
-                                            enabled={this.state.enableAddButton}
-				</Button>
-			</form>
-		</div>
-		);
-	}
-       export default Form;
-      
-       ..//controls/Table.js
-        Create a Table.js as common grid component in controls 
-        folder which can be used across screens.
-              import React, { Component } from 'react';
-        Create a class
-              class Table extends React.Component {
-                 renderHeadingRow = (cell, cellIndex) => {
-        const {headings} = this.props;
-
-               return (
-             <div
-        
-	key={`evaluator-${cellIndex}`}
-        content={Evaluator name[cellIndex]}
-        
-	key={`course-${cellIndex}`}
-        content={Evaluator name[cellIndex]}
- 
- 	key={`Actions-${cellIndex}`}
-        content={icons[cellIndex]}
-       
-      </div>
-     )
-     };
+Event: 
+A click on add button will call eventHandler
+      HandleButton = (event) => {
+To validate the evaluator from user 
+The evaluator name in the input field and subcourse is saved using setstate
+      this.setState ({ evaluator:event.target.value })
+To validate evaluator, disable the add button
+      this.setState({ disabled: false});
+Will get the evaluator from the user and store the 
+entered evaluator name to the variable.
+      let existingEvaluator = [this.state.evaluator];
+To push the stored evaluator to the table.
+      existingEvaluator.push ({evaluator:this.state.evaluator });
+     }
+ Now render the form and table in a div element
+     render() {
+      return (
+            <div>
+               <Form Submit = {this.HandleButton/>
+             will get the evaluator already exists in the table
+                   <Table existingEvaluator = { this.state.existingEvaluator }/>
+          </div>
+      );
   
-  renderRow = (_row, rowIndex) => {
-    const {rows} = this.props;
+} export default Evaluator;
 
-    return (
-      <tr key={`row-${rowIndex}`}>
-        {rows[rowIndex].map((_cell, cellIndex) => {
-          return (
-            <Cell
-              key={`${rowIndex}-${cellIndex}`}
-              content={rows[rowIndex][cellIndex]}
-            />
-          )
-        })}
-      </tr>
-    )
-  };
+Form:
+    //This form is generic which has been created in the controls folder
+    //we use the form accordingly
 
-  render() {
-    const {headings, rows} = this.props;
+     import Form from '../controls/Form.js';
+      
+	...
 
-    this.renderHeadingRow = this.renderHeadingRow.bind(this);
-    this.renderRow = this.renderRow.bind(this);
 
-     const tableheadingRow = (
-      <tr key="heading">
-        {headings.map(this.renderHeadingRow)}
-      </tr>
-    );
+..//controls/Grid.js   (Generic)
 
-    const tablebodyRow = rows.map(this.renderRow);
-    
-    return (
-      <table className="Table">
-        <tableheading>{tableheadingRow}</thead>
-        <tablebody>{tablebodyRow}</tbody>
-      </table>
-    );
-  }
-}         
+    Create a Grid.js as common grid component in controls 
+    folder which can be used across screens.
+          import React, { Component } from 'react';
+    Create a External file that contains a global variable for
+    common options 
+           var commonData = {
+	   columnChooser: {
+                    enabled: true
+            },
+            allowColumnReording: true,
+            sorting : {
+              mode: 'multiple',
+            },
+             pager: {
+                 visible: true,
+                 allowedPageSizes: [10, 20, 30]
+	         pageSize :10
+              };
+      //In the view 
+          import Grid from './/controls/DxDataGridGrid.js';
+      Render the grid to the DOM
+           render()
+              return (
+		var viewData = {
 
+                  dataSource: {
+      			  ...
+   		  },
+   		  columns: [    //can enter your view specific 
+        		  ...        values.        
+      		  ],
+    		  Actions: {
+        		  ...                
+    		  },
+                          ...
+                   };
+             var grid = $("#myGrid").dxdataGrid(
+       //Merge the two sets of values
+               $.extend(commonData, viewData)
+                  )).dxDataGrd('instance');
+        
+   	
+          
+ 
 
 
 
