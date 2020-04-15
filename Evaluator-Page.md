@@ -22,78 +22,76 @@ To add the evaluator with  subcouse by the admin.
     ./Evaluator.js
        import required dependencies from the component
   	   //import React, { Component } from 'react';    
-Create a class based component.
+     Create a class based component.
 	  //import Grid from '../controls/Grid.js';
           //import Form from './controls/Form.js';
           //import classes from 'Evaluator.css';
-Create a class based component
-class Evaluator extends Component {
-      constructor() { 
-Initialize the state which receives the evaluators from 
-exixting evaluators.
-       this.state = {
-          evaluator:'',
-It receives the evaluator.
-disable button if entered values is true 
-       disableAddButton: true 
-create a array that has existing evaluator names
-       existingEvaluator: [];
-If error occurs it stores in 
-       errors: {}
-};
+     Create a class based component
+     class Evaluator extends Component {
+             constructor() { 
+      Initialize the state which receives the evaluators from 
+       exixting evaluators.
+               this.state = {
+               evaluator:'',
+      It receives the evaluator.
+     disable button if entered values is true 
+              disableAddButton: true 
+     create a array that has existing evaluator names
+             existingEvaluator: []; 
+     If error occurs it stores in 
+              errors: {}
+     };
 
-//Validation.
-       const validateEvaluatorName = () => {
-Create a const patternValidation to validate alphanumeric, 
-       const patternValidation = "[a-ZA-Z]";
-//If entered evaluator name matches with patternValidation.
-        if(validateEvaluatorname accepts) 
-           return;     
-        }
-//send the form...
-        };
+    //Validation.
+             const validateEvaluatorName = () => {
+     Create a const patternValidation to validate alphanumeric, 
+            const patternValidation = "[a-ZA-Z]";
+     //If entered evaluator name matches with patternValidation.
+             if(validateEvaluatorname accepts) 
+             return;     
+           }
+     //send the form...
+           };
       render () {
             return (
          <form onAdd = {this.handleButton}>
           </form>
          );
-      } 
-//Create a div element for table to select course with checkbox 
-with const course.
+        } 
+      //Create a div element for table to select course with checkbox with const course.
          <div>
             <table>
                   ...
             </table>
          <div>
-Create render() to render the table to DOM.
+       Create render() to render the table to DOM.
 
-Event: 
-A click on add button will call eventHandler
-      HandleButton = (event) => {
-To validate the evaluator from user 
-The evaluator name in the input field and subcourse is saved using setstate
-      this.setState ({ evaluator:event.target.value })
-To validate evaluator, disable the add button
-      this.setState({ disabled: false});
-Will get the evaluator from the user and store the 
-entered evaluator name to the variable.
-      let existingEvaluator = [this.state.evaluator];
-To push the stored evaluator to the table.
-      existingEvaluator.push ({evaluator:this.state.evaluator });
-     }
- Now render the form and table in a div element
-     render() {
-      return (
+      Event: 
+        A click on add button will call eventHandler
+                 HandleButton = (event) => {
+      To validate the evaluator from user 
+      The evaluator name in the input field and subcourse is saved using setstate
+                 this.setState ({ evaluator:event.target.value })
+      To validate evaluator, disable the add button
+                 this.setState({ disabled: false});
+      Will get the evaluator from the user and store the entered evaluator name to the variable.
+                let existingEvaluator = [this.state.evaluator];
+       To push the stored evaluator to the table.
+                existingEvaluator.push ({evaluator:this.state.evaluator });
+       }
+        Now render the form and table in a div element
+         render() {
+            return (
             <div>
                <Form Submit = {this.HandleButton/>
              will get the evaluator already exists in the table
                    <Table existingEvaluator = { this.state.existingEvaluator }/>
           </div>
-      );
+         );
   
-} export default Evaluator;
+        } export default Evaluator;
 
-Form:
+      Form:
     //This form is generic which has been created in the controls folder
     //we use the form accordingly
 
@@ -102,7 +100,7 @@ Form:
 	...
 
 
-..//controls/Grid.js   (Generic)
+        ..//controls/Grid.js   (Generic)
 
     Create a Grid.js as common grid component in controls 
     folder which can be used across screens.
