@@ -19,30 +19,30 @@
 1. When User clicks the add button without mentioning the course in the textbox, then it should display "Textbox value can't be empty"
 
 ### IMPLEMENTATION
-**FileName** : TextBox.js          
+**FileName** : TextBoxInput.js          
 **Folder** : Control
 
 import React from 'react';
 
-const TextBox = () => {
+const TextBoxInput = () => {
 
      return(
       <div>
       <form>
-      <input type="text" placeholder="course name"/> 
+      <input type="text" placeholder="Give something as per your requirement"/> 
       </form>
       </div>
     ); 
 }
 
-export default TextBox;
+export default TextBoxInput;
 
-**FileName** : AddButton.js          
+**FileName** : ButtonText.js          
 **Folder** : Control
 
 import React from 'react';
 
-const AddButton = () => {
+const ButtonText = () => {
 
       return 
       <div>
@@ -50,7 +50,69 @@ const AddButton = () => {
       </div>
 }
 
-export default AddButton;
+export default Buttontext;
+
+**Filename**: ValidationForm.js
+**Folder**: course
+
+import React from 'react';
+
+import ButtonText from './Control/ButtonText';
+
+import TextBoxInput from './Control/TextBoxInput';
+
+class ValidationForm extends Component {
+
+        const initialState = {
+            courseName: " ",
+            courseNameError: " ";   
+        };
+
+state = initialState;
+
+    validate = () => {
+     let courseNameError = " ";
+      if(!this.state.courseName) {
+      courseNameError = "Enter the course name";
+}
+};
+
+        handleChange = event => {
+            const isCheckbox = event.target.type === "checkbox";
+            this.setState({
+                [event.target.courseName]: isCheckbox
+                ? event.target.checked
+                : event.target.value
+           });
+        };
+
+        handleSubmit = event => {
+             event.preventDefault();
+             const isValid = this.validate();
+             if(isValid) {
+                 console.log(this.state);
+             }
+         };
+
+
+    render() {
+      return(
+         <form onSubmit={this.handleSubmit}>
+                <div>
+                <input 
+                type="text" 
+                courseName="course name"
+                placeholder="Enter Course name"
+                value={this.state.courseName}
+                onChange={this.handleChange}/>
+                <div style={{color: "red"}}>{this.state.courseNameError}</div>
+                </div>
+            </form>
+            <Button/>
+);
+}
+}
+
 
 
 
