@@ -106,7 +106,6 @@ To add the evaluator with  subcouse by the admin.
     folder which can be used across screens.
           import React, { Component } from 'react';
     Create a External file that contains a global variable for
-    common options 
            var commonData = {
 	   columnChooser: {
                     enabled: true
