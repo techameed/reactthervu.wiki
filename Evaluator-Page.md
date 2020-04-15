@@ -105,6 +105,7 @@ To add the evaluator with  subcouse by the admin.
     Create a Grid.js as common grid component in controls 
     folder which can be used across screens.
           import React, { Component } from 'react';
+          import DataGrid from 'devextreme-react/data-grid'
     Create a External file that contains a global variable for
            var commonData = {
 	   columnChooser: {
@@ -121,8 +122,9 @@ To add the evaluator with  subcouse by the admin.
               };
       //In the view 
           import React, { Component } from 'react';
+          import DataGrid from 'devextreme-react/data-grid'
       DxDataGrid is a grid control which can be used as a react component
-          import Grid from './/controls/DxDataGridGrid.js';
+          import Grid from './/controls/Grid.js';
       Render the grid to the DOM
            render()
               return (
