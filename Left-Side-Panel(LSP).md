@@ -57,3 +57,6 @@ Create a left panel it should be static for all other pages in thervu applicatio
 * Inside the return scope create a div element it should be like wrapper, all the menu contents must be inside this wrapper and its placed in next to each other.
 * Inside the div each menu is binded with the respective logo (for that logo use material ui icons or other images).
 
+**_Dependencies_**
+* react/icons for rendering icons in my project
+
