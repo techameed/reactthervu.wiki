@@ -92,7 +92,7 @@ To add the evaluator with  subcouse by the admin.
         } export default Evaluator;
 
       Form:
-    //This form is generic which has been created in the controls folder
+    //This form is generic which is created in the controls folder
     //we use the form accordingly
 
      import Form from '../controls/Form.js';
