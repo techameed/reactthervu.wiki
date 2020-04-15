@@ -33,7 +33,8 @@ Create a left panel it should be static for all other pages in thervu applicatio
 * Left panel which occupies 20% of width and 85% of height
 * Each menus in left panel should change its background color and text color when it gets hover & clicked 
  
-   const LeftPanel = (props) => {
+   **// seperate function component**
+    const LeftPanelAdmin = (props) => {
     
       return(
          <div className="sidenav">
@@ -47,6 +48,29 @@ Create a left panel it should be static for all other pages in thervu applicatio
             </div>
       );
    }
+     **// seperate function component**
+     const LeftPanelTrainee = (props) => {
+    
+      return(
+         <div className="sidenav">
+                <a href="#">View Evaluation</a>
+                <a href="#">Logout</a>
+         </div>
+      );
+   }
+     **// seperate function component**
+     const LeftPanelEvaluator = (props) => {
+    
+      return(
+         <div className="sidenav">
+                <a href="#">Evaluate</a>
+                <a href="#">logout</a>
+            </div>
+      );
+   }
+
+_  According to the users login rights the component will render in App.js file_
+
 2. **_It should have collapsible and non collapsible menus in it_**
 
 * Master data menu is collapsible to show the inner menus
