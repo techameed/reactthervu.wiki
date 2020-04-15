@@ -1,4 +1,4 @@
-## Problem Statement:
+ ## Problem Statement:
 
 	To add, remove and edit a parameter in Evaluation Parameter by the User
 
@@ -9,10 +9,8 @@
    * Form component to handle the parameters from the input field
    * Table component to set the parameters in the grid
 
-
 ## Possibilities:
-
-**Event** : OnAdd()
+Event : OnAddButton()
 
 Possibilities:
 
@@ -62,7 +60,7 @@ Possibilities:
 		1.2. Parameter is not provided
 
 
-Implementation Plan:
+## Implementation Plan:
 
 /EvaluationParameter.js
 
@@ -80,14 +78,15 @@ Implementation Plan:
 		super();
 
     // initialize the state
-    this.state = {
-      parameter: '', //it receives the parameter
-	  disableAdd: true  //Enable or disable button accordingly
-	  existingParameter: []  // array,that have existing parameters
-	  errors:{} // If error occurs, it will store error details
-	};
-
-	let patternValidation = () => {
+		this.state = {
+		parameter: '', //it receives the parameter
+		disableAdd: true  //Enable or disable button accordingly
+		existingParameter: []  // array,that have existing parameters
+		errors:{} // If error occurs, it will store error details
+		};
+	}
+	
+	const patternValidation = () => {
 
 		const  patternValidator = "[a-zA-Z]+"; // Pattern to validate alphanumeric, uppercase/lowercase
 		// If entered parameter matches with patternValidator
@@ -99,11 +98,16 @@ Implementation Plan:
 	}
 	
 	// a click  on the input field and starts typing, will call this eventHandler
-	HandleSubmit = (event) => {
+	handleInputChange = (event) =>{
 		
-		//the current text in the input field is saved to state using setstate 
+		//the current text in the input field is changed in state using setstate 
 		this.setState({ parameter: event.target.value })
-
+		
+	}
+    
+	//after a add button is clicked, will call this eventHandler
+	onAddHandler = (event) => {
+		
         // validate parameter
 		//Disable the add button
 		this.setState({ disabled: false });
@@ -115,12 +119,20 @@ Implementation Plan:
 		// Push the stored parameter to the table
 		existingParameter.push({ parameter: this.state.parameter });
     }
-    
 	render() {
 		return (
 			<div>
-				<Form OnSubmit = { this.HandleSubmit/>
-				<Table existingParameter = { this.state.existingParameter }/>
+				<Form OnSubmit = { this.onAddHandler }
+				<Input
+					inputType={"text"}
+					value={this.state.parameter}
+					placeholder={"Enter Parameter"}
+					onChange={this.handleInputChange}
+				/>
+				// import button component from control folder
+				<Button>Add</AddButton> 
+				// import Grid Component from control folder
+				<Grid existingParameter = { this.state.existingParameter }/> 
 			</div>
 		);
 	}
@@ -130,80 +142,34 @@ export default EvaluationParameter;
 
 ../controls/InputField/InputField.js
 
-	// Import the required dependancies for this component
-	import React, { Component } from 'react';
+// Generic component
+//import the required dependancies
+import React from "react";
+import PropTypes from 'prop-types';
 
-   // create a class-based component
-	class InputField extends React.Component {
+//create a function component
+const Input = (props) => {
+  
+  return (
+		<div>
+		<input
+			type={props.inputType} //type of the parameter
+			value={props.value}  // content of the parameter
+			onChange={props.handleChange}  // update the parameter
+			placeholder={props.placeholder} /> 
+		</div>
+    );
+};
+   //Prototypes for the inputs
+   
+	Input.propTypes = {
+		inputType: React.PropTypes.string, 
+		onchange: React.PropTypes.func,
+		value: React.PropTypes.string,
+		placeholder: React.PropTypes.string,
+	};
+export default Input;
 
-		// render the Form to the DOM
-		render() {
-			return (
-			<div>
-				<form>
-				//Parameter is initalized and set to an empty string.
-					<input type = "text"  placeholder="Enter parameter"
-                                                value = { this.props.parameter } onChange = { this.props.HandleSubmit } />
-					//Add button gets Highlighted when input parameter is valid
-					<Button class="Button color changes" 
-                                                OnAdd={this.HandleSubmit}
-                                                 disabled={this.state.disableAdd}> 
-				        Add
-					</Button>
-				</form>
-			</div>
-			);
-		}
-	}
-	export default InputField;
 
-
-../controls/Grid/Grid.js
-
-	//  import required dependancies
-	import React, { Component } from 'react';
-	// import ReactDataGrid from material-ui- react
-	import ReactDataGrid from "react-data-grid";
-
-	// create class based component
-	class Grid extends React.Component {
-
-		
-		const columns = [
-		{
-			key: "parameter",
-			name: "Parameter"
-		},
-		{
-			key: "actions",
-			name: "Actions"
-		},
-		
-		const gridvalue = 0;
-		
-		//Display message if the grid is empty
-		const EmptyGridView = () => {
-		const message = "No Parameter to Display";
-		};
-		
-		// render the table to the DOM
-		render() {
-
-			const parameters = this.props.parameters;
-			return (
-			//Evaluation parameter grid with headers
-			  <div>
-				ReactDataGrid
-					//columns that contains Header
-					columns={columns}
-					gridCount={gridvalue}
-					//If the grid is empty
-					emptyGridView={EmptyGridView}
-				/>
-			  </div>
-			);
-        }
-    }
-	export default Grid;
 
 
