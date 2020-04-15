@@ -3,7 +3,7 @@
 Create a left panel it should be static for all other pages in thervu application
 * Master data must be collapsible and others are non collapsible menus
 * Master data has a inner icons or images
-* Inner images should not have any icons or images 
+* Inner menus should not have any icons or images 
 
 **Jobs To Be Done:**
 
@@ -28,36 +28,25 @@ Create a left panel it should be static for all other pages in thervu applicatio
 1. **_To create a dynamic left side panel_** 
 
 * Folder Name -  **menu**
-* **LeftSidePanel.Component.js**  file should be maintained in the **menu **folder as a Class component 
+* **LeftSidePanel.Component.js**  file should be maintained in the **menu **folder as a function component 
 * **LeftSidePanel.Component.css** to maintain styles for the left side menus
 * Left panel which occupies 20% of width and 85% of height
 * Each menus in left panel should change its background color and text color when it gets hover & clicked 
-* **const menus** -> To maintain my menus as an array of  objects in respective class file(App.js) as a state
-* Access my state properties by props keyword in   **LeftSidePanel.Component.js** Class component
  
-   Class LeftSidePanel extends React.component {
-        
-        constructor(props) {
-          super(props);
-          state = {
-               isOpen: false
-          }
-
-        handleToggle = () => {
-          this.setState({
-          isOpen: !this.state.isOpen
-        });
-      };
-        
-        render(){
-            return (
-               <div>
-	             // JSX Code
-               </div>
-            )} 
-        } 
-  }
-
+   const LeftPanel = (props) => {
+    
+      return(
+         <div className="sidenav">
+            <button className="dropdown-btn">Master Data</button>
+            <div className="dropdown-container">
+                /* Inner sub-menus*/
+                <a href="#">Course</a>
+                <a href="#">Evaluation Parameter</a>
+                <a href="#">Evaluator</a>
+                <a href="#">Trainee</a>
+            </div>
+      );
+   }
 2. **_It should have collapsible and non collapsible menus in it_**
 
 * Master data menu is collapsible to show the inner menus
