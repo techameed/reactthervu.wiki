@@ -121,6 +121,8 @@ To add the evaluator with  subcouse by the admin.
 	         pageSize :10
               };
       //In the view 
+          import React, { Component } from 'react';
+      DxDataGrid is a grid control which can be used as a react component
           import Grid from './/controls/DxDataGridGrid.js';
       Render the grid to the DOM
            render()
