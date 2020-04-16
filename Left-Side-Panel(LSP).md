@@ -44,14 +44,14 @@ Create a left panel it should be static for all other pages in thervu applicatio
        function App() {
          return(
            <div>
-             <LeftPanel tabs={roles['admin']} />
+             <LeftPanel tabs= {roles['admin']}/>
            </div>
          )
        }
 
 * **In LeftPanel.js file**
 
-     const leftPanel = (props) => {
+     const {tabs} = props;
        
         return(
             tabs.map(tab =>(
