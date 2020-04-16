@@ -21,8 +21,7 @@ To add the evaluator with  subcouse by the admin.
 ## Implementation:
      ./Evaluator.js
      import required dependencies from the component
-           //import React, { Component } from 'react';    
-     Create a class based component.
+          //import React, { Component } from 'react';    
           //import Grid from '../controls/Grid/Grid.js';
           //import Form from './controls/InputField/InputField.js';
           //import classes from 'Evaluator.css';
@@ -44,7 +43,7 @@ To add the evaluator with  subcouse by the admin.
       //Validation.
       // the value property of input element and updating the state in onChange method 
      can easily test this regex in onChange and update the state only when the input will be valid.
-         {
+         
             this.state={EvaluatorName:''}
             this.handleChangeEvaluatorName = this.handleChangeEvaluatorName.bind(this);
           }
@@ -76,18 +75,16 @@ To add the evaluator with  subcouse by the admin.
        Create render() to render the table to DOM.
 
    Event: 
+        A click on add button will call eventHandler
+                 onAddHandler = (event) => {
+        validate evaluator, disable the add button
+                this.setState({ disabled: false});
+        will get the evaluator and store in variable
+	      let evaluatorName = [this.state.existingEvaluator];
+       }
+   } export default Evaluator;
 
-       A click on add button will call eventHandler.
-                HandleSubmit = (event) =>
-      The evaluator name in the input field and subcourse is saved using setstate
-                    this.setState ({ evaluator:event.target.value })
-       validate evaluator, disable the add button
-                    this.setState({ disabled: false});
-              }
-           } 
-        export default Evaluator;
-
-     Form:
+           Form:
         //This form is generic which is created in the controls folder
         //we use the form accordingly
 
@@ -100,10 +97,11 @@ To add the evaluator with  subcouse by the admin.
 
     Create a Grid.js as common grid component in controls 
     folder which can be used across screens.
-    import React, { Component } from 'react';
+        import React, { Component } from 'react';
+        import Cell from './Cell.js';
 	import classes from './Grid.css';
 	class Grid extends React.Component { 
-	  renderHeadingRow = (_cell, cellIndex) => {
+	  renderHeadingRow = (cell, cellIndex) => {
          const {headings} = this.props;
 
          return (
@@ -115,12 +113,12 @@ To add the evaluator with  subcouse by the admin.
          )
        };
   
-     renderRow = (_row, rowIndex) => {
+     renderRow = (row, rowIndex) => {
         const {rows} = this.props;
 
        return (
           <tr key={`row-${rowIndex}`}>
-              {rows[rowIndex].map((_cell, cellIndex) => {
+              {rows[rowIndex].map((cell, cellIndex) => {
                 return (
                   <Cell
                     key={`{rowIndex}-{cellIndex}`}
