@@ -4,10 +4,12 @@
 
 ## Jobs to be done :
 
-   * create a container [EvaluationParameter.js] that used to manage the state and handle events
-   * create a child components [Form.js] and [Table.js]
-   * Form component to handle the parameters from the input field
-   * Table component to set the parameters in the grid
+   * create a container [EvaluationParameter.js] that used to manage the **state**and **handle events**
+   * create a child components [Form.js] and [Grid.js]
+   * Form component receives **props** from container 
+   * The values from **props** are set in Input Tag
+   * Grid component receives **props** from container 
+   * The values are set in the grid component
 
 ## Possibilities:
 Event : OnAdd()
@@ -60,29 +62,29 @@ Possibilities:
 		1.2. Parameter is not provided
 
 ## Implementation Plan:
-
+### create a container that used to manage the state and handle events
 /EvaluationParameter.js
 
-	// import the required dependancies for this component
+	// import the required dependencies for this component
 	import React, { Component } from 'react';
 
 	// create a class based component
 	import Grid from '../controls/Grid/Grid.js';
-	import InputField from '../controls/InputField/InputField.js';
-	import classes from 'EvaluationParameter.css';
+	import Input from '../controls/Form/Form.js';
+	import classes from 'EvaluationParameter.module.css';
 
 	// create a class based component
 	class EvaluationParameter extends Component {
-		constructor() {
-		super();
+          constructor() {
+          super();
 
-    // initialize the state
-		this.state = {
-		parameter: '', //it receives the parameter
-		disableAdd: true, //Enable or disable button accordingly
-		existingParameter: [] ,  // array,that have existing parameters
-		errors:{} // If error occurs, it will store error details
-		};
+        // manage the state
+          this.state = {
+   	    parameter: '', //it receives the parameter
+            disableAdd: true, //Enable or disable button accordingly
+	    existingParameter: [] ,  // array,that have existing parameters
+	    errors:{} // If error occurs, it will store error details
+	  };
 	}
 	
 	const patternValidation = () => {
