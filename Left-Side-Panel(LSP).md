@@ -35,29 +35,46 @@ Create a left panel it should be static for all other pages in thervu applicatio
 *** In  SideDrawer.container.js file **
 
       import React, {Component} from 'react';
+      import { FaRegEye, FaDatabase } from "react-icons/fa";
+      import { IoIosSettings, IoIosLogOut } from "react-icons/io";
+      import { GoChevronLeft } from "react-icons/go";
+      import { MdTagFaces } from "react-icons/md";
       
       Class SideDrawer extends Component {
         state = {
-         admin : ['Master Data', 'Configure Subcourse'],
-         trainee : ['View Evaluation', 'Logout'],
-         evaluator : ['Evaluate', 'Logout']
+         admin : [
+                   { name = 'Master Data', icon = 'GoChevronLeft' },
+                   { name = 'Configure Subcourse', icon = 'IoIosSettings'}
+                   { name = 'View Evaluation', icon = 'FaRegEye' },
+                   { name = 'Assign Evaluator', icon = ' MdTagFaces ' },
+                   { name = 'Logout', icon = 'IoIosLogOut' }
+                 ],
+         trainee : [
+                     { name = 'View Evaluation', icon = 'FaRegEye' }, 
+                     { name = 'Logout', icon = 'IoIosLogOut' }
+                   ],
+         evaluator : [
+                       { name = 'View Evaluation', icon = 'FaRegEye' }, 
+                       { name = 'Logout', icon = 'IoIosLogOut' } 
+                     ]
         }
 
          return(
            <div className='drawer'>
-             <LeftPanel menus= {this.state.admin}/>
+             <LeftPanel admin= {this.state.admin}/>
            </div>
          )
       }
 
 * **In SideDrawer.component.js file**
 
-     const menus = ({tabs}) => {
+     const menus = (admin) => {
         
        return(
-            tabs.map(tab =>(
+            admin.map(tab =>(
             <div className= 'menu'>
-               <span> {tab} </span> 
+               < tab.icon/>
+               <span> {tab.name} </span> 
             </div>
             ))
         )
