@@ -76,15 +76,16 @@ To add the evaluator with  subcouse by the admin.
        Create render() to render the table to DOM.
 
    Event: 
-       A click on add button will call eventHandler
-                HandleSubmit = (event) => {
-       To validate the evaluator from user 
-       The evaluator name in the input field and subcourse is saved using setstate
-                this.setState ({ evaluator:event.target.value })
-        validate evaluator, disable the add button
-               this.setState({ disabled: false});
+
+       A click on add button will call eventHandler.
+                HandleSubmit = (event) =>
+      The evaluator name in the input field and subcourse is saved using setstate
+                    this.setState ({ evaluator:event.target.value })
+       validate evaluator, disable the add button
+                    this.setState({ disabled: false});
               }
-        } export default Evaluator;
+           } 
+        export default Evaluator;
 
      Form:
         //This form is generic which is created in the controls folder
