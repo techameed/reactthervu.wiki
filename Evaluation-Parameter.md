@@ -89,16 +89,17 @@ Possibilities:
 	    errors:{} // If error occurs, it will store error details
 	  };
 	}
-	
-	const onValidation = () => {
+	 
+       //when input field is given,it gets validated which is invoked in add eventHandler
+       const onValidation = () => {
 
 		const  patternValidator = "[a-zA-Z]+"; // Pattern to validate alphanumeric, uppercase/lowercase
 		// If entered parameter matches with patternValidator
 		if (patternValidator accepts parameter) {
 		// parameter is valid
-		} else {
-		// show message "Given parameter is invalid" 
-		}
+                // It returns true 
+		} 
+       // returns false
 	}
 	
 	// a click  on the input field and starts typing, will call this eventHandler
@@ -113,13 +114,14 @@ Possibilities:
 	onAdd = (event) => {
 
            // validate parameter
-           //clear the textbox 
-              this.setState(initialState);
-	   //will get the parameter from user
-	   //store the entered parameter to a variable
-	      let data = [this.state.existingParameter];
-	    // Push the stored parameter to the table
-
+           const isValid = this.onValidation // invoked the validation function
+          if (isValid) { //conditions get satisfied
+               //will get the parameter 
+	       //store the entered parameter to a variable
+	          let data = [this.state.existingParameter];
+	       // Push the stored parameter to the grid
+               //clear the textbox,
+               this.setState(initialState);
          }
 	
 	componentDidMount() {
