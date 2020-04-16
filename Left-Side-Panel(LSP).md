@@ -28,38 +28,49 @@ Create a left panel it should be static for all other pages in thervu applicatio
 1. **_To create a dynamic left side panel_** 
 
 * Folder Name -  **menu**
-* **LeftSidePanel.Component.js**  file should be maintained in the **menu **folder as a function component 
-* **LeftSidePanel.Component.css** to maintain styles for the left side menus
-* Left panel which occupies 20% of width and 85% of height
+* **LeftPanel.Component.js**  file should be maintained in the **menu **folder as a function component 
+* **LeftPanel.css** to maintain styles for the left side menus
+* Left panel which occupies 20% of width and 90% of height
 * Each menus in left panel should change its background color and text color when it gets hover & clicked 
- 
-    const LeftPanelAdmin = (props) => {
-    
-      return(
-         <div className="sidenav">
-            <button className="dropdown-btn">Master Data</button>
-            <div className="dropdown-container">
-                /* Inner sub-menus*/
-                <a href="#">Course</a>
-                <a href="#">Evaluation Parameter</a>
-                <a href="#">Evaluator</a>
-                <a href="#">Trainee</a>
-            </div>
-      );
-   }
+*** In App.js file **
+     
+     const roles = {
+       'admin': ['Master Data', 'Configure Subcourse'],
+       'trainee' : ['View Evaluation', 'Logout'],
+       'evaluator' : ['Evaluate', 'Logout']
+     }
 
-_  According to the users login rights the component will render in App.js file_
+     function App() {
+       return(
+         <div>
+            <LeftPanel tabs={roles['admin']} />
+         </div>
+       )
+     }
+
+* **In LeftPanel.js file**
+
+    const leftPanel = (props) => {
+       
+        return(
+            tabs.map(tab =>(
+            <div> 
+               {tab} 
+            </div>
+            ))
+        )
+   }
 
 2. **_It should have collapsible and non collapsible menus in it_**
 
 * Master data menu is collapsible to show the inner menus
 * Inner menus will maintained as a un-ordered list below the Master data 
-* Inner menus will appear when the dropdown button is clicked* 
+* Inner menus will appear when the dropdown icon is button is clicked* 
+* Inner menus also will maintain in seperate const subMenus variable
+* Like wisw icons also maintians in seperate const logo variable 
 * Other four menus are non-collapsible 
-* These things are also will maintain in the  **LeftSidePanel.Component.js** file
+* These things are also will maintain in the  **LeftPanel.js** file
 * Inside the return scope create a div element it should be like wrapper, all the menu contents must be inside this wrapper and its placed in next to each other.
-* Inside the div each menu is binded with the respective logo (for that logo use material ui icons or other images).
+* Inside the div each menu is binded with the respective logo (for that logo use react-icons or other images).
 
-**_Dependencies_**
-* react/icons for rendering icons in my project
 
