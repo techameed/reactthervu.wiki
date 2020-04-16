@@ -44,35 +44,60 @@ Create a left panel it should be static for all other pages in thervu applicatio
       
       
       Class SideDrawer extends Component {
-        state = {
-         admin : [
+        constructor() {
+           super();
+           state = {
+             admin : [
                    { name = 'Configure Subcourse', icon = 'IoIosSettings'}
                    { name = 'View Evaluation', icon = 'FaRegEye' },
                    { name = 'Assign Evaluator', icon = ' MdTagFaces ' },
                    { name = 'Logout', icon = 'IoIosLogOut' }
                  ],
-         trainee : [
+            trainee : [
                      { name = 'View Evaluation', icon = 'FaRegEye' }, 
                      { name = 'Logout', icon = 'IoIosLogOut' }
                    ],
-         evaluator : [
+            evaluator : [
                        { name = 'View Evaluation', icon = 'FaRegEye' }, 
                        { name = 'Logout', icon = 'IoIosLogOut' } 
-                     ]
+                     ],
+         
+            showmenu : false,
+ 
         }
+     }
+
+        showMenu = (event) => {
+           event.preventDefault();
+    
+           this.setState({
+             showMenu: true,
+          });
+       }
+     
         render(){
          return(
            <div className='drawer'>
                 <FaDatabase className="android-icon"/> 
                 <span className="menu">
                   <a href="#about">Master Data</a>
-                  <GoChevronLeft className="arrow-icon"/>
+                  <GoChevronLeft className="arrow-icon" onClick={this.showMenu}/>
                 </span>
-                <div className="dropdown-container">
-                  <a href="#">Link 1</a>
-                  <a href="#">Link 2</a>
-                  <a href="#">Link 3</a>
-               </div>
+
+                {
+                  this.state.showMenu
+                 ? (
+                  <div className="dropdown-container">
+                    <a href="#">Link 1</a>
+                    <a href="#">Link 2</a>
+                    <a href="#">Link 3</a>
+                 </div>
+                 )
+                  : (
+                    null
+                 )
+              }
+               
              <LeftPanel admin= {this.state.admin}/>
            </div>
          );
