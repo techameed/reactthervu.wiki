@@ -68,7 +68,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
 
 * **In SideDrawer.component.js file**
 
-     const menus = (admin) => {
+       const menus = (admin) => {
         
        return(
             admin.map(tab =>(
