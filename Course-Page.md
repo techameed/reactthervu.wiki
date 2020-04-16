@@ -42,7 +42,7 @@ export default TextBoxInput;
 
 import React from 'react';
 
-const ButtonText = () => {
+const ButtonComponent = (props) => {
 
       return 
       <div>
@@ -50,7 +50,7 @@ const ButtonText = () => {
       </div>
 }
 
-export default Buttontext;
+export default ButtonComponent;
 
 **Filename**: ValidationForm.js
 **Folder**: course
