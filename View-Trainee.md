@@ -30,6 +30,9 @@ When trainees list were imported
 4. In **componentDidMount()** get year and batches available from database
 5. Store it in a **yearAndBatches** variable
 6. In **return()**, map year and batches separately as two drop drowns using **<****Filter****>** component
+7. Pass properties to  **<****Filter****>** 
+     1. If year filter, then **<****Filter**** **value={year}**>**
+     2. If batch filter, then **<****Filter**** **value={batch}**>**
 ### Possibilities - 2
 When no trainees list were imported
 ### Jobs to Done
