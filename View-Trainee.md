@@ -11,22 +11,25 @@ When trainees list were imported
 ### Implementation Plan - 1
 1. Create **view.trainee.js** 
 2. Create container **ViewTrainee**
-3. Import Grid Component
+3. Import Grid Component, Filter component
 4. Create a method **onFilterTrainee()** in **ViewTrainee**
      1. Pass **selectedYear**, **selectedBatch** as parameters to **onFilterTrainee** method
      2. Get trainees list and store it as **trainee**
-     3. Filter trainees based on **selectedBatch**, **selectedYear** 
-     4. Store Filtered trainees in a **filteredTraineeList** 
-     5. Send **filteredTraineeList** to populate in Grid table
+     3. Filter trainees based on **selectedBatch**, **selectedYear** using **filter()**
+          1. In **filter()**, get trainees when batch and year from trainee, 
+             And **selectedYear**, **selectedBatch** are same 
+          2. Store Filtered trainees in a **filteredTraineeList** 
+     4. Send **filteredTraineeList** to populate in Grid table
 5. Maintain **previousYear**, **previousBatch** in **state**
 6. In **componentDidMount()** method invoke **onFilterTrainee()**
 7. And pass **previousYear**, **previousBatch** from state to **onFilterTrainee(previousYear, previousBatch)**
 ### Implementation Plan - 2
-1. Get **previousYear** and **previousBatch** from state 
-2. Pass **previousYear**, **previousBatch** to **value** parameter dynamically to **select** in **return()**
-3. In **componentDidMount()** get year and batches available from database
-4. Store it in a **yearAndBatches** variable
-5. In **return()**, map year and batches separately as two drop drowns in **option** inside **select**
+1. Import **filter.component.js**
+2. Get **previousYear** and **previousBatch** from state 
+3. Pass **previousYear**, **previousBatch** to **value** parameter dynamically to **select** in **return()**
+4. In **componentDidMount()** get year and batches available from database
+5. Store it in a **yearAndBatches** variable
+6. In **return()**, map year and batches separately as two drop drowns using **<****Filter****>** component
 ### Possibilities - 2
 When no trainees list were imported
 ### Jobs to Done
@@ -42,7 +45,7 @@ View trainees list based on **selectedYear**, **selectedBatch**
 2. Get trainees list based on year and batch
 3. Display Trainee List 
 ### Implementation Plan - 1
-1. Select year and batch from **option**
+1. Select year and batch from filter
 2. Main **year** and **batch** in state
 3. Define **onChangeYear()** and **onChangeBatch()** to handle **onChange** in select
 4. In onChangeYear(), get target value change year state value 
