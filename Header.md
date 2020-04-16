@@ -2,8 +2,6 @@
     To create a header page it should be static for all the pages in thervu application.
 ## Jobs to be done :
     - create a functional component.
-    - create an array.
-    - push the values to an array conditionally.
     - create a wrapper for header, all the header contents must be inside this wrapper and 
       contents are placed next to each other.
     - create the wrapper for side drawer it contains logo,project name.
@@ -60,10 +58,12 @@
      
         create a project name content :
             Make some space from logo create div element for project name THERVU and give
-            css class name of projectNameClassName.
+            css class project-name-content, if isCloseSideDrawer true give close css class
+            name using template literal and ternary operator.
 ### create a wrapper for nav bar : 
-        create a div element for nav bar wrapper and give a class name as 
-        navBarClassName array.
+        create a div element for nav bar wrapper and give a class name nav-bar, if 
+        isCloseSideDrawer true give close css class name using template literal 
+        and ternary operator.  
  
     create a hamburger icon content :
         - create a div for hamburger icon, inside that hamburger div use material ui icons or 
