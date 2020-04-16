@@ -15,8 +15,8 @@ Folder Structure :
                                                  |_ configuration folder -|
                                                                           |_ data files and configuration files
       |_ controls folder - | all controls related files like input, button
-                           |_ InputField -|
-                                          |_ InputFields.js
+                           |_ Form -|
+                                    |_ Form.js
                             
 
 The above folder structure has to be followed throughout the application so that the files related to particular module can be easily searched and it makes the module readable and maintainable
