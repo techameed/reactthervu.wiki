@@ -12,15 +12,15 @@ When trainees list were imported
 1. Create **view.trainee.js** 
 2. Create container **ViewTrainee**
 3. Import Grid Component
-4. Create a method **OnTraineeFilter()** in **ViewTrainee**
-     1. Pass **selectedYear**, **selectedBatch** as parameters to **OnTraineeFilter** method
+4. Create a method **onFilterTrainee()** in **ViewTrainee**
+     1. Pass **selectedYear**, **selectedBatch** as parameters to **onFilterTrainee** method
      2. Get trainees list and store it as **trainee**
      3. Filter trainees based on **selectedBatch**, **selectedYear** 
      4. Store Filtered trainees in a **filteredTraineeList** 
      5. Send **filteredTraineeList** to populate in Grid table
 5. Maintain **previousYear**, **previousBatch** in **state**
-6. In **componentDidMount()** method invoke **OnTraineeFilter()**
-7. And pass **previousYear**, **previousBatch** from state to **OnTraineeFilter(previousYear, previousBatch)**
+6. In **componentDidMount()** method invoke **onFilterTrainee()**
+7. And pass **previousYear**, **previousBatch** from state to **onFilterTrainee(previousYear, previousBatch)**
 ### Implementation Plan - 2
 1. Get **previousYear** and **previousBatch** from state 
 2. Pass **previousYear**, **previousBatch** to **value** parameter dynamically to **select** in **return()**
@@ -44,13 +44,13 @@ View trainees list based on **selectedYear**, **selectedBatch**
 ### Implementation Plan - 1
 1. Select year and batch from **option**
 2. Main **year** and **batch** in state
-3. Define **OnYearChange()** and **OnBatchChange()** to handle **onChange** in select
-4. In OnYearChange(), get target value change year state value 
-   using **setState()**. Once state value is changed invoke **OnTraineeFilter()**
-5. Pass year and batch to **OnTraineeFilter(selectedYear, selectedBatch)** from state
+3. Define **onChangeYear()** and **onChangeBatch()** to handle **onChange** in select
+4. In onChangeYear(), get target value change year state value 
+   using **setState()**. Once state value is changed invoke **onFilterTrainee()**
+5. Pass year and batch to **onFilterTrainee(selectedYear, selectedBatch)** from state
 6. Get **filteredTraineeList** and populate in Grid
-7. In OnBatchChange(), get target value change year state value 
-   using **setState()**. Once state value is changed invoke **OnTraineeFilter()**
-8. Pass year and batch to **OnTraineeFilter(selectedYear, selectedBatch)** from state
+7. In onChangeBatch(), get target value change year state value 
+   using **setState()**. Once state value is changed invoke **onFilterTrainee()**
+8. Pass year and batch to **onFilterTrainee(selectedYear, selectedBatch)** from state
 9. Get **filteredTraineeList** and populate in Grid
 
