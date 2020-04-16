@@ -134,7 +134,7 @@ Possibilities:
 	render() {
 		return (
 			<div>
-				<Form OnSubmit={ this.onAdd }
+				<Form onSubmit={ this.onAdd }
 				<Input
 					inputType={"text"}
 					value={this.state.parameter}
