@@ -1,4 +1,4 @@
- ## Problem Statement:
+## Problem Statement:
 
 	To add, remove and edit a parameter in Evaluation Parameter by the User
 
@@ -10,7 +10,7 @@
    * Table component to set the parameters in the grid
 
 ## Possibilities:
-Event : OnAddButton()
+Event : OnAdd()
 
 Possibilities:
 
@@ -59,7 +59,6 @@ Possibilities:
 
 		1.2. Parameter is not provided
 
-
 ## Implementation Plan:
 
 /EvaluationParameter.js
@@ -80,8 +79,8 @@ Possibilities:
     // initialize the state
 		this.state = {
 		parameter: '', //it receives the parameter
-		disableAdd: true  //Enable or disable button accordingly
-		existingParameter: []  // array,that have existing parameters
+		disableAdd: true, //Enable or disable button accordingly
+		existingParameter: [] ,  // array,that have existing parameters
 		errors:{} // If error occurs, it will store error details
 		};
 	}
@@ -98,7 +97,7 @@ Possibilities:
 	}
 	
 	// a click  on the input field and starts typing, will call this eventHandler
-	handleInputChange = (event) =>{
+	onchangeHandler = (event) => {
 		
 		//the current text in the input field is changed in state using setstate 
 		this.setState({ parameter: event.target.value })
@@ -114,11 +113,24 @@ Possibilities:
 
 		//will get the parameter from user
 		//store the entered parameter to a variable
-		 let existingParameter = [this.state.existingParameter];
+		 let data = [this.state.existingParameter];
 
 		// Push the stored parameter to the table
 		existingParameter.push({ parameter: this.state.parameter });
     }
+	
+	componentDidMount() {
+		// when component mounted, start a GET request
+		// to specified URL
+		axios.get(URL) // use axious to fetch data from db
+		// when we get a response map the body to json
+		.then(response => response.data)
+			// and update the state existingParameter
+		.then(data => this.setState({ data }));
+    }
+	
+	const columns  = ['Parameter', 'Actions']
+	
 	render() {
 		return (
 			<div>
@@ -126,13 +138,13 @@ Possibilities:
 				<Input
 					inputType={"text"}
 					value={this.state.parameter}
-					placeholder={"Enter Parameter"}
+					placeholder={"Enter Parameter...."}
 					onChange={this.handleInputChange}
 				/>
 				// import button component from control folder
 				<Button>Add</AddButton> 
 				// import Grid Component from control folder
-				<Grid existingParameter = { this.state.existingParameter }/> 
+				<Grid columns={columns} data={this.state.existingParameter} /> 
 			</div>
 		);
 	}
@@ -161,9 +173,8 @@ const Input = (props) => {
     );
 };
    //Prototypes for the inputs
-   
 	Input.propTypes = {
-		inputType: React.PropTypes.string, 
+		inputType: React.PropTypes.string,
 		onchange: React.PropTypes.func,
 		value: React.PropTypes.string,
 		placeholder: React.PropTypes.string,
