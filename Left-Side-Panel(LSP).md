@@ -73,7 +73,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
        return(
             admin.map(tab =>(
             <div className= 'menu'>
-               < tab.icon/>
+               < {tab.icon} className= "menu-icon"/>
                <span> {tab.name} </span> 
             </div>
             ))
@@ -91,6 +91,15 @@ Create a left panel it should be static for all other pages in thervu applicatio
  
  .menu {
    padding-left: 1rem;
+  }
+
+  .menu-icon{
+    color:white;
+    width: 40px;
+    height: 40px;
+    float: left;
+    margin-left: 0px;
+    justify-self: space-between;
   }
 
 2. **_It should have collapsible and non collapsible menus in it_**
