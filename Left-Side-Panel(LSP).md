@@ -27,40 +27,54 @@ Create a left panel it should be static for all other pages in thervu applicatio
 
 1. **_To create a dynamic left side panel_** 
 
-* Folder Name -  **menu**
-* **LeftPanel.Component.js**  file should be maintained in the **menu **folder as a function component 
-* **LeftPanel.css** to maintain styles for the left side menus
-* Left panel which occupies 20% of width and 90% of height
-* Each menus in left panel should change its background color and text color when it gets hover & clicked 
+* creating Menu folder to maintain my components and container
+* create SideDrawer.container.js as a class component to maintain my state
+* create SideDrawer.component.js and SideDrawer.css files 
+* SideDrawer panel should have both collapsible and non-collapsible menus
 
-*** In App.js file **
-     
-       const roles = {
-         'admin': ['Master Data', 'Configure Subcourse'],
-         'trainee' : ['View Evaluation', 'Logout'],
-         'evaluator' : ['Evaluate', 'Logout']
-       }
+*** In  SideDrawer.container.js file **
 
-       function App() {
+      import React, {Component} from 'react';
+      
+      Class SideDrawer extends Component {
+        state = {
+         admin : ['Master Data', 'Configure Subcourse'],
+         trainee : ['View Evaluation', 'Logout'],
+         evaluator : ['Evaluate', 'Logout']
+        }
+
          return(
-           <div>
-             <LeftPanel tabs= {roles['admin']}/>
+           <div className='drawer'>
+             <LeftPanel menus= {this.state.admin}/>
            </div>
          )
-       }
+      }
 
-* **In LeftPanel.js file**
+* **In SideDrawer.component.js file**
 
-     const {tabs} = props;
-       
-        return(
+     const menus = ({tabs}) => {
+        
+       return(
             tabs.map(tab =>(
-            <div> 
-               {tab} 
+            <div className= 'menu'>
+               <span> {tab} </span> 
             </div>
             ))
         )
-   }
+     }
+       
+* **In SideDrawer.component.css**
+
+  .drawer {
+    width: 200px ;
+    height: 100vh;
+    background: black;
+    color: white;
+  }
+ 
+ .menu {
+   padding-left: 1rem;
+  }
 
 2. **_It should have collapsible and non collapsible menus in it_**
 
