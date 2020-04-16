@@ -73,8 +73,10 @@ Create a left panel it should be static for all other pages in thervu applicatio
        return(
             admin.map(tab =>(
             <div className= 'menu'>
-               < {tab.icon} className= "menu-icon"/>
-               <span> {tab.name} </span> 
+              <{tab.icon} className= "menu-icon"/>
+              <span className="menu">
+                <a href="#services">{tab.name}</a>
+              </span>
             </div>
             ))
         )
