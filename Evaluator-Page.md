@@ -19,133 +19,177 @@ To add the evaluator with  subcouse by the admin.
 
 
 ## Implementation:
-    ./Evaluator.js
-       import required dependencies from the component
-  	   //import React, { Component } from 'react';    
+     ./Evaluator.js
+     import required dependencies from the component
+           //import React, { Component } from 'react';    
      Create a class based component.
-	  //import Grid from '../controls/Grid.js';
-          //import Form from './controls/Form.js';
+          //import Grid from '../controls/Grid/Grid.js';
+          //import Form from './controls/InputField/InputField.js';
           //import classes from 'Evaluator.css';
      Create a class based component
-     class Evaluator extends Component {
-             constructor() { 
-      Initialize the state which receives the evaluators from 
-       exixting evaluators.
+           class Evaluator extends Component {
+              constructor() { 
+	       	    super();
+     Initialize the state which receives the evaluator 
                this.state = {
-               evaluator:'',
-      It receives the evaluator.
+                evaluator:'',
      disable button if entered values is true 
-              disableAddButton: true 
+                disableAdd: true 
      create a array that has existing evaluator names
-             existingEvaluator: []; 
+            existingEvaluator: []; 
      If error occurs it stores in 
-              errors: {}
-     };
+                     errors: {}
+      };
 
-    //Validation.
-             const validateEvaluatorName = () => {
-     Create a const patternValidation to validate alphanumeric, 
-            const patternValidation = "[a-ZA-Z]";
-     //If entered evaluator name matches with patternValidation.
-             if(validateEvaluatorname accepts) 
-             return;     
-           }
-     //send the form...
-           };
-      render () {
-            return (
-         <form onAdd = {this.handleButton}>
-          </form>
-         );
-        } 
+      //Validation.
+      // the value property of input element and updating the state in onChange method 
+     can easily test this regex in onChange and update the state only when the input will be valid.
+         {
+            this.state={EvaluatorName:''}
+            this.handleChangeEvaluatorName = this.handleChangeEvaluatorName.bind(this);
+          }
+	    handleChangeEvaluatorName(event){
+                if(e.target.value.match([a-ZA-z ])!=null) {
+                    this.setState({EvaluatorName: event.target.value});
+                }
+          }
+
+       render(){
+           return(
+           <div className="pattern-validation">
+              <label className="col-sm-0 control-label" htmlFor="textinput"> Name : &nbsp; </label>
+              <input type="evaluator name" value={this.state.EvaluatorName} 
+		  onChange={this.handleChangeEvaluatorName}  
+		  placeholder="EvaluatorName" className="form-control">
+	    </input>
+          </div>
+          )
+         }
+        }
+
       //Create a div element for table to select course with checkbox with const course.
-         <div>
-            <table>
-                  ...
-            </table>
-         <div>
+          <div>
+             <table>
+                   ...
+             </table>
+          <div>
        Create render() to render the table to DOM.
 
-      Event: 
-        A click on add button will call eventHandler
-                 HandleButton = (event) => {
-      To validate the evaluator from user 
-      The evaluator name in the input field and subcourse is saved using setstate
-                 this.setState ({ evaluator:event.target.value })
-      To validate evaluator, disable the add button
-                 this.setState({ disabled: false});
-      Will get the evaluator from the user and store the entered evaluator name to the variable.
-                let existingEvaluator = [this.state.evaluator];
-       To push the stored evaluator to the table.
-                existingEvaluator.push ({evaluator:this.state.evaluator });
-       }
-        Now render the form and table in a div element
-         render() {
-            return (
-            <div>
-               <Form Submit = {this.HandleButton/>
-             will get the evaluator already exists in the table
-                   <Table existingEvaluator = { this.state.existingEvaluator }/>
-          </div>
-         );
-  
+   Event: 
+       A click on add button will call eventHandler
+                Handle = (event) => {
+       To validate the evaluator from user 
+       The evaluator name in the input field and subcourse is saved using setstate
+                this.setState ({ evaluator:event.target.value })
+        validate evaluator, disable the add button
+               this.setState({ disabled: false});
+              }
         } export default Evaluator;
 
-      Form:
-    //This form is generic which is created in the controls folder
-    //we use the form accordingly
+     Form:
+        //This form is generic which is created in the controls folder
+        //we use the form accordingly
 
-     import Form from '../controls/Form.js';
-      
-	...
+          import Form from '../controls/Form.js';
+  
+            ...
 
 
-        ..//controls/Grid.js   (Generic)
+       ..//controls/Grid.js   (Generic)
 
     Create a Grid.js as common grid component in controls 
     folder which can be used across screens.
-          import React, { Component } from 'react';
-          import DataGrid from 'devextreme-react/data-grid'
-    Create a External file that contains a global variable for
-           var commonData = {
-	   columnChooser: {
-                    enabled: true
-            },
-            allowColumnReording: true,
-            sorting : {
-              mode: 'multiple',
-            },
-             pager: {
-                 visible: true,
-                 allowedPageSizes: [10, 20, 30]
-	         pageSize :10
-              };
-      //In the view 
-          import React, { Component } from 'react';
-          import DataGrid from 'devextreme-react/data-grid'
-      DxDataGrid is a grid control which can be used as a react component
-          import Grid from './/controls/Grid.js';
-      Render the grid to the DOM
-           render()
-              return (
-		var viewData = {
+    import React, { Component } from 'react';
+	import classes from './Grid.css';
+	class Grid extends React.Component { 
+	  renderHeadingRow = (_cell, cellIndex) => {
+         const {headings} = this.props;
 
-                  dataSource: {
-      			  ...
-   		  },
-   		  columns: [    //can enter your view specific 
-        		  ...        values.        
-      		  ],
-    		  Actions: {
-        		  ...                
-    		  },
-                          ...
-                   };
-             var grid = $("#myGrid").dxdataGrid(
-       //Merge the two sets of values
-               $.extend(commonData, viewData)
-                  )).dxDataGrd('instance');
-        
+         return (
+         <Cell
+            key={`heading-{cellIndex}`}
+            content={headings[cellIndex]}
+            header={true}
+          />
+         )
+       };
+  
+     renderRow = (_row, rowIndex) => {
+        const {rows} = this.props;
+
+       return (
+          <tr key={`row-${rowIndex}`}>
+              {rows[rowIndex].map((_cell, cellIndex) => {
+                return (
+                  <Cell
+                    key={`{rowIndex}-{cellIndex}`}
+                    content={rows[rowIndex][cellIndex]}
+                 />
+                )
+            })}
+           </tr>
+        )
+    };
+
+    render() {
+        const {headings, rows} = this.props;
+
+        this.renderHeadingRow = this.renderHeadingRow.bind(this);
+        this.renderRow = this.renderRow.bind(this);
+    
+        const tableHead = (
+           <tr key="heading">
+              {headings.map(this.renderHeadingRow)}
+           </tr>
+        );
+
+        const tableBody = rows.map(this.renderRow);
+  
+        return (
+           <table className="Table">
+               <table>{tableHead}</table>
+               <table>{tableBody}</table>
+           </table>
+          );
+         }
+       }
+	
+	//Grid.css
+	
+	.Grid {
+       border-spacing: 9px;
+       background-color: 'Pale-blue';
+       box-shadow: 15px;
+    }
+
+     .Cell {
+        border: 1px solid Black;
+        padding: 4px;
+        text-align: center;
+    }
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
    	
           
  
