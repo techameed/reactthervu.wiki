@@ -34,23 +34,23 @@ Create a left panel it should be static for all other pages in thervu applicatio
 * Each menus in left panel should change its background color and text color when it gets hover & clicked 
 *** In App.js file **
      
-     const roles = {
-       'admin': ['Master Data', 'Configure Subcourse'],
-       'trainee' : ['View Evaluation', 'Logout'],
-       'evaluator' : ['Evaluate', 'Logout']
-     }
+       const roles = {
+         'admin': ['Master Data', 'Configure Subcourse'],
+         'trainee' : ['View Evaluation', 'Logout'],
+         'evaluator' : ['Evaluate', 'Logout']
+       }
 
-     function App() {
-       return(
-         <div>
-            <LeftPanel tabs={roles['admin']} />
-         </div>
-       )
-     }
+       function App() {
+         return(
+           <div>
+             <LeftPanel tabs={roles['admin']} />
+           </div>
+         )
+       }
 
 * **In LeftPanel.js file**
 
-    const leftPanel = (props) => {
+     const leftPanel = (props) => {
        
         return(
             tabs.map(tab =>(
