@@ -77,7 +77,7 @@ To add the evaluator with  subcouse by the admin.
 
    Event: 
        A click on add button will call eventHandler
-                Handle = (event) => {
+                HandleSubmit = (event) => {
        To validate the evaluator from user 
        The evaluator name in the input field and subcourse is saved using setstate
                 this.setState ({ evaluator:event.target.value })
