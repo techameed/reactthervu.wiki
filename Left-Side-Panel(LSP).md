@@ -39,11 +39,13 @@ Create a left panel it should be static for all other pages in thervu applicatio
       import { IoIosSettings, IoIosLogOut } from "react-icons/io";
       import { GoChevronLeft } from "react-icons/go";
       import { MdTagFaces } from "react-icons/md";
+      import "./LeftSidePanel.css";
+      import {LeftPanel} from ./Menu/SideDrawer.component.js;
+      
       
       Class SideDrawer extends Component {
         state = {
          admin : [
-                   { name = 'Master Data', icon = 'GoChevronLeft' },
                    { name = 'Configure Subcourse', icon = 'IoIosSettings'}
                    { name = 'View Evaluation', icon = 'FaRegEye' },
                    { name = 'Assign Evaluator', icon = ' MdTagFaces ' },
@@ -61,6 +63,16 @@ Create a left panel it should be static for all other pages in thervu applicatio
 
          return(
            <div className='drawer'>
+                <FaDatabase className="android-icon"/> 
+                <span className="menu">
+                  <a href="#about">Master Data</a>
+                  <GoChevronLeft className="arrow-icon"/>
+                </span>
+                <div className="dropdown-container">
+                  <a href="#">Link 1</a>
+                  <a href="#">Link 2</a>
+                  <a href="#">Link 3</a>
+               </div>
              <LeftPanel admin= {this.state.admin}/>
            </div>
          )
@@ -81,6 +93,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
             ))
         )
      }
+   export default menus; 
        
 * **In SideDrawer.component.css**
 
