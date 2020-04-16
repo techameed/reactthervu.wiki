@@ -60,7 +60,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
                        { name = 'Logout', icon = 'IoIosLogOut' } 
                      ]
         }
-
+        render(){
          return(
            <div className='drawer'>
                 <FaDatabase className="android-icon"/> 
@@ -75,7 +75,8 @@ Create a left panel it should be static for all other pages in thervu applicatio
                </div>
              <LeftPanel admin= {this.state.admin}/>
            </div>
-         )
+         );
+        }  
       }
 
 * **In SideDrawer.component.js file**
