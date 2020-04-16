@@ -73,7 +73,11 @@ Possibilities:
 	import Input from '../controls/Form/Form.js';
 	import classes from 'EvaluationParameter.module.css';
 
-	// create a class based component
+        //set state in initial value
+        const initialState = {
+          parameter=''
+        }
+        // create a class based component
 	class EvaluationParameter extends Component {
           constructor() {
           super();
@@ -81,13 +85,12 @@ Possibilities:
         // manage the state
           this.state = {
    	    parameter: '', //it receives the parameter
-            disableAdd: true, //Enable or disable button accordingly
 	    existingParameter: [] ,  // array,that have existing parameters
 	    errors:{} // If error occurs, it will store error details
 	  };
 	}
 	
-	const patternValidation = () => {
+	const onValidation = () => {
 
 		const  patternValidator = "[a-zA-Z]+"; // Pattern to validate alphanumeric, uppercase/lowercase
 		// If entered parameter matches with patternValidator
@@ -99,52 +102,48 @@ Possibilities:
 	}
 	
 	// a click  on the input field and starts typing, will call this eventHandler
-	onchangeHandler = (event) => {
+	onChange = (event) => {
 		
-		//the current text in the input field is changed in state using setstate 
-		this.setState({ parameter: event.target.value })
-		
+	   //the current text in the input field is changed in state using setstate 
+	   this.setState({ parameter: event.target.value })
+	  
 	}
     
 	//after a add button is clicked, will call this eventHandler
-	onAddHandler = (event) => {
-		
-        // validate parameter
-		//Disable the add button
-		this.setState({ disabled: false });
+	onAdd = (event) => {
 
-		//will get the parameter from user
-		//store the entered parameter to a variable
-		 let data = [this.state.existingParameter];
+           // validate parameter
+           //clear the textbox 
+              this.setState(initialState);
+	   //will get the parameter from user
+	   //store the entered parameter to a variable
+	      let data = [this.state.existingParameter];
+	    // Push the stored parameter to the table
 
-		// Push the stored parameter to the table
-		existingParameter.push({ parameter: this.state.parameter });
-    }
+         }
 	
 	componentDidMount() {
-		// when component mounted, start a GET request
-		// to specified URL
-		axios.get(URL) // use axious to fetch data from db
+		// when component mounted, start a GET request to specified URL
+		// use axious to fetch data from db
 		// when we get a response map the body to json
-		.then(response => response.data)
-			// and update the state existingParameter
-		.then(data => this.setState({ data }));
-    }
+		// and update the state with data
+        }
 	
 	const columns  = ['Parameter', 'Actions']
 	
 	render() {
 		return (
 			<div>
-				<Form OnSubmit = { this.onAdd }
+				<Form OnSubmit={ this.onAdd }
 				<Input
 					inputType={"text"}
 					value={this.state.parameter}
 					placeholder={"Enter Parameter...."}
-					onChange={this.handleInputChange}
+					onChange={this.onChange}
 				/>
 				// import button component from control folder
-				<Button>Add</AddButton> 
+                                //Get props and disable the add button 
+				<Button disable={!this.state.paramter} >Add</Button> 
 				// import Grid Component from control folder
 				<Grid columns={columns} data={this.state.existingParameter} /> 
 			</div>
@@ -154,24 +153,26 @@ Possibilities:
 export default EvaluationParameter;
 
 
-../controls/InputField/InputField.js
+../controls/Form/Form.js
 
-// Generic component
-//import the required dependancies
-import React from "react";
-import PropTypes from 'prop-types';
+    // Generic component
+   //import the required dependencies
+     import React from "react";
+     import PropTypes from 'prop-types';
 
-//create a function component
-const Input = (props) => {
+  //create a function component
+    const Input = (props) => {
   
-  return (
+    return (   
+                <form onSubmit={props.onSubmit}
 		<div>
 		<input
 			type={props.inputType} //type of the parameter
 			value={props.value}  // content of the parameter
-			onChange={props.handleChange}  // update the parameter
+			onChange={props.onChange}  // update the parameter
 			placeholder={props.placeholder} /> 
 		</div>
+                </form>
     );
 };
    //Prototypes for the inputs
