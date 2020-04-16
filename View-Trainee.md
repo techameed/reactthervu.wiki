@@ -44,4 +44,13 @@ View trainees list based on **selectedYear**, **selectedBatch**
 ### Implementation Plan - 1
 1. Select year and batch from **option**
 2. Main **year** and **batch** in state
-3. To handle change in year and batch drop down, define **OnYearChangeHandler()** and **OnBatchChangeHandler()**
+3. Define **OnYearChange()** and **OnBatchChange()** to handle **onChange** in select
+4. In OnYearChange(), get target value change year state value 
+   using **setState()**. Once state value is changed invoke **OnTraineeFilter()**
+5. Pass year and batch to **OnTraineeFilter(selectedYear, selectedBatch)** from state
+6. Get **filteredTraineeList** and populate in Grid
+7. In OnBatchChange(), get target value change year state value 
+   using **setState()**. Once state value is changed invoke **OnTraineeFilter()**
+8. Pass year and batch to **OnTraineeFilter(selectedYear, selectedBatch)** from state
+9. Get **filteredTraineeList** and populate in Grid
+
