@@ -32,6 +32,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
 * **LeftPanel.css** to maintain styles for the left side menus
 * Left panel which occupies 20% of width and 90% of height
 * Each menus in left panel should change its background color and text color when it gets hover & clicked 
+
 *** In App.js file **
      
        const roles = {
