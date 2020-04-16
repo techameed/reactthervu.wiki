@@ -8,7 +8,5 @@ To prepare filter component
 1. Create filter.component.js
 2. Create **Filter** component 
 3. Pass **props** to that component
-4. In **return()**, place **option** tag
-### Get props and place props
-1. Place **props** in **value={props.value}** property 
-2. Give values to **option** with **{props.value}** 
+### Get props and set props
+1. Set values to **option** tag from props in return()
