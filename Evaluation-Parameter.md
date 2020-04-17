@@ -130,56 +130,49 @@ Possibilities:
 		// when we get a response map the body to json
 		// and update the state with data
         }
-	
 	const columns  = ['Parameter', 'Actions']
-	
 	render() {
 		return (
 			<div>
-				<Form onSubmit={ this.onAdd }
-				<Input
-					inputType={"text"}
-					value={this.state.parameter}
-					placeholder={"Enter Parameter...."}
-					onChange={this.onChange}
-				/>
-				// import button component from control folder
-                                //Get props and disable the add button 
-				<Button disable={!this.state.paramter} >Add</Button> 
-				// import Grid Component from control folder
-				<Grid columns={columns} data={this.state.existingParameter} /> 
-			</div>
-		);
+			  <Form onSubmit={ this.onAdd }
+			  <Input
+			     inputType={"text"}
+			     value={this.state.parameter}
+			     placeholder={"Enter Parameter...."}
+			     onChange={this.onChange} />
+			   // import button component from control folder
+                           // Get props and disable the add button 
+			     <Button disable={!this.state.paramter} >Add</Button> 
+			   // import Grid Component from control folder
+			     <Grid columns={columns} data={this.state.existingParameter} /> 
+			 </div>
+		 );
 	}
 }
 export default EvaluationParameter;
 
 
 ../controls/Form/Form.js
-
     // Generic component
    //import the required dependencies
-
      import React from "react";
-     
      import PropTypes from 'prop-types';
 
   //create a function component
     const Input = (props) => {
-  
     return (   
-                <form onSubmit={props.onSubmit}
-		<div>
-		<input
-			type={props.inputType} //type of the parameter
-			value={props.value}  // content of the parameter
-			onChange={props.onChange}  // update the parameter
-			placeholder={props.placeholder} /> 
-		</div>
-                </form>
+             <form onSubmit={props.onSubmit}
+	     <div>
+	     <input
+		type={props.inputType} //type of the parameter
+		value={props.value}  // content of the parameter
+		onChange={props.onChange}  // update the parameter
+		placeholder={props.placeholder} /> 
+	     </div>
+             </form>
     );
 };
-   //Prototypes for the inputs
+    //Prototypes for the inputs
 	Input.propTypes = {
 		inputType: React.PropTypes.string,
 		onchange: React.PropTypes.func,
