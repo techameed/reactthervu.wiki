@@ -71,5 +71,7 @@ View trainees list based on **selectedYear**, **selectedBatch**
 7. In onChangeBatch(), get target value change year state value 
    using **setState()**. Once state value is changed invoke **onFilterTrainee()**
 8. Pass year and batch to **onFilterTrainee(selectedYear, selectedBatch)** from state
-9. Get **filteredTraineeList** and populate in Grid
+9. Get **filteredTraineeList** and set to **traineeDetails** in state 
+10. Populate Grid Component with **traineeDetails** in state 
+
 
