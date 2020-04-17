@@ -19,105 +19,70 @@
 1. When User clicks the add button without mentioning the course in the textbox, then it should display "Textbox value can't be empty"
 
 ### IMPLEMENTATION
-**FileName** : TextBoxInput.js          
-**Folder** : Control
+class CoursePage extends React.Component {
+    constructor(props){
+       super(props);
 
-import React from 'react';
+       this.state = {
+           courseName: " ",
+           courseNameError: " "
+       }
+      }
+	
+	canBeSubmitted() {
+              const courseName = this.state;
+               return (
+		     if(courseName.length > 0)
+               );
+         }
 
-const TextBoxInput = () => {
 
-     return(
-      <div>
-      <form>
-      <input type="text" placeholder="Give something as per your requirement"/> 
-      </form>
-      </div>
-    ); 
-}
+       handleValidation(){
+             let courseName = this.state.courseName;
+             let courseNameError = {};
+             let formIsValid = true;
 
-export default TextBoxInput;
+            if(typeof courseName["courseName"] !== "undefined"){
+                 if(!courseName["courseName"].match(/^[a-zA-Z]+$/)){
+                      formIsValid = false;
+                      courseNameError["courseName"] = "Only letters";
+                 }        
+            }
+      
+           this.setState({courseNameError: courseNameError});
+           return formIsValid;
+           }
 
-**FileName** : ButtonText.js          
-**Folder** : Control
-
-import React from 'react';
-
-const ButtonComponent = (props) => {
-
-      return 
-      <div>
-      <button>Add</button>
-      </div>
-}
-
-export default ButtonComponent;
-
-**Filename**: ValidationForm.js
-**Folder**: course
-
-import React from 'react';
-
-import ButtonText from './Control/ButtonText';
-
-import TextBoxInput from './Control/TextBoxInput';
-
-class ValidationForm extends Component {
-
-        const initialState = {
-            courseName: " ",
-            courseNameError: " ";   
-        };
-
-state = initialState;
-
-    validate = () => {
-     let courseNameError = " ";
-      if(!this.state.courseName) {
-      courseNameError = "Enter the course name";
-}
-};
-
-        handleChange = event => {
-            const isCheckbox = event.target.type === "checkbox";
-            this.setState({
-                [event.target.courseName]: isCheckbox
-                ? event.target.checked
-                : event.target.value
-           });
-        };
-
-        handleSubmit = event => {
-             event.preventDefault();
-             const isValid = this.validate();
-             if(isValid) {
-                 console.log(this.state);
+            handleSubmit(e){
+		if(!this.canBeSubmitted()) {
+			e.preventDefault();
+			return;
+		}
              }
-         };
 
+              handleChange(courseField, event){         		
+                 let field = this.state.field;
+                 field[courseField] = event.target.value;        
+                 this.setState({field});
+              }
 
-    render() {
-      return(
-         <form onSubmit={this.handleSubmit}>
-                <div>
-                <input 
-                type="text" 
-                courseName="course name"
-                placeholder="Enter Course name"
-                value={this.state.courseName}
-                onChange={this.handleChange}/>
-                <div style={{color: "red"}}>{this.state.courseNameError}</div>
-                </div>
-            </form>
-            <Button/>
-);
-}
-}
-
-
-
-
-
-
-
-
+          render(){   
+		const isEnabled = this.canBeSubmitted();
+                return (
+                     <div>           
+                     <form onSubmit= {this.handleSubmit.bind(this)}>
+	             <div>
+                     <input 
+                     type="text"  
+                     placeholder="Enter Course Name" 
+                     onChange={this.handleChange.bind(this, "name")} 
+                     value={this.state.fields["courseName"]}/>
+                     <span style={{color: "red"}}>{this.state.errors["name"]}</span>
+		     </div>  
+		     <button disabled={!isEnabled}>Add</button>
+                    </form>
+	            </div>
+               )
+           }
+         }
 
