@@ -46,20 +46,20 @@ Create a left panel it should be static for all other pages in thervu applicatio
       Class SideDrawer extends Component {
         constructor() {
            super();
-           state = {
+           this.state = {
              admin : [
-                   { name :  'Configure Subcourse', icon : 'IoIosSettings'}
-                   { name : 'View Evaluation', icon : 'FaRegEye' },
-                   { name : 'Assign Evaluator', icon : ' MdTagFaces ' },
-                   { name : 'Logout', icon : 'IoIosLogOut' }
+                   { name :  'Configure Subcourse', icon : IoIosSettings'},
+                   { name : 'View Evaluation', icon : FaRegEye },
+                   { name : 'Assign Evaluator', icon : MdTagFaces},
+                   { name : 'Logout', icon : IoIosLogOut}
                  ],
             trainee : [
-                     { name : 'View Evaluation', icon : 'FaRegEye' }, 
-                     { name : 'Logout', icon : 'IoIosLogOut' }
+                     { name : 'View Evaluation', icon : FaRegEye }, 
+                     { name : 'Logout', icon : IoIosLogOut}
                    ],
             evaluator : [
-                       { name : 'View Evaluation', icon : 'FaRegEye' }, 
-                       { name : 'Logout', icon : 'IoIosLogOut' } 
+                       { name : 'View Evaluation', icon : FaRegEye }, 
+                       { name : 'Logout', icon : IoIosLogOut } 
                      ],
          
             showmenu : false,
@@ -88,9 +88,11 @@ Create a left panel it should be static for all other pages in thervu applicatio
                   this.state.showMenu
                  ? (
                   <div className="dropdown-container">
-                    <a href="#">Link 1</a>
-                    <a href="#">Link 2</a>
-                    <a href="#">Link 3</a>
+                    <ul>
+                      <li><a href="#">Link 1</a></li>
+                      <li><a href="#">Link 2</a></li>
+                      <li><a href="#">Link 3</a></li>
+                   </ul> 
                  </div>
                  )
                   : (
@@ -111,8 +113,8 @@ Create a left panel it should be static for all other pages in thervu applicatio
        return(
             admin.map(tab =>(
             <div className= 'menu'>
-              <{tab.icon} className= "menu-icon"/>
-              <span className="menu">
+              <tab.icon className= "menu-icon"/>
+              <span className="sidebar-menu">
                 <a href="#services">{tab.name}</a>
               </span>
             </div>
