@@ -42,10 +42,9 @@ Event : OnRemove()
 Possibilities:
 
 	1. Selected button is remove.
-
 		possibilities:
 			1.1. Only one parameter in the grid
-	
+
 			1.2. More than one parameter in the grid
 
 Event : OnEdit() 
@@ -149,6 +148,11 @@ Possibilities:
 		 );
 	}
 }  export default EvaluationParameter;
+
+
+
+
+
 
 ../controls/Form/Form.js
  // Import the required dependencies
