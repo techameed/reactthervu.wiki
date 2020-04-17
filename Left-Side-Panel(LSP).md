@@ -48,18 +48,18 @@ Create a left panel it should be static for all other pages in thervu applicatio
            super();
            state = {
              admin : [
-                   { name = 'Configure Subcourse', icon = 'IoIosSettings'}
-                   { name = 'View Evaluation', icon = 'FaRegEye' },
-                   { name = 'Assign Evaluator', icon = ' MdTagFaces ' },
-                   { name = 'Logout', icon = 'IoIosLogOut' }
+                   { name :  'Configure Subcourse', icon : 'IoIosSettings'}
+                   { name : 'View Evaluation', icon : 'FaRegEye' },
+                   { name : 'Assign Evaluator', icon : ' MdTagFaces ' },
+                   { name : 'Logout', icon : 'IoIosLogOut' }
                  ],
             trainee : [
-                     { name = 'View Evaluation', icon = 'FaRegEye' }, 
-                     { name = 'Logout', icon = 'IoIosLogOut' }
+                     { name : 'View Evaluation', icon : 'FaRegEye' }, 
+                     { name : 'Logout', icon : 'IoIosLogOut' }
                    ],
             evaluator : [
-                       { name = 'View Evaluation', icon = 'FaRegEye' }, 
-                       { name = 'Logout', icon = 'IoIosLogOut' } 
+                       { name : 'View Evaluation', icon : 'FaRegEye' }, 
+                       { name : 'Logout', icon : 'IoIosLogOut' } 
                      ],
          
             showmenu : false,
@@ -123,25 +123,25 @@ Create a left panel it should be static for all other pages in thervu applicatio
        
 * **In SideDrawer.css**
 
-  .drawer {
-    width: 200px ;
-    height: 100vh;
-    background: black;
-    color: white;
-  }
+     .drawer {
+        width: 200px ;
+        height: 100vh;
+        background: black;
+        color: white;
+     }
  
- .menu {
-   padding-left: 1rem;
-  }
+    .menu {
+        padding-left: 1rem;
+     }
 
-  .menu-icon{
-    color:white;
-    width: 40px;
-    height: 40px;
-    float: left;
-    margin-left: 0px;
-    justify-self: space-between;
-  }
+    .menu-icon{
+       color:white;
+       width: 40px;
+       height: 40px;
+       float: left;
+       margin-left: 0px;
+       justify-self: space-between;
+    }
 
 2. **_It should have collapsible and non collapsible menus in it_**
 
