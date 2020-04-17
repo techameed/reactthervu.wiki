@@ -43,62 +43,71 @@ Create a left panel it should be static for all other pages in thervu applicatio
       import {LeftPanel} from ./Menu/SideDrawer.component.js;
       
       
-      Class SideDrawer extends Component {
+      import React, {Component} from 'react';
+import { FaRegEye, FaDatabase } from "react-icons/fa";
+import {  IoIosLogOut } from "react-icons/io";
+import { GoChevronLeft } from "react-icons/go";
+import { MdTagFaces } from "react-icons/md";
+import "./SideDrawer.css"
+import  SideMenus from "../Menu/SideMenus.js";
+      
+// IoIosSettings,   
+      class SideDrawer extends Component {
         constructor() {
            super();
            this.state = {
              admin : [
-                   { name :  'Configure Subcourse', icon : IoIosSettings'},
-                   { name : 'View Evaluation', icon : FaRegEye },
-                   { name : 'Assign Evaluator', icon : MdTagFaces},
-                   { name : 'Logout', icon : IoIosLogOut}
+                { name: 'Configure Subcourse', icon: FaRegEye },
+                { name: 'View Evaluation', icon: FaDatabase },
+                { name: 'Assign Evaluator', icon: MdTagFaces },
+                { name: 'Logout', icon: IoIosLogOut }
                  ],
             trainee : [
-                     { name : 'View Evaluation', icon : FaRegEye }, 
-                     { name : 'Logout', icon : IoIosLogOut}
+                     { name : 'View Evaluation' }, 
+                     { name : 'Logout' }
                    ],
             evaluator : [
-                       { name : 'View Evaluation', icon : FaRegEye }, 
-                       { name : 'Logout', icon : IoIosLogOut } 
+                       { name : 'View Evaluation'}, 
+                       { name : 'Logout'} 
                      ],
+
+            changeIcon : [
+                   {icon : MdTagFaces}
+            ],
          
             showmenu : false,
  
-        }
+        };
      }
 
-        showMenu = (event) => {
-         event.preventDefault();
-    
-         this.setState({ showMenu: true }, () => {
-           document.addEventListener('click', this.closeMenu);
-         });
-       }
-  
-       closeMenu = () => {
-          this.setState({ showMenu: false }, () => {
-         document.removeEventListener('click', this.closeMenu);
-       });
-      }
-     
-        render(){
+        showMenu = () => {
+            
+            this.setState({ showmenu: !this.state.showmenu }
+            );
+        }
+
+        render() {
          return(
            <div className='drawer'>
-                <FaDatabase className="android-icon"/> 
-                <span className="menu">
-                  <a href="#about">Master Data</a>
-                  <GoChevronLeft className="arrow-icon" onClick={this.showMenu}/>
-                </span>
+               <div className="Collapsive-menu">
+                    <FaDatabase className="android-icon"/> 
+                    <span className = "mainmenu">
+                    Master Data
+                    <GoChevronLeft className="arrow-icon" onClick={this.showMenu}/>
+                    </span>
+                </div>   
 
                 {
-                  this.state.showMenu
+                  this.state.showmenu
                  ? (
-                  <div className="dropdown-container">
-                    <ul>
-                      <li><a href="#">Link 1</a></li>
-                      <li><a href="#">Link 2</a></li>
-                      <li><a href="#">Link 3</a></li>
-                   </ul> 
+                  <div className="dropdown-content">
+                        <ul >
+                            <li><a href="#">Course</a></li>
+                            <li><a href="#source">Evaluation Parameter</a></li>   
+                            <li><a href="#">Evaluator</a></li>  
+                            <li><a href="#source">Trainee</a></li> 
+                        </ul>
+                   
                  </div>
                  )
                   : (
@@ -106,11 +115,13 @@ Create a left panel it should be static for all other pages in thervu applicatio
                  )
               }
                
-             <LeftPanel admin= {this.state.admin}/>
+             <SideMenus admin= {this.state.admin}/>
            </div>
          );
         }  
       }
+
+      export default SideDrawer;
 
 * **In SideMenus.js file**
 
