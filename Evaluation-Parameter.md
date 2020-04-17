@@ -159,7 +159,9 @@ export default EvaluationParameter;
 
     // Generic component
    //import the required dependencies
+
      import React from "react";
+     
      import PropTypes from 'prop-types';
 
   //create a function component
