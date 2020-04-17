@@ -67,13 +67,19 @@ Create a left panel it should be static for all other pages in thervu applicatio
         }
      }
 
-        showMenu = (event) => {
-           event.preventDefault();
+        showMenu(event) {
+         event.preventDefault();
     
-           this.setState({
-             showMenu: true,
-          });
+         this.setState({ showMenu: true }, () => {
+           document.addEventListener('click', this.closeMenu);
+         });
        }
+  
+       closeMenu() {
+          this.setState({ showMenu: false }, () => {
+         document.removeEventListener('click', this.closeMenu);
+       });
+      }
      
         render(){
          return(
