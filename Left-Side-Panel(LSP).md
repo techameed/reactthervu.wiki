@@ -28,11 +28,11 @@ Create a left panel it should be static for all other pages in thervu applicatio
 1. **_To create a dynamic left side panel_** 
 
 * creating Menu folder to maintain my components and container
-* create SideDrawer.container.js as a class component to maintain my state
-* create SideDrawer.component.js and SideDrawer.css files 
+* create  a container SideDrawer.js as a class component to maintain my state
+* create a component SideMenus.js and SideDrawer.css files 
 * SideDrawer panel should have both collapsible and non-collapsible menus
 
-*** In  SideDrawer.container.js file **
+*** In  SideDrawer.js file **
 
       import React, {Component} from 'react';
       import { FaRegEye, FaDatabase } from "react-icons/fa";
@@ -104,7 +104,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
         }  
       }
 
-* **In SideDrawer.component.js file**
+* **In SideDrawer.js file**
 
        const menus = (admin) => {
         
@@ -121,7 +121,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
      }
    export default menus; 
        
-* **In SideDrawer.component.css**
+* **In SideDrawer.css**
 
   .drawer {
     width: 200px ;
