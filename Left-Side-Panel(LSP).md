@@ -151,7 +151,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
 * Inner menus also will maintain in seperate const subMenus variable
 * Like wisw icons also maintians in seperate const logo variable 
 * Other four menus are non-collapsible 
-* These things are also will maintain in the  **LeftPanel.js** file
+* These things are also will maintain in the  **SideMenus.js** file
 * Inside the return scope create a div element it should be like wrapper, all the menu contents must be inside this wrapper and its placed in next to each other.
 * Inside the div each menu is binded with the respective logo (for that logo use react-icons or other images).
 
