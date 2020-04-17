@@ -104,7 +104,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
         }  
       }
 
-* **In SideDrawer.js file**
+* **In SideMenus.js file**
 
        const menus = (admin) => {
         
