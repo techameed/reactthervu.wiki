@@ -67,7 +67,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
         }
      }
 
-        showMenu(event) {
+        showMenu = (event) => {
          event.preventDefault();
     
          this.setState({ showMenu: true }, () => {
@@ -75,7 +75,7 @@ Create a left panel it should be static for all other pages in thervu applicatio
          });
        }
   
-       closeMenu() {
+       closeMenu = () => {
           this.setState({ showMenu: false }, () => {
          document.removeEventListener('click', this.closeMenu);
        });
