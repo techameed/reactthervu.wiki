@@ -33,25 +33,16 @@ Create a left panel it should be static for all other pages in thervu applicatio
 * SideDrawer panel should have both collapsible and non-collapsible menus
 
 *** In  SideDrawer.js file **
-
+      
+      
       import React, {Component} from 'react';
       import { FaRegEye, FaDatabase } from "react-icons/fa";
-      import { IoIosSettings, IoIosLogOut } from "react-icons/io";
+      import {  IoIosLogOut } from "react-icons/io";
       import { GoChevronLeft } from "react-icons/go";
       import { MdTagFaces } from "react-icons/md";
-      import "./LeftSidePanel.css";
-      import {LeftPanel} from ./Menu/SideDrawer.component.js;
+      import "./SideDrawer.css"
+      import  SideMenus from "../Menu/SideMenus.js";
       
-      
-      import React, {Component} from 'react';
-import { FaRegEye, FaDatabase } from "react-icons/fa";
-import {  IoIosLogOut } from "react-icons/io";
-import { GoChevronLeft } from "react-icons/go";
-import { MdTagFaces } from "react-icons/md";
-import "./SideDrawer.css"
-import  SideMenus from "../Menu/SideMenus.js";
-      
-// IoIosSettings,   
       class SideDrawer extends Component {
         constructor() {
            super();
