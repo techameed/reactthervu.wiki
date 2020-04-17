@@ -148,17 +148,14 @@ Possibilities:
 			 </div>
 		 );
 	}
-}
-export default EvaluationParameter;
-
+}  export default EvaluationParameter;
 
 ../controls/Form/Form.js
     // Generic component
-   //import the required dependencies
+    // Import the required dependencies
      import React from "react";
      import PropTypes from 'prop-types';
-
-  //create a function component
+    //create a function component
     const Input = (props) => {
     return (   
              <form onSubmit={props.onSubmit}
@@ -172,10 +169,10 @@ export default EvaluationParameter;
              </form>
     );
 };
-    //Prototypes for the inputs
+       //Prototypes for the inputs
 	Input.propTypes = {
 		inputType: React.PropTypes.string,
-		onchange: React.PropTypes.func,
+		onChange: React.PropTypes.func,
 		value: React.PropTypes.string,
 		placeholder: React.PropTypes.string,
 	};
