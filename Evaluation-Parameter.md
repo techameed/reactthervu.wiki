@@ -91,7 +91,7 @@ Possibilities:
 	}
 	 
        //when input field is given,it gets validated which is invoked in add eventHandler
-      **onValidation** = () => {
+      onValidation = () => {
 
 		const  patternValidator = "[a-zA-Z]+"; // Pattern to validate alphanumeric, uppercase/lowercase
 		// If entered parameter matches with patternValidator
@@ -103,7 +103,7 @@ Possibilities:
 	}
 	
 	// a click  on the input field and starts typing, will call this eventHandler
-	**onChange** = (event) => {
+	onChange = (event) => {
 		
 	   //the current text in the input field is changed in state using setstate 
 	   this.setState({ parameter: event.target.value })
@@ -111,11 +111,11 @@ Possibilities:
 	}
     
 	//after a add button is clicked, will call this eventHandler
-	**onAdd** = (event) => {
+	onAdd = (event) => {
 
            // validate parameter
            const isValid = this.onValidation // invoked the validation function
-          if (isValid) { //conditions get satisfied
+             if (isValid) { //conditions get satisfied
                //will get the parameter 
 	       //store the entered parameter to a variable
 	          let data = [this.state.existingParameter];
