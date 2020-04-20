@@ -65,7 +65,6 @@
 
   return (
 	
-      <form onSubmit={props.onSubmit}>
        
          <div>
 
