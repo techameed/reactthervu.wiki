@@ -1,7 +1,7 @@
 # Heading
 * Drop Down Component
 * @param - props
-* props contain id, defaultValue, change, list
+* props contain id, value, onChange, list
 * sample props
     1. const id = "year";
     2. const value = "2018";
@@ -13,8 +13,8 @@
                                  ]
                       }
 * sample usage < DropDown id={id} 
-                         value={defaultValue} 
-                         onChange= {change} 
+                         value={value} 
+                         onChange= {onChange} 
                          list={list} />  
 # Problem Statement
 To prepare drop down component
