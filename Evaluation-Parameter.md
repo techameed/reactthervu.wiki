@@ -90,7 +90,7 @@ Possibilities:
 	}
 	 
        //when input field is given,it gets validated which is invoked in add eventHandler
-      onFormValidation = () => {
+      onValidateParameter = () => {
 
 		const  patternValidator = "[a-zA-Z]+"; // Pattern to validate alphanumeric, uppercase/lowercase
 		// If entered parameter matches with patternValidator
@@ -115,7 +115,7 @@ Possibilities:
 	onAdd = (event) => {
 
            // validate parameter
-           const isValid = this.onFormValidation // invoked the validation function
+           const isValid = this.onValidateParameter // invoked the validation function
              if (isValid) { //conditions get satisfied
                //will get the parameter 
 	       //store the entered parameter to a variable
@@ -201,7 +201,7 @@ Possibilities:
            placeholder={placeholder}/>
 
 
-###   //import the required dependancies
+###   //import the required dependencies
      
      import React from "react";
      import PropTypes from 'prop-types';
