@@ -19,6 +19,10 @@
 1. When User clicks the add button without mentioning the course in the textbox, then it should display "Textbox value can't be empty"
 
 ### IMPLEMENTATION
+import Grid from '../controls/Grid/Grid.js';
+import Input from '../controls/Input/Input.js';
+import ButtonComponent '../controls/ButtonComponent/ButtonComponent.js';
+
 class CoursePage extends React.Component {
 
        constructor(props) {		
