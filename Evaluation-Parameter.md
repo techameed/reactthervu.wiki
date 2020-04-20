@@ -69,7 +69,7 @@ Possibilities:
 
 	// create a class based component
 	import Grid from '../controls/Grid/Grid.js';
-	import Input from '../controls/Form/Form.js';
+	import Input from '../controls/Input/Input.js';
 	import classes from 'EvaluationParameter.module.css';
 
         //set state in initial value
@@ -90,7 +90,7 @@ Possibilities:
 	}
 	 
        //when input field is given,it gets validated which is invoked in add eventHandler
-      onValidation = () => {
+      onFormValidation = () => {
 
 		const  patternValidator = "[a-zA-Z]+"; // Pattern to validate alphanumeric, uppercase/lowercase
 		// If entered parameter matches with patternValidator
@@ -113,7 +113,7 @@ Possibilities:
 	onAdd = (event) => {
 
            // validate parameter
-           const isValid = this.onValidation // invoked the validation function
+           const isValid = this.onFormValidation // invoked the validation function
              if (isValid) { //conditions get satisfied
                //will get the parameter 
 	       //store the entered parameter to a variable
@@ -151,7 +151,7 @@ Possibilities:
 }  export default EvaluationParameter;
 
 
-../controls/Form/Form.js
+../controls/Input/Input.js
 
      // Import the required dependencies
      import React from "react";
