@@ -166,7 +166,8 @@ Possibilities:
 
 ## Implementation Plan: 
 
-Generic input component
+### Generic input component
+
  * @param - props
  * props contains type,value,eventhandler and placeholder
  * sample props
@@ -200,12 +201,12 @@ Generic input component
            placeholder={placeholder}/>
 
 
-  //import the required dependancies
+###   //import the required dependancies
      
      import React from "react";
      import PropTypes from 'prop-types';
 
-  //create a function component
+  ### //create a function component
 
   const Input = (props) => {
 
@@ -229,7 +230,7 @@ Generic input component
     );
 };
    
-   //Prototypes for the inputs
+   ### //Prototypes for the inputs
 	
       Input.propTypes = {
 		inputType: React.PropTypes.string,
