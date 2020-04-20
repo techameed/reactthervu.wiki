@@ -38,7 +38,7 @@ class CoursePage extends React.Component {
          }
 
 
-       handleValidation(){
+       onValidateInputParameter(){
              let courseName = this.state.courseName;
              let courseNameError = {};
              let formIsValid = true;
@@ -54,14 +54,14 @@ class CoursePage extends React.Component {
            return formIsValid;
            }
 
-            handleSubmit(e){
+            onSubmit(e){
 		if(!this.canBeSubmitted()) {
 			e.preventDefault();
 			return;
 		}
              }
 
-              handleChange(courseField, event){         		
+              onChange(courseField, event){         		
                  let field = this.state.field;
                  field[courseField] = event.target.value;        
                  this.setState({field});
@@ -71,12 +71,12 @@ class CoursePage extends React.Component {
 		const isEnabled = this.canBeSubmitted();
                 return (
                      <div>           
-                     <form onSubmit= {this.handleSubmit.bind(this)}>
+                     <form onSubmit= {this.onSubmit.bind(this)}>
 	             <div>
                      <input 
                      type="text"  
                      placeholder="Enter Course Name" 
-                     onChange={this.handleChange.bind(this, "name")} 
+                     onChange={this.onChange.bind(this, "name")} 
                      value={this.state.fields["courseName"]}/>
                      <span style={{color: "red"}}>{this.state.errors["name"]}</span>
 		     </div>  
