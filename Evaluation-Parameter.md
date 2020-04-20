@@ -162,7 +162,7 @@ Possibilities:
     * Create a functional component 
     * It receives props from parent component
     * The values are set in the Input tag
-    * Prototypes are set to the input as props validation or checking the type
+    * Prototypes are set to the input for checking the type
 
 ## Implementation Plan: 
 
@@ -177,19 +177,22 @@ Possibilities:
 		{
 			type: 'text',
 			value: 'System Environment',
-			placeholder: 'Enter a parameter'
+			placeholder: 'Enter a parameter',
+                        onChange: function
 		},
 	
             	{
 			type: 'text',
 			value: 'Thought Process',
-			placeholder: 'Enter a parameter'
+			placeholder: 'Enter a parameter',
+                        onChange: function
 		},
 	
          	{
 			type: 'text',
 			value: 'Caliber',
-			placeholder: 'Enter a parameter'
+			placeholder: 'Enter a parameter',
+                        onChange: function
 		}
 	]
  * sample usage:
@@ -197,7 +200,7 @@ Possibilities:
         <Input
     	   type ={type} 
            value={value}
-	   onChange={eventhandler}
+	   onChange={function}
            placeholder={placeholder}/>
 
 
