@@ -26,21 +26,22 @@ When trainees list were imported
 7. And pass **previousYear**, **previousBatch** from state to **onFilterTrainee(previousYear, previousBatch)**
 ### Implementation Plan - 2
 1. Import **dropDown.component.js**
-2. Maintain **YearBatchDetails** in state
+2. Maintain **yearDetails** and **batchDetails** in state
 3. In **componentDidMount()** get year and batches available from database
-4. Store it in a **yearAndBatches** variable, set **yearAndBatches** to **YearBatchDetails** in state
+4. Store it in a **yearAndBatches** variable, set **yearAndBatches.year** to **yearDetails** in state
+4. And, set **yearAndBatches.batch** to **batchDetails** in state
 5. In **return()**, year and batches are separated as two drop drowns using **<****DropDown****>** component
 6. Get **previousYear** and **previousBatch** from state 
 7. Pass **previousYear**, **previousBatch** to **value** parameter dynamically to **<****DropDown****>** in **return()**
 8. Pass properties to **<****DropDown****>**
      1. If year filter, then **<** **DropDown**
-                                    **details={yearBatchDetails.year}**
+                                    **details={yearDetails}**
                                     **defaultValue={previousYear}**
                                     **change={onChangeYear}**
                                     **id="year"**
                              **>**
      2. If batch filter, then **<** **DropDown**
-                                    **details={yearBatchDetails.batch}**
+                                    **details={batchDetails}**
                                     **defaultValue={previousYear}**
                                     **change={onChangeBatch}**
                                     **id="batch"**
