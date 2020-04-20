@@ -72,10 +72,7 @@ Possibilities:
 	import Input from '../controls/Input/Input.js';
 	import classes from 'EvaluationParameter.module.css';
 
-        //set state in initial value
-        const initialState = {
-          parameter=''
-        }
+        
         // create a class based component
 	class EvaluationParameter extends Component {
           constructor() {
@@ -110,6 +107,12 @@ Possibilities:
 	   this.setState({ parameter: event.target.value })
 	  
 	}
+        
+         resetParameter() {
+		this.setState({
+		 parameter : ''
+		});
+         }
     
 	//after a add button is clicked, will call this eventHandler
 	onAdd = (event) => {
@@ -121,8 +124,9 @@ Possibilities:
 	       //store the entered parameter to a variable
 	          let data = [this.state.existingParameter];
 	       // Push the stored parameter to the grid
-               //clear the textbox,
-               this.setState(initialState);
+               //clear the textbox
+               
+               this.resetParameter();
          }
 	
 	componentDidMount() {
@@ -131,7 +135,7 @@ Possibilities:
 		// when we get a response map the body to json
 		// and update the state with data
         }
-	const columns  = ['Parameter', 'Actions']
+	//const columns  = ['Parameter', 'Actions']
 	render() {
 		return (
 			<div>
