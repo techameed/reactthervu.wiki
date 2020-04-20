@@ -38,7 +38,7 @@ const {
 ### Get props and set props
 1. Set values to **select** and **option** tag from destructured props in return()
 2. Check list length 
-3. If length is not equal to zero, then display props.list value else default value
+3. If length is not equal to zero, then display list value else default value
     * < select id={id}  value={value} onChange={onChange} >
        {
           list.length !== 0 ? list.map()(year/batch => (<option>{year/batch}</option>))
