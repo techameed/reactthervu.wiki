@@ -48,7 +48,7 @@ To add the evaluator with  subcouse by the admin.
             this.handleChangeEvaluatorName = this.handleChangeEvaluatorName.bind(this);
           }
 	    handleChangeEvaluatorName(event){
-                if(e.target.value.match([a-ZA-z ])!=null) {
+                if(event.target.value.match([a-ZA-z ])!=null) {
                     this.setState({EvaluatorName: event.target.value});
                 }
           }
