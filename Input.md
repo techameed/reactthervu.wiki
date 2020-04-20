@@ -14,7 +14,7 @@
 ### Generic input component
 
  * @param - props
- * props contains type,value,eventhandler and placeholder
+ * props contains type,value,onChange,onSubmit and placeholder
  * sample props
  * const input = [
 
@@ -23,6 +23,7 @@
 			value: 'System Environment',
 			placeholder: 'Enter a parameter',
                         onChange: function
+
 		},
 	
             	{
@@ -30,6 +31,7 @@
 			value: 'Thought Process',
 			placeholder: 'Enter a parameter',
                         onChange: function
+                        onSubmit: function
 		},
 	
          	{
@@ -37,6 +39,7 @@
 			value: 'Caliber',
 			placeholder: 'Enter a parameter',
                         onChange: function
+                        onSubmit: function
 		}
 	]
  * sample usage:
@@ -45,6 +48,7 @@
     	   type ={type} 
            value={value}
 	   onChange={function}
+           onSubmit={function}
            placeholder={placeholder}/>
 
 
@@ -72,7 +76,9 @@
                 value={props.value}  // content of the parameter
 					
                 onChange={props.onChange}  // update the parameter
-					
+		
+		 onSubmit={props.onSubmit}  // submit the parameter
+	
                 placeholder={props.placeholder} /> 
  
          </div>
@@ -83,7 +89,8 @@
 	
       Input.propTypes = {
 		inputType: React.PropTypes.string,
-		onchange: React.PropTypes.func,
+		onChange: React.PropTypes.func,
+                onSumbit: React.PropTypes.func,
 		value: React.PropTypes.string,
 		placeholder: React.PropTypes.string,
 	};
