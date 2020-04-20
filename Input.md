@@ -23,7 +23,7 @@
 			value: 'System Environment',
 			placeholder: 'Enter a parameter',
                         onChange: function
-
+                        onSubmit: function
 		},
 	
             	{
@@ -77,7 +77,7 @@
 					
                 onChange={props.onChange}  // update the parameter
 		
-		 onSubmit={props.onSubmit}  // submit the parameter
+		onSubmit={props.onSubmit}  // submit the parameter
 	
                 placeholder={props.placeholder} /> 
  
