@@ -15,7 +15,7 @@ When trainees list were imported
 4. Maintain **traineeDetail** in state
 4. Create a method **onFilterTrainee()** in **ViewTrainee**
      1. Pass **selectedYear**, **selectedBatch** as parameters to **onFilterTrainee** method
-     2. Get trainees list and set to **traineeDetail** in state
+     2. Get trainees list from db and set to **traineeDetail** in state
      3. Filter trainees based on **selectedBatch**, **selectedYear** 
           1. Get trainees based on **selectedYear**, **selectedBatch** using **filter()**
           2. Store Filtered trainees in a **filteredTraineeList** 
