@@ -96,9 +96,11 @@ Possibilities:
 		// If entered parameter matches with patternValidator
 		if (patternValidator accepts parameter) {
 		// parameter is valid
-                // It returns true 
-		} 
-       // returns false
+          	} else {
+                //parameter is invalid
+                //pop up message "Parameter can't be alphanumeric"
+                }
+       
 	}
 	
 	// a click  on the input field and starts typing, will call this eventHandler
