@@ -4,3 +4,4 @@
 * [Evaluator](https://github.com/techameed/reactthervu/wiki/Evaluator)
 * [Evaluation](https://github.com/techameed/reactthervu/wiki/Evaluation)
 * [Trainee](https://github.com/techameed/reactthervu/wiki/Trainee)
+* [Controls](https://github.com/techameed/reactthervu/wiki/Controls)
