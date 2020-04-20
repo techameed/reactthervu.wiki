@@ -28,8 +28,11 @@ To prepare drop down component
 3. Pass **props** to that component
 ### Get props and set props
 1. Set values to **select** and **option** tag from props in return()
+2. Check props.list length 
+3. If length is not equal to zero, then display props.list value else default value
     * < select id={props.id}  value={props.defaultValue} onChange={props.change} >
        {
-          props.list.map()(year/batch => (<option>{year/batch}</option>))
+          props.list.length !== 0 ? props.list.map()(year/batch => (<option>{year/batch}</option>))
+                                  : (<option>No data found</option>)
        } 
      < select/>
