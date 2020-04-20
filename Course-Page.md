@@ -21,69 +21,66 @@
 ### IMPLEMENTATION
 class CoursePage extends React.Component {
 
-    constructor(props){
-       super(props);
+       constructor(props) {		
+          super(props);
 
-       this.state = {
-           courseName: " ",
-           courseNameError: " "
+           this.state = {
+              courseName: {},
+              courseNameError: {}
+           }
        }
-      }
 	
 	canBeSubmitted() {
-              const courseName = this.state;
-               return (
-		     if(courseName.length > 0)
-               );
+           let courseName = this.state;
+		return (
+			if(courseName.length > 0)
+                );
+        }
+
+       handleValidation() {
+          let courseName = this.state.courseName;
+          let courseNameError = this.state.courseNameError;
+          let formIsValid = true;
+        
+         if(typeof courseName["courseName"] !== "undefined") {
+             if(!courseName["courseName"].match(/^[a-zA-Z]+$/)) {
+                formIsValid = false;
+                courseNameError["courseName"] = "Only letters";
+             }        
          }
-
-
-       onValidateInputParameter(){
-             let courseName = this.state.courseName;
-             let courseNameError = {};
-             let formIsValid = true;
-
-            if(typeof courseName["courseName"] !== "undefined"){
-                 if(!courseName["courseName"].match(/^[a-zA-Z]+$/)){
-                      formIsValid = false;
-                      courseNameError["courseName"] = "Only letters";
-                 }        
-            }
       
-           this.setState({courseNameError: courseNameError});
-           return formIsValid;
-           }
+          this.setState({courseNameError: courseNameError});
+          return formIsValid;
+       }
+	
+        handleSubmit(event) {
+           if(this.canBeSubmitted()) {
+	       event.preventDefault();
+	    } else {
+	       alert.show("Please enter course name")
+	    }
+        }
 
-            onSubmit(e){
-		if(!this.canBeSubmitted()) {
-			e.preventDefault();
-			return;
-		}
-             }
+        handleChange(courseField, event) {         		
+           let courseName = this.state.courseName;
+           courseName[courseField] = event.target.value;        
+           this.setState({courseName});
+       }
 
-              onChange(courseField, event){         		
-                 let field = this.state.field;
-                 field[courseField] = event.target.value;        
-                 this.setState({field});
-              }
-
-          render(){   
-		const isEnabled = this.canBeSubmitted();
-                return (
-                     <div>           
-                     <form onSubmit= {this.onSubmit.bind(this)}>
-	             <div>
-                     <input 
-                     type="text"  
-                     placeholder="Enter Course Name" 
-                     onChange={this.onChange.bind(this, "name")} 
-                     value={this.state.fields["courseName"]}/>
-                     <span style={{color: "red"}}>{this.state.errors["name"]}</span>
-		     </div>  
-		     <button disabled={!isEnabled}>Add</button>
-                    </form>
-	            </div>
-               )
-           }
-         }
+       render() {
+	  const isEnabled = this.canBeSubmitted();
+          return (
+            <div>           
+                <form onSubmit= {this.handleSubmit.bind(this)}>
+	              <input type="text" 
+   		             placeholder="Enter Course Name"
+                         onChange={this.handleChange.bind(this, "name")} 
+		             value={this.state.fields["name"]}/>
+                <span style={{color: "red"}}>{this.state.courseNameError["courseNameError"]}</span>
+		<button disabled={!isEnabled}>Add</button>
+                </form>
+            </div>
+         )
+       }
+}
 
