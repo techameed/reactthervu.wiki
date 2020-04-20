@@ -37,13 +37,13 @@ When trainees list were imported
                                     **details={yearBatchDetails.year}**
                                     **defaultValue={previousYear}**
                                     **change={onChangeYear}**
-                                    **id="years"**
+                                    **id="year"**
                              **>**
      2. If batch filter, then **<** **DropDown**
                                     **details={yearBatchDetails.batch}**
                                     **defaultValue={previousYear}**
                                     **change={onChangeBatch}**
-                                    **id="batches"**
+                                    **id="batch"**
                               **>**
 ### Possibilities - 2
 When no trainees list were imported
