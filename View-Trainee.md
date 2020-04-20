@@ -35,13 +35,13 @@ When trainees list were imported
 7. Pass **previousYear**, **previousBatch** to **value** parameter dynamically to **<****DropDown****>** in **return()**
 8. Pass properties to **<****DropDown****>**
      1. If year filter, then **<** **DropDown**
-                                    **details={yearDetails}**
+                                    **list={yearDetails}**
                                     **defaultValue={previousYear}**
                                     **change={onChangeYear}**
                                     **id="year"**
                              **>**
      2. If batch filter, then **<** **DropDown**
-                                    **details={batchDetails}**
+                                    **list={batchDetails}**
                                     **defaultValue={previousYear}**
                                     **change={onChangeBatch}**
                                     **id="batch"**
