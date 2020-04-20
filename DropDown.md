@@ -10,7 +10,7 @@ To prepare drop down component
 3. Pass **props** to that component
 ### Get props and set props
 1. Set values to **select** and **option** tag from props in return()
-<select id={props.id}  value={props.previousYear/previousBatch} onChange={props.change} >
+<select id={props.id}  value={props.defaultValue} onChange={props.change} >
 {
    props.detail.map()(year/batch => (<option>{year/batch}</option>))
 }
