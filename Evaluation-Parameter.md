@@ -150,17 +150,16 @@ Possibilities:
 }  export default EvaluationParameter;
 
 
-
-
-
-
 ../controls/Form/Form.js
- // Import the required dependencies
+
+     // Import the required dependencies
      import React from "react";
      import PropTypes from 'prop-types';
-    //create a function component
-    const Input = (props) => {
-    return (   
+    
+     //create a function component
+      
+        const Input = (props) => {
+        return (   
              <form onSubmit={props.onSubmit}
 	     <div>
 	     <input
