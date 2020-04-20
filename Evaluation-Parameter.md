@@ -151,39 +151,92 @@ Possibilities:
 }  export default EvaluationParameter;
 
 
-../controls/Input/Input.js
+## Problem Statement :
+ 
+	To create a input textbox as generic component 
 
-     // Import the required dependencies
+## Jobs to be Done:
+
+    * Create a functional component 
+    * It receives props from parent component
+    * The values are set in the Input tag
+    * Prototypes are set to the input as props validation or checking the type
+
+## Implementation Plan: 
+
+Generic input component
+ * @param - props
+ * props contains type,value,eventhandler and placeholder
+ * sample props
+
+ * const input = [
+
+		{
+			type: 'text',
+			value: 'System Environment',
+			placeholder: 'Enter a parameter'
+		},
+	
+            	{
+			type: 'text',
+			value: 'Thought Process',
+			placeholder: 'Enter a parameter'
+		},
+	
+         	{
+			type: 'text',
+			value: 'Caliber',
+			placeholder: 'Enter a parameter'
+		}
+	]
+ * sample usage:
+
+        <Input
+    	   type ={type} 
+           value={value}
+	   onChange={eventhandler}
+           placeholder={placeholder}/>
+
+
+  //import the required dependancies
+     
      import React from "react";
      import PropTypes from 'prop-types';
-    
-     //create a function component
-      
-        const Input = (props) => {
-        return (   
-             <form onSubmit={props.onSubmit}
-	     <div>
-	     <input
+
+  //create a function component
+
+  const Input = (props) => {
+
+  return (
+	
+      <form onSubmit={props.onSubmit}>
+       
+         <div>
+
+	    <input
+
 		type={props.inputType} //type of the parameter
-		value={props.value}  // content of the parameter
-		onChange={props.onChange}  // update the parameter
-		placeholder={props.placeholder} /> 
-	     </div>
-             </form>
+					
+                value={props.value}  // content of the parameter
+					
+                onChange={props.onChange}  // update the parameter
+					
+                placeholder={props.placeholder} /> 
+ 
+         </div>
     );
 };
-      
-      //Prototypes for the inputs
+   
+   //Prototypes for the inputs
 	
-       Input.propTypes = {
+      Input.propTypes = {
 		inputType: React.PropTypes.string,
-		onChange: React.PropTypes.func,
+		onchange: React.PropTypes.func,
 		value: React.PropTypes.string,
 		placeholder: React.PropTypes.string,
 	};
 
 export default Input;
-
 
 
 
