@@ -1,12 +1,12 @@
 # Heading
 * Drop Down Component
 * @param - props
-* props contain id, value, onChange, list
+* props contain id, value, onChange, option
 * sample props
     1. const id = "year";
     2. const value = "2018";
     3. const onChange = onBatchChange();
-    4. const list = {
+    4. const option = {
                          "year": [
                                    "2015",
                                    "2016"
@@ -15,7 +15,7 @@
 * sample usage < DropDown id={id} 
                          value={value} 
                          onChange= {onChange} 
-                         list={list} />  
+                         option={option} />  
 # Problem Statement
 To prepare drop down component
 # Jobs to Done
@@ -28,12 +28,12 @@ To prepare drop down component
 2. Create **DropDown** component 
 3. Pass **props** to that component
 ### Destructure props
-1. Properties **id**,**value**, **onChange**, **list** are assinged to props
+1. Properties **id**,**value**, **onChange**, **option** are assinged to props
 const {
         id,
         value,
         onChange,
-        list
+        option
       } = props;
 ### Get props and set props
 1. Set values to **select** and **option** tag from destructured props in return()
@@ -41,7 +41,7 @@ const {
 3. If length is not equal to zero, then display list value else default value
     * < select id={id}  value={value} onChange={onChange} >
        {
-          list.length !== 0 ? list.map()(year/batch => (<option>{year/batch}</option>))
+          option.length !== 0 ? option.map()(year/batch => (<option>{year/batch}</option>))
                             : (<option>No data found</option>)
        } 
      < select/>
