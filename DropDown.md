@@ -36,8 +36,8 @@ const {
         list
       } = props;
 ### Get props and set props
-1. Set values to **select** and **option** tag from props in return()
-2. Check props.list length 
+1. Set values to **select** and **option** tag from destructured props in return()
+2. Check list length 
 3. If length is not equal to zero, then display props.list value else default value
     * < select id={id}  value={defaultValue} onChange={props.change} >
        {
