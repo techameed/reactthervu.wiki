@@ -147,6 +147,7 @@ Possibilities:
 			 </div>
 		 );
 	}
+
 }  export default EvaluationParameter;
 
 
@@ -171,13 +172,16 @@ Possibilities:
              </form>
     );
 };
-       //Prototypes for the inputs
-	Input.propTypes = {
+      
+      //Prototypes for the inputs
+	
+       Input.propTypes = {
 		inputType: React.PropTypes.string,
 		onChange: React.PropTypes.func,
 		value: React.PropTypes.string,
 		placeholder: React.PropTypes.string,
 	};
+
 export default Input;
 
 
