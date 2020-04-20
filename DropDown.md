@@ -1,3 +1,21 @@
+# Heading
+* Drop Down Component
+* @param - props
+* props contain id, defaultValue, change, detail
+* sample props
+    1. const id = "year";
+    2. const defaultValue = "2018";
+    3. const change = onBatchChange();
+    4. const detail = {
+                         "year": [
+                                   "2015",
+                                   "2016"
+                                 ]
+                      }
+* sample usage < DropDown id={id} 
+                         defaultValue={defaultValue} 
+                         change= {change} 
+                         detail={detail} />  
 # Problem Statement
 To prepare drop down component
 # Jobs to Done
@@ -10,8 +28,8 @@ To prepare drop down component
 3. Pass **props** to that component
 ### Get props and set props
 1. Set values to **select** and **option** tag from props in return()
-<select id={props.id}  value={props.defaultValue} onChange={props.change} >
-{
-   props.detail.map()(year/batch => (<option>{year/batch}</option>))
-}
-<select/>
+    * < select id={props.id}  value={props.defaultValue} onChange={props.change} >
+       {
+          props.detail.map()(year/batch => (<option>{year/batch}</option>))
+       } 
+     < select/>
