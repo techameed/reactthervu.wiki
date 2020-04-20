@@ -23,11 +23,15 @@ To add the evaluator with  subcouse by the admin.
      import required dependencies from the component
           //import React, { Component } from 'react';    
           //import Grid from '../controls/Grid/Grid.js';
-          //import Form from './controls/InputField/InputField.js';
+          //import Input from '../controls/Input/Input.js';
           //import classes from 'Evaluator.css';
-     Create a class based component
-           class Evaluator extends Component {
-              constructor() { 
+      // Set state in initial value
+           const initialState = {
+                 evaluator = ''
+           }
+      //Create a class based component
+            class Evaluator extends Component {
+                constructor() { 
 	       	    super();
      Initialize the state which receives the evaluator 
                this.state = {
@@ -38,8 +42,6 @@ To add the evaluator with  subcouse by the admin.
             existingEvaluator: []; 
      If error occurs it stores in 
                      errors: {}
-      };
-
       //Validation.
       // the value property of input element and updating the state in onChange method 
      can easily test this regex in onChange and update the state only when the input will be valid.
@@ -53,7 +55,7 @@ To add the evaluator with  subcouse by the admin.
                 }
           }
 
-       render(){
+      // render(){
            return(
            <div className="pattern-validation">
               <label className="col-sm-0 control-label" htmlFor="textinput"> Name : &nbsp; </label>
@@ -64,7 +66,7 @@ To add the evaluator with  subcouse by the admin.
           </div>
           )
          }
-        }
+        } //
 
       //Create a div element for table to select course with checkbox with const course.
           <div>
@@ -146,13 +148,32 @@ To add the evaluator with  subcouse by the admin.
   
         return (
            <table className="Table">
-               <table>{tableHead}</table>
-               <table>{tableBody}</table>
+               <thead>{tableHead}</thead>
+               <tbody>{tableBody}</tbody>
            </table>
           );
          }
        }
-	
+     
+     ./Cell.js
+      import React, { Component } from 'react';
+	export default function Cell ({
+             content,
+             header,
+          })
+             const cellData = header (
+                <th className = "Cell Cell-header">
+                       {content}
+                 </th>
+             ) : (
+          <td className="Cell">
+                {content}
+           </td>
+         );
+
+          return (cellData);
+          }
+                   
 	//Grid.css
 	
 	.Grid {
