@@ -9,14 +9,13 @@
     * The values are set in the Input tag
     * Prototypes are set to the input for checking the type
 
-## Implementation Plan: 
-
+ 
+## Heading :
 ### Generic input component
 
  * @param - props
  * props contains type,value,eventhandler and placeholder
  * sample props
-
  * const input = [
 
 		{
@@ -48,6 +47,8 @@
 	   onChange={function}
            placeholder={placeholder}/>
 
+
+## Implementation Plan:
 
 ###   //import the required dependencies
      
