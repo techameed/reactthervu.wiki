@@ -1,12 +1,12 @@
 # Heading
 * Drop Down Component
 * @param - props
-* props contain id, defaultValue, change, detail
+* props contain id, defaultValue, change, list
 * sample props
     1. const id = "year";
     2. const defaultValue = "2018";
     3. const change = onBatchChange();
-    4. const detail = {
+    4. const list = {
                          "year": [
                                    "2015",
                                    "2016"
@@ -15,7 +15,7 @@
 * sample usage < DropDown id={id} 
                          defaultValue={defaultValue} 
                          change= {change} 
-                         detail={detail} />  
+                         list={list} />  
 # Problem Statement
 To prepare drop down component
 # Jobs to Done
@@ -30,6 +30,6 @@ To prepare drop down component
 1. Set values to **select** and **option** tag from props in return()
     * < select id={props.id}  value={props.defaultValue} onChange={props.change} >
        {
-          props.detail.map()(year/batch => (<option>{year/batch}</option>))
+          props.list.map()(year/batch => (<option>{year/batch}</option>))
        } 
      < select/>
