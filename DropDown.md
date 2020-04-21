@@ -41,7 +41,7 @@ const {
 3. If length is not equal to zero, then display list value else default value
     * < select id={id}  value={value} onChange={onChange} >
        {
-          option.length !== 0 ? option.map()(year/batch => (<option>{year/batch}</option>))
+          option.length !== 0 ? option.map()(data => (<option>{data}</option>))
                             : (<option>No data found</option>)
        } 
      < select/>
