@@ -33,11 +33,11 @@ To add the evaluator with  subcourse by the admin.
      //Initialize the state which receives the evaluator 
                this.state = {
                 evaluator:'',
-     disable button if entered values is true 
+     //disable button if entered values is true 
                 disableAdd: true 
-     create a array that has existing evaluator names
+     //create a array that has existing evaluator names
             existingEvaluator: []; 
-     If error occurs it stores in 
+     //If error occurs it stores in 
                      errors: {}
       //Validation.
       // the value property of input element and updating the state in onChange method 
@@ -78,21 +78,23 @@ To add the evaluator with  subcourse by the admin.
        Create render() to render the table to DOM.
 
    Event: 
+
        // A textbox will call this eventHandler
-          onChange = (event) => {
+                 onChange = (event) => {
        //the text s changed using setstate
-           this.setState({ parameter: event.target .value })
-          }
-               resetEvaluator() {
+                this.setState({ parameter: event.target .value })
+               }
+                   resetEvaluator() {
                    this.setState ({
                     paraameter :''
                   });
-               }           
-        A click on add button will call eventHandler
+               }   
+        
+       //  A click on add button will call eventHandler
                  onAddHandler = (event) => {
-        validate evaluator, disable the add button
+       // validate evaluator, disable the add button
                 this.setState({ disabled: false});
-        will get the evaluator and store in variable
+       // will get the evaluator and store in variable
 	      let evaluatorName = [this.state.existingEvaluator];
        }
 
