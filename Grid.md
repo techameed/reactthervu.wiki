@@ -97,7 +97,7 @@
         }
     In grid-content css class
     give a css style display as grid.
-    height of 60%, when it exceeds scroll will come 
+    height of 60%, when it exceeds scroll will come. 
 
 1. create a header and header data  
      import React, { Component } from 'react';
@@ -148,16 +148,16 @@
                         {name}
                     </div>
           }
+          </div>
           <div className={classes['list-data-wrapper']}>
           { listdata.map(listData => {
                return (
                    <div
                         key = {list.id}
                         className = "list-data"
-                        {heaer1}
+                        {header1}
                     </div>
           }
-          <div>
           </div>
           </div>
         );
