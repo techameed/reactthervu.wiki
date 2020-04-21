@@ -45,27 +45,25 @@
         employee-id-row for label employee id give a class name as employee-id-label then 
         create a div width 60% of employee-id-row for input box give a class name as 
         employee-id-input-box then use <Input> with some props value. 
->         <Input type="number" placeholder="Enter the id" value={this.state.employeeId} 
-           onChange={onChangeEmployeeId} />
+><Input type="number" placeholder="Enter the id" value={this.state.employeeId} onChange={onChangeEmployeeId} />
 
       - create a div and give a class name as employee-name-row, create a div width 40% of
         employee-name-row for label employee name give a class name as employee-name-label then 
         create a div width 60% of employee-name-row for input box give a class name as 
         employee-name-input-box then use <Input> with some props value. 
->         <Input type="text" placeholder="Enter the name" value={this.state.employeeName}
-           onChange={onChangeEmployeeName } />
+><Input type="text" placeholder="Enter the name" value={this.state.employeeName} onChange={onChangeEmployeeName } />
 
       - create a div and give a class name as employee-batch-row, create a div width 40% of
         employee-batch-row for label batch  give a class name as employee-batch-label then 
         create a div width 60% of employee-batch-row for input box give a class name as 
         employee-batch-input-box then use <Input> with some props value. 
->         <Input type="text" placeholder="Enter the batch" onChange={onChangeEmployeeBatch } />
+><Input type="text" placeholder="Enter the batch" value={this.state.employeeBatch} onChange={onChangeEmployeeBatch } />
 
       - create a div and give a class name as employee-year-row, create a div width 40% of
         employee-year-row for label Year give a class name as employee-year-label then 
         create a div width 60% of employee-year-row for input box give a class name as 
         employee-year-input-box then use <Input> with some props value. 
->         <Input type="text" placeholder="Enter the year" onChange={onChangeEmployeeYear } />       
+><Input type="text" placeholder="Enter the year" value={this.state.employeeYear} onChange={onChangeEmployeeYear } />       
 
 
 ### create a wrapper for buttons 
