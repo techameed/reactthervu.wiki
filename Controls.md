@@ -1,2 +1,2 @@
-[Input](https://github.com/techameed/reactthervu/wiki/Input)
+*  [Input](https://github.com/techameed/reactthervu/wiki/Input)
 
