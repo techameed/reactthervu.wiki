@@ -140,22 +140,16 @@ To add the evaluator with  subcourse by the admin.
                           key = {index}
                            style = {{ flex : flexLength,
                                      textAlign : "center" }}>
-                          <input
+                          
                                className = "heading"
                                type = 'heading-bold'
                                content={header[headings]}
                                isAction = 'false'
-                           />
+                           
                       </div>
                     );
                  }
-                  return(
-                        <div className={'header-item' ${header.headerClassname}'}
-                           key = {index}
-                           style = {{"flex": flexLength}}>
-                           {getHeaderName(header)}
-                        </div>
-                  );
+                
                 }) 
                    const getRowName = (Rows) => {
              
