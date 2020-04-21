@@ -1,13 +1,14 @@
-* Problem Statement:
+### * Problem Statement:
 1. To create a grid which can be used as generic component.
  
-* Jobs to be done:
+### * Jobs to be done:
 1. Create a functional component.
 1. Create a flexlength for managing the length of grid headers and rows.
 1. Set the inputs of grid rows and headers in the array[].
 1. Add the icons in the grid to perform actions.
 
-* Heading:
+### * Heading:
+
  const headers = [
                 {
                    name: 'Header 1',
@@ -56,7 +57,7 @@
                 */
             
         
-* Implementation:
+### * Implementation:
 ..//controls/Grid.js   (Generic)
 
 Create a Grid.js as common grid component in controls 
