@@ -36,14 +36,14 @@
                     header3: "Edit delete"
                   },
                   {
-                    EvaluatorName: "Kiran",
-                    course: "js",
-                    Action: "Edit delete"
+                    Header1: "Kiran",
+                    header2: "js",
+                    header3: "Edit delete"
                   },
                   {
-                    EvaluatorName: "karthik",
-                    course: "oops",
-                    Action: "Edit delete"
+                    Header1: "karthik",
+                    header2: "oops",
+                    header3: "Edit delete"
                   }
                ];
                 * sample usage:
