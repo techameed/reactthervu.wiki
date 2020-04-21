@@ -45,39 +45,35 @@
         employee-id-row for label employee id give a class name as employee-id-label then 
         create a div width 60% of employee-id-row for input box give a class name as 
         employee-id-input-box then use <Input> with some props value. 
-> <Input type="number" placeholder="Enter the id" value={this.state.employeeId} onChange={onChangeEmployeeId} />
 
       - create a div and give a class name as employee-name-row, create a div width 40% of
         employee-name-row for label employee name give a class name as employee-name-label then 
         create a div width 60% of employee-name-row for input box give a class name as 
         employee-name-input-box then use <Input> with some props value. 
-> <Input type="text" placeholder="Enter the name" value={this.state.employeeName} onChange={onChangeEmployeeName } />
 
       - create a div and give a class name as employee-batch-row, create a div width 40% of
         employee-batch-row for label batch  give a class name as employee-batch-label then 
         create a div width 60% of employee-batch-row for input box give a class name as 
         employee-batch-input-box then use <Input> with some props value. 
-><Input type="text" placeholder="Enter the batch" value={this.state.employeeBatch} onChange={onChangeEmployeeBatch } />
 
       - create a div and give a class name as employee-year-row, create a div width 40% of
         employee-year-row for label Year give a class name as employee-year-label then 
         create a div width 60% of employee-year-row for input box give a class name as 
         employee-year-input-box then use <Input> with some props value. 
-><Input type="number" placeholder="Enter the year" value={this.state.employeeYear} onChange={onChangeEmployeeYear } />       
+> Example : <Input type="number" placeholder="Enter the year" value={this.state.employeeYear} onChange={onChangeEmployeeYear } />       
 
 
 ### create a wrapper for buttons 
       - create a wrapper for display the cancel button and add trainee button and give css
         class name as buttons.
 ### create a div for cancel and add trainee button 
-      - two buttons are placed to next to each other.
       - create a div for cancel button give css class name as cancel-button then use
         secondary button from control folder make it as left of buttons wrapper.
       - create a div for add trainee button give a css class name as add-trainee-button which is 
         disabled give conditionally css class name when if employeeid,name,batch,year is not null
         give enabled css class name using template literal,then use primary button from
         control folder make it as right of buttons wrapper. 
-> 
+ 
 ### create a onChange method for all inputs
       - create a function name it as onChangeEmployeeId which accepts event as parameter
         get the event target value and set to property employeeId in state using set state,
