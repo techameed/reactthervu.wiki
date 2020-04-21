@@ -45,43 +45,43 @@ Create a left panel it should be static for all other pages in thervu applicatio
       import SideMenus from "../Menu/SideMenus.js";
 
 
-   class SideDrawer extends Component {
-     constructor() {
-      super();
-      this.state = {
-      admin: [
-        { name: 'Configure Subcourse', icon: IoIosSettings },
-        { name: 'View Evaluation', icon: FaRegEye },
-        { name: 'Assign Evaluator', icon: MdTagFaces },
-        { name: 'Logout', icon: IoIosLogOut }
-      ],
-      trainee: [
-        { name: 'View Evaluation', icon: FaRegEye },
-        { name: 'Logout', icon: IoIosLogOut }
-      ],
-      evaluator: [
-        { name: 'Evaluate', icon: AssignmentIcon },
-        { name: 'Logout', icon: IoIosLogOut }
-      ],
+       class SideDrawer extends Component {
+          constructor() {
+            super();
+            this.state = {
+             admin: [
+                   { name: 'Configure Subcourse', icon: IoIosSettings },
+                   { name: 'View Evaluation', icon: FaRegEye },
+                   { name: 'Assign Evaluator', icon: MdTagFaces },
+                   { name: 'Logout', icon: IoIosLogOut }
+                  ],
+            trainee: [
+                 { name: 'View Evaluation', icon: FaRegEye },
+                 { name: 'Logout', icon: IoIosLogOut }
+                  ],
+            evaluator: [
+                    { name: 'Evaluate', icon: AssignmentIcon },
+                    { name: 'Logout', icon: IoIosLogOut }
+            ],
 
-      showmenu: false,
+           showmenu: false,
 
-      user : 'admin',
+            user : 'admin',
 
-     };
-   }
+            };
+         }
 
-   showMenu = () => {
-     this.setState({ showmenu: !this.state.showmenu }
-     );
-   }
+      showMenu = () => {
+             this.setState({ showmenu: !this.state.showmenu }
+        );
+      }
 
-   render() {
+     render() {
 
-     const user = this.state.user;
+        const user = this.state.user;
 
-     return (
-      <div className={classes.drawer}>
+       return (
+        <div className={classes.drawer}>
         
         {
           user === 'admin' && (
@@ -115,13 +115,13 @@ Create a left panel it should be static for all other pages in thervu applicatio
           )
         }
 
-        <SideMenus role={this.state[user]} />
-      </div>
-     );
+           <SideMenus role={this.state[user]} />
+        </div>
+       );
+     }
    }
- }
 
-  export default SideDrawer;
+     export default SideDrawer;
 
 * **In SideMenus.js file**
 
@@ -137,8 +137,8 @@ Create a left panel it should be static for all other pages in thervu applicatio
             </div>
             ))
         )
-     }
-   export default menus; 
+      }
+     export default menus; 
        
 * **In SideDrawer.css**
 
