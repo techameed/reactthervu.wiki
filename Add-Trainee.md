@@ -1,21 +1,125 @@
 ## Problem Statement :
        To create page for add a trainee.
 ## Jobs to be done : 
-     * create a container to add a trainee.
-     * create a state object with some property and values.
-     * inside a return scope create a wrapper for over all add trainee page and give 
-       css class name as add-trainee using css modules. 
-     * create a div for display content of add trainee text give class name as 
-       add-trainee-content.
-     * create a div for display the labels for input boxes give a class names as labels.
-     * inside a labels create div element for employee id css class name employee-id.
-     * create div element for employee name give css class name employee-name.
-     * create div element for batch give css class name as batch.
-     * create div element for year give css class name as year.
-     * create div for input boxes make this wrapper next to each other of labels.
-     * use input component from control folder for employee id, employee name, batch,
-       year with respective types.
-     * create a div for cancel button, use secondary button from control folder.
-     * create a div for add trainee button, use primary button from control folder.
-     * create a functions for handling events primary button and secondary button.
-   
+     - create a container with constructor and state object. 
+     - create a wrapper for add trainee page.
+     - create a div for add trainee text content.
+     - create a labels and import input box. 
+     - create a div wrapper for buttons.
+     - create a div for cancel and add trainee button. 
+     - create a onChange methods for employee id, name, batch, year.
+     - create a validate function for employee.
+     - create onClick event methods for cancel and add trainee button.
+## Possibilities :
+     - Fields with correct filled values (Add Trainee button enabled).
+     - Fields with null values (Add Trainee button disabled).
+     - Fields with with non allowed characters.
+## Implementation Pan :
+###  Files creation 
+       - create a AddTrainee.container in trainee folder.
+       - create a addTrainee.css in trainer folder.
+###  Container creation
+       - create a container name it as AddTrainee which extends Component then have 
+         constructor, state and render method which returns jsx.
+       - create constructor with state object, constructor which accepts props 
+         call super with props and create state object with employeeId, employeeName,
+         employeeBatch, employeeYear with default values o, null, 0, 0.
+       - bind the on change methods and on add methods.
+       - create a render method which returns jsx.  
+
+###  Create a wrapper for add trainee page 
+       - inside a return scope create a div element wrapper for add Trainee page give 
+         a class name as add-trainee.
+         
+###  create a div for add trainee content 
+       - create a div element to display the add trainee text content with css class name 
+         of add-trainee-content.  
+
+### create a labels and input box 
+      - create a div wrapper for display the labels and input box with css class name 
+        trainee-details.
+
+      - labels and input boxes should be placed to next to each other.
+
+      - create a div and give a class name as employee-id-row, create a div width 40% of
+        employee-id-row for label employee id give a class name as employee-id-label then 
+        create a div width 60% of employee-id-row for input box give a class name as 
+        employee-id-input-box then use <Input> with some props value. 
+>         <Input type="number" placeholder="Enter the id" value={this.state.employeeId} 
+           onChange={onChangeEmployeeId} />
+
+      - create a div and give a class name as employee-name-row, create a div width 40% of
+        employee-name-row for label employee name give a class name as employee-name-label then 
+        create a div width 60% of employee-name-row for input box give a class name as 
+        employee-name-input-box then use <Input> with some props value. 
+>         <Input type="text" placeholder="Enter the name" value={this.state.employeeName}
+           onChange={onChangeEmployeeName } />
+
+      - create a div and give a class name as employee-batch-row, create a div width 40% of
+        employee-batch-row for label batch  give a class name as employee-batch-label then 
+        create a div width 60% of employee-batch-row for input box give a class name as 
+        employee-batch-input-box then use <Input> with some props value. 
+>         <Input type="text" placeholder="Enter the batch" onChange={onChangeEmployeeBatch } />
+
+      - create a div and give a class name as employee-year-row, create a div width 40% of
+        employee-year-row for label Year give a class name as employee-year-label then 
+        create a div width 60% of employee-year-row for input box give a class name as 
+        employee-year-input-box then use <Input> with some props value. 
+>         <Input type="text" placeholder="Enter the year" onChange={onChangeEmployeeYear } />       
+
+
+### create a wrapper for buttons 
+      - create a wrapper for display the cancel button and add trainee button and give css
+        class name as buttons.
+### create a div for cancel and add trainee button 
+      - two buttons are placed to next to each other.
+      - create a div for cancel button give css class name as cancel-button then use
+        secondary button from control folder make it as left of buttons wrapper.
+      - create a div for add trainee button give a css class name as add-trainee-button which is 
+        disabled give conditionally css class name when if employeeid,name,batch,year is not null
+        give enabled css class name using template literal,then use primary button from
+        control folder make it as right of buttons wrapper. 
+
+### create a onChange method for all inputs
+      - create a function name it as onChangeEmployeeId which accepts event as parameter
+        get the event target value and set to property employeeId in state using set state,
+        give this method toprops of input for onChange.
+
+      - create a function name it as onChangeEmployeeName which accepts event as parameter
+        get the event target value and set to property employeeName in state using set state,
+        give this method to props of input for onChange.
+
+      - create a function name it as onChangeEmployeeBatch which accepts event as parameter
+        get the event target value and set to property employeeBatch in state using set state.
+        give this method to props of input for onChange.
+
+      - create a function name it as onChangeEmployeeYear which accepts event as parameter
+        get the event target value and set to property employeeYear in state using set state.
+        give this method to props of input for onChange.
+
+### create a validate function            
+      - create a function name it as validateEmployee which accepts employee object as parameter.
+      - check employee.name allow only alphabets using regex [A-Z a-z] if not match with this
+        pattern display a error message. 
+      - check employee.batch allow only alphabets and numbers using regex [A-Z a-z 0-9] if not
+        match with this pattern display a error message. 
+
+### create a onClick event function for cancel
+      - create a function name it as onClearEmployee.
+      - set the null values for employeeId, employeeName, employeeBatch, employeeYear in state 
+        using set state method.
+      - give this method for onClick attribute of cancel button.
+
+### create a onClick event function for add trainee 
+      - create a function name it as onAddEmployee.
+      - invoke validateEmployee function.
+      - prepare a object name it as employee with id,name,batch,year properties
+      - assign the values with respective state properties.
+      - use axios with url, post http method, input as employee 
+        from Axios_and_ErrorHandling folder.
+      - check the response if positive display the message. 
+ 
+
+
+
+
