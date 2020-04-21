@@ -58,12 +58,12 @@
             
         
 ### * Implementation:
-..//controls/Grid.js   (Generic)
+                   ..//controls/Grid.js   (Generic)
 
-Create a Grid.js as common grid component in controls 
-folder which can be used across screens.
-    import React, { Component } from 'react';
-    import classes from './Grid.css';
+                Create a Grid.js as common grid component in controls folder which can be used across screens.
+
+          import React, { Component } from 'react';
+         import classes from './Grid.css';
         const getHeaderName = (header) => {
         let flexLength = 3 / props.headers.length;
         return (<div className = "grid-header">
