@@ -139,12 +139,12 @@ Possibilities:
 	render() {
 		return (
 			<div>
-			  <Form onSubmit={ this.onAdd }
 			  <Input
 			     inputType={"text"}
 			     value={this.state.parameter}
 			     placeholder={"Enter Parameter...."}
 			     onChange={this.onChange} />
+                             onSubmit={this.onAdd}
 			   // import button component from control folder
                            // Get props and disable the add button 
 			     <Button disable={!this.state.paramter} >Add</Button> 
