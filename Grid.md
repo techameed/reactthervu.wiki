@@ -87,8 +87,6 @@
             }) 
                const getRowName = (Rows) => {
          
-               return rows.name
-        }
          let flexLength = 3 / props.rows.length;
          return (<div className = "grid-rows">
          {
