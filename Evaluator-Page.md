@@ -25,15 +25,12 @@ To add the evaluator with  subcourse by the admin.
           //import Grid from '../controls/Grid/Grid.js';
           //import Input from '../controls/Input/Input.js';
           //import classes from 'Evaluator.css';
-      // Set state in initial value
-           const initialState = {
-                 evaluator = ''
-           }
-      //Create a class based component
+     
+       //Create a class based component
             class Evaluator extends Component {
                 constructor() { 
 	       	    super();
-     Initialize the state which receives the evaluator 
+     //Initialize the state which receives the evaluator 
                this.state = {
                 evaluator:'',
      disable button if entered values is true 
@@ -53,7 +50,11 @@ To add the evaluator with  subcourse by the admin.
                 if(event.target.value.match([a-ZA-z ])!=null) {
                     this.setState({EvaluatorName: event.target.value});
                 }
+         //EvaluatorName is invalid
+          }else{
+         //"EvaluatorName doesn't match"
           }
+
 
       // render(){
            return(
@@ -77,6 +78,16 @@ To add the evaluator with  subcourse by the admin.
        Create render() to render the table to DOM.
 
    Event: 
+       // A textbox will call this eventHandler
+          onChange = (event) => {
+       //the text s changed using setstate
+           this.setState({ parameter: event.target .value })
+          }
+               resetEvaluator() {
+                   this.setState ({
+                    paraameter :''
+                  });
+               }           
         A click on add button will call eventHandler
                  onAddHandler = (event) => {
         validate evaluator, disable the add button
@@ -84,24 +95,165 @@ To add the evaluator with  subcourse by the admin.
         will get the evaluator and store in variable
 	      let evaluatorName = [this.state.existingEvaluator];
        }
-   } export default Evaluator;
 
-           Form:
-        //This form is generic which is created in the controls folder
-        //we use the form accordingly
+     componentDidMount() {
+           //Start a Get request to URL
+           //use axios to get data from backend
+           //update state with data
 
-          import Form from '../controls/Form.js';
-  
-            ...
-
+        render() {
+            return (
+               <div>
+                 <Form onSubmit={ this.onAdd }
+		  <Input
+		     inputType={"text"}
+		     value={this.state.evaluator}
+		     placeholder={"Enter EvaluatorName...."}
+		     onChange={this.onChange} />
+		   // import button component from control folder
+                       // Get props and disable the add button 
+		     <Button disable={!this.state.evaluator} >Add</Button> 
+                </div>
+         );
+        } export default Evaluator } />
+               
 
        ..//controls/Grid.js   (Generic)
 
     Create a Grid.js as common grid component in controls 
     folder which can be used across screens.
         import React, { Component } from 'react';
-        import Cell from './Cell.js';
 	import classes from './Grid.css';
+            const getHeaderName = (header) => {
+             
+               return header.name
+            }
+         let flexLength = 3 / props.headers.length;
+          return (<div className = "grid-header">
+               {
+             props.headers.map(header => {
+               flexlength = header.flexLength ? header.flexLength : flexLength;
+                  return (
+                      <div
+                          key = {index}
+                           style = {{ flex : flexLength,
+                                     textAlign : "center" }}>
+                          <input
+                               className = "heading"
+                               type = 'heading-bold'
+                               content={header[headings]}
+                               isAction = 'false'
+                           />
+                      </div>
+                    );
+                 }
+                  return(
+                        <div className={'header-item' ${header.headerClassname}'}
+                           key = {index}
+                           style = {{"flex": flexLength}}>
+                           {getHeaderName(header)}
+                        </div>
+                  );
+                }) 
+                   const getRowName = (Rows) => {
+             
+                   return rows.name
+            }
+         let flexLength = 3 / props.rows.length;
+          return (<div className = "grid-rows">
+               {
+             props.rows.map(rows => {
+               flexlength = rows.flexLength ? rows.flexLength : flexLength;
+                  return (
+                      <div
+                          key = {row-index}
+                           style = {{ flex : flexLength,
+                                      textAlign : "center" }}>
+                          <input  
+                               className = "rows-index"
+                               type = 'rows'
+                               content={row[rows]}
+                               
+                           />
+                      </div>
+                    );
+                 }
+                  return(
+                        <div className={'rows-item' ${rows.rowsClassname}'}
+                           key = {rows-index}
+                           style = {{"flex": flexLength}}>
+                           {getRowName(rows)}
+                        </div>
+                  );
+                }) 
+                
+
+
+        //sample 
+                    const headers = [
+                    {
+                       name: 'Header 1',
+                       isAction: false,
+                       mappingColumn: 'header1'
+                    },
+                    {
+                       name: 'Header 2',
+                       isAction: false,
+                       mappingColumn: 'header2'
+                     },
+                     {
+                       name: 'Header 3',
+                       isAction: false,
+                       mappingColumn: 'header3'
+                    },
+                    {
+                       isAction: true,
+                       actionConfigList: [
+                    {
+                        name: 'Edit',
+                        callback: onEdit
+                    }
+                    ]
+                   }
+                 ];
+                        const rows = [
+                      {
+                        EvaluatorName: "Prabha",
+                        course: "java",
+                        Action: "Edit delete"
+                      },
+                      {
+                        EvaluatorName: "Kiran",
+                        course: "js",
+                        Action: "Edit delete"
+                      },
+                      {
+                        EvaluatorName: "karthik",
+                        course: "oops",
+                        Action: "Edit delete"
+                      }
+                   ];
+                    * sample usage:
+                        <GridComponent headers={headers} rows={rows}></GridComponent>
+                    */
+                
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 	class Grid extends React.Component { 
 	  renderHeadingRow = (cell, cellIndex) => {
          const {headings} = this.props;
