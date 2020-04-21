@@ -19,6 +19,16 @@
 1. When User clicks the add button without mentioning the course in the textbox, then it should display "Textbox value can't be empty"
 
 ### IMPLEMENTATION
+**Filename**: ButtonComponent.js
+**Folder**: controls
+
+import React from 'react';
+
+    const ButtonComponent = (props) => {
+        return(
+             <div>{props.name}</div>
+        );
+    }
 
 import Grid from '../controls/Grid/Grid.js';
 
@@ -84,7 +94,7 @@ class CoursePage extends React.Component {
                          onChange={this.onChange.bind(this, "name")} 
 		             value={this.state.courseName["courseName"]}/>
                 <span style={{color: "red"}}>{this.state.courseNameError["courseNameError"]}</span>
-		<button disabled={!isEnabled}>Add</button>
+		<ButtonComponent disabled={!isEnabled}>name="Add"</ButtonComponent>
                 </form>
             </div>
          )
