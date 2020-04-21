@@ -1,45 +1,39 @@
-### * Problem Statement:
+### Problem Statement:
 1. To create a grid which can be used as generic component.
  
-### * Jobs to be done:
-1. Create a functional component.
-1. Create a flexlength for managing the length of grid headers and rows.
-1. Set the inputs of grid rows and headers in the array[].
-1. Add the icons in the grid to perform actions.
-
-### * Heading:
+### Jobs to be done:
+1. create a functional component name it as Grid.
+1. Get the header ad listData object from props.
+1. create a header and header data.  
+1. create a div wrapper for listData.
+### Heading:
 
                 const headers = [
                 {
+                   id : 1,
                    name: 'Header 1',
                    isAction: false,
                    mappingColumn: 'header1'
                 },
                 {
+                   id : 2,
                    name: 'Header 2',
                    isAction: false,
                    mappingColumn: 'header2'
                  },
                  {
+                   id : 3,
                    name: 'Header 3',
                    isAction: false,
                    mappingColumn: 'header3'
                 },
-                {
-                   isAction: true,
-                   actionConfigList: [
-                {
-                    name: 'Edit',
-                    callback: onEdit
-                }
-                ]
-               }
+               
              ];
                     const rows = [
                   {
-                    EvaluatorName: "Prabha",
-                    course: "java",
-                    Action: "Edit delete"
+                    Header1: "Prabha",
+                    header2: "java",
+                    header3: "Edit delete"
                   },
                   {
                     EvaluatorName: "Kiran",
@@ -59,64 +53,116 @@
         
 ### * Implementation:
 
-        ..//controls/Grid.js   (Generic)
-
+1. create a functional component name it as Grid
+     - create a file Grid.component.js in control folder
+     - create a file grid.css in control folder
+   
         import React, { Component } from 'react';
         import classes from './Grid.css';
-        const getHeaderName = (header) => {
-        let flexLength = 3 / props.headers.length;
-        return (<div className = "grid-header">
-           {
-         props.headers.map(header => {
-           flexlength = header.flexLength ? header.flexLength : flexLength;
-              return (
-                  <div
-                      key = {index}
-                       style = {{ flex : flexLength,
-                                 textAlign : "center" }}>
-                      
-                           className = "heading"
-                           type = 'heading-bold'
-                           content={header[headings]}
-                           isAction = 'false'
-                       
-                  </div>
-                );
-             }
-            
-            }) 
-               const getRowName = (Rows) => {
-         
-         let flexLength = 3 / props.rows.length;
-         return (<div className = "grid-rows">
-         {
-         props.rows.map(rows => {
-           flexlength = rows.flexLength ? rows.flexLength : flexLength;
-              
-                  <div
-                      key = {row-index}
-                       style = {{ flex : flexLength,
-                                  textAlign : "center" }}>
-                        
-                           className = "rows-index"
-                           type = 'rows'
-                           content={row[rows]}
-                           
-                       
-                  </div>
-                
-             }
-              return(
-                    <div className={'rows-item' ${rows.rowsClassname}'}
-                       key = {rows-index}
-                       style = {{"flex": flexLength}}>
-                       {getRowName(rows)}
+        
+        const Grid = props => {
+        
+        return(
+        
+        );
+        }
+        export default Grid;
+
+1. Get the header ad listData object from props
+     import React, { Component } from 'react';
+        import classes from './Grid.css';
+        
+        const Grid = props => {
+        
+        const {header, listData} = props;
+        return(
+        
+        );
+        }
+        export default Grid;
+
+1. create a div for grid-content
+
+     import React, { Component } from 'react';
+     import classes from './Grid.css';
+       const Grid = props => {
+        
+         const {header, listData} = props;
+         return(
+          <div className={classes['grid-content']>
+          </div>
+        );
+        }
+    In grid-content css class
+    give a css style display as grid.
+    height of 60%, when it exceeds scroll will come 
+
+1. create a header and header data  
+     import React, { Component } from 'react';
+     import classes from './Grid.css';
+       const Grid = props => {
+        
+         const {headers, listData} = props;
+         const flexLength = headers.length;
+         return(
+           <div className={classes['grid-content']>
+           <div className={classes['heading']}>
+           { headers.map(header => {
+               return (
+                   <div
+                        key = {header.id}
+                        className = "heading-data"
+                        isAction = 'false'
+                        {name}
                     </div>
-              );
-            }) 
-            
+          }
+          </div>
+          </div>
+        );
+        }
+       export default Grid;
+       
+       css part 
+       give a css display flex for heading class
+       give a css flex length as flex length.
 
+1. create a div for listData.
+     import React, { Component } from 'react';
+     import classes from './Grid.css';
+       const Grid = props => {
+        
+         const {headers, listData} = props;
+         const hedaerFlexLength = headers.length;
+         const listFlexLength = listData.length;
+         return(
+           <div className={classes['grid-content']>
+           <div className={classes['heading']}>
+           { headers.map(header => {
+               return (
+                   <div
+                        key = {headers.id}
+                        className = "heading-data"
+                        isAction = 'false'
+                        {name}
+                    </div>
+          }
+          <div className={classes['list-data-wrapper']}>
+          { listdata.map(listData => {
+               return (
+                   <div
+                        key = {list.id}
+                        className = "list-data"
+                        {heaer1}
+                    </div>
+          }
+          <div>
+          </div>
+          </div>
+        );
+        }
+       export default Grid;
+       css part: 
+       give a flex for list-data-wrapper.
+       give a flex length as listFlexLength for list-data
 
-
-
- 
+        
