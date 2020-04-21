@@ -13,7 +13,7 @@
 ## Possibilities :
      - Fields with correct filled values (Add Trainee button enabled).
      - Fields with null values (Add Trainee button disabled).
-     - Fields with with non allowed characters.
+     - Fields with with non allowed characters and special characters.
 ## Implementation Pan :
 ###  Files creation 
        - create a AddTrainee.container in trainee folder.
