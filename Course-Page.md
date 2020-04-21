@@ -29,6 +29,7 @@ import React from 'react';
              <div>{props.name}</div>
         );
     }
+export default ButtonComponent;
 
 import Grid from '../controls/Grid/Grid.js';
 
