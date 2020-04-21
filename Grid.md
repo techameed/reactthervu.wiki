@@ -92,19 +92,19 @@
          {
          props.rows.map(rows => {
            flexlength = rows.flexLength ? rows.flexLength : flexLength;
-              return (
+              
                   <div
                       key = {row-index}
                        style = {{ flex : flexLength,
                                   textAlign : "center" }}>
-                      <input  
+                        
                            className = "rows-index"
                            type = 'rows'
                            content={row[rows]}
                            
-                       />
+                       
                   </div>
-                );
+                
              }
               return(
                     <div className={'rows-item' ${rows.rowsClassname}'}
