@@ -51,7 +51,7 @@
                 */
             
         
-### * Implementation:
+### Implementation:
 
 1. create a functional component name it as Grid
      - create a file Grid.component.js in control folder
