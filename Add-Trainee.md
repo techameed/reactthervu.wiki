@@ -113,8 +113,8 @@
       - import axios instance from app.axios.js using that instance create post request
       - pass url(backend) and employee object to post method. 
       - use promise .then and .catch for getting response or error.
-      - check the response if positive display the created message. 
- 
+      - check the response if positive display the created message,
+      -  invoke OnclearEmployee for clear the boxes.  
 
 
 
