@@ -9,7 +9,7 @@
 
 ### * Heading:
 
- const headers = [
+                const headers = [
                 {
                    name: 'Header 1',
                    isAction: false,
