@@ -56,10 +56,9 @@
         
 ### Implementation:
 
-1. create a functional component name it as Grid
      - create a file Grid.component.js in control folder
      - create a file grid.css in control folder
-   
+1. create a functional component name it as Grid
         import React, { Component } from 'react';
         import classes from './Grid.css';
         
