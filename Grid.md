@@ -62,8 +62,8 @@
 
                 Create a Grid.js as common grid component in controls folder which can be used across screens.
 
-          import React, { Component } from 'react';
-         import classes from './Grid.css';
+        import React, { Component } from 'react';
+        import classes from './Grid.css';
         const getHeaderName = (header) => {
         let flexLength = 3 / props.headers.length;
         return (<div className = "grid-header">
@@ -90,9 +90,9 @@
          
                return rows.name
         }
-     let flexLength = 3 / props.rows.length;
-      return (<div className = "grid-rows">
-           {
+         let flexLength = 3 / props.rows.length;
+         return (<div className = "grid-rows">
+         {
          props.rows.map(rows => {
            flexlength = rows.flexLength ? rows.flexLength : flexLength;
               return (
