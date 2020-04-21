@@ -113,9 +113,10 @@
       - invoke validateEmployee function.
       - prepare a object name it as employee with id,name,batch,year properties
       - assign the values with respective state properties.
-      - use axios with url, post http method, input as employee 
-        from Axios_and_ErrorHandling folder.
-      - check the response if positive display the message. 
+      - import the axios instance using that instance create post request
+      - pass url and employee object to post method 
+      - use promise .then and .catch. 
+      - check the response if positive display the created message. 
  
 
 
