@@ -58,9 +58,8 @@
             
         
 ### * Implementation:
-                   ..//controls/Grid.js   (Generic)
 
-                Create a Grid.js as common grid component in controls folder which can be used across screens.
+        ..//controls/Grid.js   (Generic)
 
         import React, { Component } from 'react';
         import classes from './Grid.css';
