@@ -1,8 +1,8 @@
 ## Problem Statement :
-       To create page for add a trainee.
+       To create a page for add trainee.
 ## Jobs to be done : 
      - create a container with constructor and state object. 
-     - create a wrapper for add trainee page.
+     - create a div wrapper for add trainee page.
      - create a div for add trainee text content.
      - create a labels and import input box. 
      - create a div wrapper for buttons.
@@ -63,7 +63,7 @@
         employee-year-row for label Year give a class name as employee-year-label then 
         create a div width 60% of employee-year-row for input box give a class name as 
         employee-year-input-box then use <Input> with some props value. 
-><Input type="text" placeholder="Enter the year" value={this.state.employeeYear} onChange={onChangeEmployeeYear } />       
+><Input type="number" placeholder="Enter the year" value={this.state.employeeYear} onChange={onChangeEmployeeYear } />       
 
 
 ### create a wrapper for buttons 
@@ -77,7 +77,7 @@
         disabled give conditionally css class name when if employeeid,name,batch,year is not null
         give enabled css class name using template literal,then use primary button from
         control folder make it as right of buttons wrapper. 
-
+> 
 ### create a onChange method for all inputs
       - create a function name it as onChangeEmployeeId which accepts event as parameter
         get the event target value and set to property employeeId in state using set state,
