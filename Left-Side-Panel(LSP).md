@@ -68,19 +68,19 @@ Create a left panel it should be static for all other pages in thervu applicatio
 
       user : 'admin',
 
-    };
-  }
+     };
+   }
 
-  showMenu = () => {
-    this.setState({ showmenu: !this.state.showmenu }
-    );
-  }
+   showMenu = () => {
+     this.setState({ showmenu: !this.state.showmenu }
+     );
+   }
 
-  render() {
+   render() {
 
-    const user = this.state.user;
+     const user = this.state.user;
 
-    return (
+     return (
       <div className={classes.drawer}>
         
         {
