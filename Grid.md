@@ -31,17 +31,20 @@
              ];
                     const rows = [
                   {
-                    Header1: "Prabha",
+                    id : 1,
+                    header1: "Prabha",
                     header2: "java",
                     header3: "Edit delete"
                   },
                   {
-                    Header1: "Kiran",
+                    id : 2,
+                    header1: "Kiran",
                     header2: "js",
                     header3: "Edit delete"
                   },
                   {
-                    Header1: "karthik",
+                    id : 3,
+                    header1: "karthik",
                     header2: "oops",
                     header3: "Edit delete"
                   }
