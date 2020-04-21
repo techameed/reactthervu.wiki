@@ -26,10 +26,11 @@
          employeeBatch, employeeYear with default values o, null, 0, 0.
        - bind the on change methods and on add methods.
        - create a render method which returns jsx.  
+       - export default AddTrainee container.
 
 ###  Create a wrapper for add trainee page 
-       - inside a return scope create a div element wrapper for add Trainee page give 
-         a class name as add-trainee.
+       - inside a return scope of render method create a div element wrapper for add 
+         Trainee page give a class name as add-trainee.
          
 ###  create a div for add trainee content 
        - create a div element to display the add trainee text content with css class name 
@@ -37,7 +38,7 @@
 
 ### create a labels and input box 
       - create a div wrapper for display the labels and input box with css class name 
-        trainee-details.
+        trainee-form.
 
       - labels and input boxes should be placed to next to each other.
 
@@ -109,9 +110,9 @@
       - invoke validateEmployee function.
       - prepare a object name it as employee with id,name,batch,year properties
       - assign the values with respective state properties.
-      - import the axios instance using that instance create post request
-      - pass url and employee object to post method 
-      - use promise .then and .catch. 
+      - import axios instance from app.axios.js using that instance create post request
+      - pass url(backend) and employee object to post method. 
+      - use promise .then and .catch for getting response or error.
       - check the response if positive display the created message. 
  
 
