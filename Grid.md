@@ -104,12 +104,15 @@
 
      import React, { Component } from 'react';
      import classes from './Grid.css';
+
        const Grid = props => {
          const {headers, listData} = props;
          const headerFlexLength = headers.length;
-         return(
+          return(
+
            <div className={classes['grid-content']>
            <div className={classes['header']} style={{ flex: headerFlexLength }}>
+
            { headers.map(header => {
                return (
                    <div
@@ -128,16 +131,19 @@
        css part 
        give a css display flex for header class
        give a css flex length as flexLength variable for header class. 
+
 1. create a div for listData.
 
      import React, { Component } from 'react';
      import classes from './Grid.css';
+
        const Grid = props => {
         
          const {headers, listData} = props;
          const headerFlexLength = headers.length;
          const listFlexLength = listData.length;
          return(
+
            <div className={classes['grid-content']>
            <div className={classes['heading']} style={{ flex: headerFlexLength }}>
            { headers.map(header => {
