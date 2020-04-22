@@ -11,7 +11,7 @@
 1. Create a list and listdata based on data length.
 
 ### Heading:
-Generic Grid component
+    Generic Grid component
     @param - props
     props contains data object 
     const data=[
