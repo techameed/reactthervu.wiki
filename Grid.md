@@ -5,9 +5,9 @@
 1. create a functional component name it as Grid.
 1. Get data object from props.
 1. Get the keys from data.
-1. Create a wrapper for grid.
-1. Create a wrapper for header.
+1. Create a wrapper for grid and header.
 1. Create header data based on keys length.
+1. Create component rowsRender.copmonent. 
 1. Create a list and listdata based on data length.
 
 ### Heading:
@@ -73,9 +73,9 @@
         }
         export default Grid;
 
-1. Create a wrapper for grid
-
-       import React, { Component } from 'react';
+1. Create a wrapper for grid and header
+       
+        import React, { Component } from 'react';
         import classes from './Grid.css';
         
         const Grid = props => {
@@ -83,87 +83,92 @@
         const {data} = props;
         const keys = Object.keys(data[0]);;
         return(
-        
+          <div className="grid">
+            <div className="header" style={flex: keys.length}>
+            </div> 
+          </div>
         );
         }
         export default Grid;
-     In grid-content css class
-     give a css style display as grid.
+     In grid css class
      height of 60%, when it exceeds scroll will come. 
 
-1. create a header and header data  
+1. Create header data based on keys length.
 
-       import React, { Component } from 'react'
-       import classes from './Grid.css';
-
-       const Grid = props => {
-         const {headers, listData} = props;
-         const headerFlexLength = headers.length;
-          return(
-
-           <div className={classes['grid-content']>
-           <div className={classes['header']} style={{ flex: headerFlexLength }}>
-
-           { headers.map(header => {
-               return (
-                   <div
-                        key = {header.id}
-                        className = "heading-data"
-                    >
-                      {header.name}
-                    </div>
-          }
-          </div>
-          </div>
-        );
-        }
-       export default Grid;
-       
-       css part 
-       give a css display flex for header class
-       give a css flex length as headerFlexLength variable for header class. 
-
-1. create a div for listData.
-
-       import React, { Component } from 'react';
-       import classes from './Grid.css';
-
-       const Grid = props => {
+        import React, { Component } from 'react';
+        import classes from './Grid.css';
         
-         const {headers, listData} = props;
-         const headerFlexLength = headers.length;
-         const listFlexLength = listData.length;
-         return(
-
-           <div className={classes['grid-content']>
-           <div className={classes['heading']} style={{ flex: headerFlexLength }}>
-           { headers.map(header => {
-               return (
-                   <div
-                        key = {headers.id}
-                        className = "heading-data"
-                    >
-                      {name}
-                    </div>
-          }
-          </div>
-          <div className={classes['list-data-wrapper']} style={{ flex: listFlexLength }}>
-          { listdata.map(listData => {
-               return (
-                   <div
-                        key = {list.id}
-                        className = "list-data"
-                    >
-                    {header1}
-                    </div>
-          }
-          </div>
+        const Grid = props => {
+        
+        const {data} = props;
+        const keys = Object.keys(data[0]);;
+        return(
+          <div className="grid">
+            <div className="header">
+              keys.map((key, index) => {
+                return (
+                  <div 
+                    className="header-data"
+                    style={ flex: keys.length }
+                    key={key}>
+                    {key.toUpperCase()}
+                  </div>); })
+            </div> 
           </div>
         );
         }
-       export default Grid;
-       css part: 
-       give a flex for list-data-wrapper.
-       give a flex length as listFlexLength for list-data
+        export default Grid;
+        css :
+        header,header-data css class have display flex. 
+        override the  flex property with keys length.
+1. Create component rowsRender.copmonent  
+       const RenderRow = (props) => {
+         return props.keys.map((key, index)=> {
+           return <div className="list-data" key={props.data[key]}> 
+          {props.data[key]}</div>
+    })
+ }
+export default RenderRow; 
+  
+1. Create a list and listdata based on data length.
+        
+        import React, { Component } from 'react';
+        import classes from './Grid.css';
+        
+        const Grid = props => {
+        
+        const {data} = props;
+        const keys = Object.keys(data[0]);;
+        return(
+          <div className="grid">
+            <div className="header">
+              keys.map((key, index) => {
+                return (
+                  <div 
+                    className="header-data"
+                    style={ flex: keys.length }
+                    key={key}>
+                    {key.toUpperCase()}
+                  </div>); })
+            </div> 
+            data.map((row, index) => {
+              return (
+                <div 
+                  className="list" 
+                  key={index}>
+                  <RenderRow 
+                    key={index}
+                    data={row} 
+                    keys={keys}/>
+                </div>); 
+            })
+          </div>
+        );
+        }
+        export default Grid; 
+        css : 
+        list,list-data css class have display flex. 
+        override the  flex property with data length.
+  
 
         
