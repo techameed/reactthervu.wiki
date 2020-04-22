@@ -56,83 +56,83 @@
 			invoke the update and delete trainee functions
 		}
 # PSEUDO CODE
-class EditTrainee extends Component {
-  contructor() {
-    this.state = {
-      employee: [],
-      showModal: false
-    }
-    this.onOpenModal = this.onOpenModal.bind(this);
-    this.onCloseModal = this.onCloseModal.bind(this);
-  }
- 
-  onOpenModal () {
-    this.setState({ showModal: true });
-  }
-  
-  onCloseModal = () => {
-    this.setState({ showModal: false });
-  }
-	  
-  onCancel() {}
-    
-  onUpdateTrainee() {
-    const employee = {
-      name: this.state.name,
-      batch: this.state.bath,
-      year: this.state.year,
-    }
-    axios.put('update/{this.state.id}', employee)
-    .then(res => console.log(res.data));
-  }
+* class EditTrainee extends Component {
+*   contructor() {
+*     this.state = {
+*       employee: [],
+*       showModal: false
+*     }
+*     this.onOpenModal = this.onOpenModal.bind(this);
+*     this.onCloseModal = this.onCloseModal.bind(this);
+*   }
+*  
+*   onOpenModal () {
+*     this.setState({ showModal: true });
+*   }
+*   
+*   onCloseModal = () => {
+*     this.setState({ showModal: false });
+*   }
+* 	  
+*   onCancel() {}
+*     
+*   onUpdateTrainee() {
+*     const employee = {
+*       name: this.state.name,
+*       batch: this.state.bath,
+*       year: this.state.year,
+*     }
+*     axios.put('update/{this.state.id}', employee)
+*     .then(res => console.log(res.data));
+*   }
 
-  onSelectYes = () => {
-    axios.delete('/delete/{this.state.id}')
-    .then(res => console.log(res.data));
-    this.onCloseModal();
-  }
-  onSelectNo = () => {
-    this.onCloseModal();
-  }
-	  
-  onDeleteTrainee() {
-    this.onOpenModal();
-  }
-	  
-  render() {
-    return (
-      <>
-        <Popup onClickNo={this.onSelectNo}
-          onclickYes={this.onSelectYes}
-          open={this.state.showModal} 
-        />
-        <button onClick={this.onUpdateTrainee}></button>
-        <button onClick={this.onDeleteTrainee}></button>
-      </>
-    );
-  }
-}
-	
-const Popup = () => {
-    const {
-        error,
-        open,
-        onClose,
-        onClickYes,
-        onClickNo
-    } = this.props;
-    
-    return (
-        <div>
-            <Modal 
-                isOpen={open}
-                onRequestClose={onClose}
-                className={classes.modal}
-				>
-                <p>DO YOU WANT TO DELETE THE EMPLOYEE</p>
-                <button onClick={onClickNo}>NO</button>
-                <button onclick={onClickYes}>YES</button>
-            </Modal>
-        </div>
-    );
-}
+*   onSelectYes = () => {
+*     axios.delete('/delete/{this.state.id}')
+*     .then(res => console.log(res.data));
+*     this.onCloseModal();
+*   }
+*   onSelectNo = () => {
+*     this.onCloseModal();
+*   }
+* 	  
+*   onDeleteTrainee() {
+*     this.onOpenModal();
+*   }
+* 	  
+*   render() {
+*     return (
+*       <>
+*         <Popup onClickNo={this.onSelectNo}
+*           onclickYes={this.onSelectYes}
+*           open={this.state.showModal} 
+*         />
+*         <button onClick={this.onUpdateTrainee}></button>
+*         <button onClick={this.onDeleteTrainee}></button>
+*       </>
+*     );
+*   }
+* }
+* 	
+* const Popup = () => {
+*     const {
+*         error,
+*         open,
+*         onClose,
+*         onClickYes,
+*         onClickNo
+*     } = this.props;
+*     
+*     return (
+*         <div>
+*             <Modal 
+*                 isOpen={open}
+*                 onRequestClose={onClose}
+*                 className={classes.modal}
+* 				>
+*                 <p>DO YOU WANT TO DELETE THE EMPLOYEE</p>
+*                 <button onClick={onClickNo}>NO</button>
+*                 <button onclick={onClickYes}>YES</button>
+*             </Modal>
+*         </div>
+*     );
+* }
