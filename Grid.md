@@ -97,6 +97,7 @@
     height of 60%, when it exceeds scroll will come. 
 
 1. create a header and header data  
+
      import React, { Component } from 'react';
      import classes from './Grid.css';
        const Grid = props => {
@@ -124,6 +125,7 @@
        give a css display flex for header class
        give a css flex length as flexLength variable for header class. 
 1. create a div for listData.
+
      import React, { Component } from 'react';
      import classes from './Grid.css';
        const Grid = props => {
