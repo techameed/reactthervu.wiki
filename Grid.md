@@ -131,7 +131,7 @@
        
        css part 
        give a css display flex for header class
-       give a css flex length as flexLength variable for header class. 
+       give a css flex length as headerFlexLength variable for header class. 
 
 1. create a div for listData.
 
