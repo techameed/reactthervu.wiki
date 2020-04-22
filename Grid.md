@@ -3,9 +3,13 @@
  
 ### Jobs to be done:
 1. create a functional component name it as Grid.
-1. Get the header ad listData object from props.
-1. create a header and header data.  
-1. create a div wrapper for listData.
+1. Get data object from props.
+1. Get the keys from data.
+1. Create a wrapper for grid.
+1. Create a wrapper for header.
+1. Create header data based on keys length.
+1. Create a list and listdata based on data length.
+
 ### Heading:
 
                 const headers = [
