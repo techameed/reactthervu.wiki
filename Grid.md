@@ -12,19 +12,16 @@
                 {
                    id : 1,
                    name: 'Header 1',
-                   isAction: false,
                    mappingColumn: 'header1'
                 },
                 {
                    id : 2,
                    name: 'Header 2',
-                   isAction: false,
                    mappingColumn: 'header2'
                  },
                  {
                    id : 3,
                    name: 'Header 3',
-                   isAction: false,
                    mappingColumn: 'header3'
                 },
                
@@ -105,17 +102,17 @@
        const Grid = props => {
         
          const {headers, listData} = props;
-         const flexLength = headers.length;
+         const headerFlexLength = headers.length;
          return(
            <div className={classes['grid-content']>
-           <div className={classes['heading']}>
+           <div className={classes['header']} style={{ flex: headerFlexLength }}>
            { headers.map(header => {
                return (
                    <div
                         key = {header.id}
                         className = "heading-data"
-                        isAction = 'false'
-                        {name}
+                    >
+                      {header.name}
                     </div>
           }
           </div>
@@ -125,37 +122,37 @@
        export default Grid;
        
        css part 
-       give a css display flex for heading class
-       give a css flex length as flex length.
-
+       give a css display flex for header class
+       give a css flex length as flexLength variable for header class. 
 1. create a div for listData.
      import React, { Component } from 'react';
      import classes from './Grid.css';
        const Grid = props => {
         
          const {headers, listData} = props;
-         const hedaerFlexLength = headers.length;
+         const headerFlexLength = headers.length;
          const listFlexLength = listData.length;
          return(
            <div className={classes['grid-content']>
-           <div className={classes['heading']}>
+           <div className={classes['heading']} style={{ flex: headerFlexLength }}>
            { headers.map(header => {
                return (
                    <div
                         key = {headers.id}
                         className = "heading-data"
-                        isAction = 'false'
-                        {name}
+                    >
+                      {name}
                     </div>
           }
           </div>
-          <div className={classes['list-data-wrapper']}>
+          <div className={classes['list-data-wrapper']} style={{ flex: listFlexLength }}>
           { listdata.map(listData => {
                return (
                    <div
                         key = {list.id}
                         className = "list-data"
-                        {header1}
+                    >
+                    {header1}
                     </div>
           }
           </div>
