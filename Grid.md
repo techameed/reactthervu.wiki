@@ -20,7 +20,7 @@
                    mappingColumn: 'header2'
                  },
                  {
-                   id : 3,
+                   id : 3, 
                    name: 'Header 3',
                    mappingColumn: 'header3'
                 },
