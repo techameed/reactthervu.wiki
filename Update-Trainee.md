@@ -57,11 +57,11 @@
 		}
 # PSEUDO CODE
 * class EditTrainee extends Component {
-   contructor() {
-     this.state = {
-       employee: [],
-       showModal: false
-     }
+ *   contructor() {
+*      this.state = {
+*        employee: [],
+*        showModal: false
+*      }
 *     this.onOpenModal = this.onOpenModal.bind(this);
 *     this.onCloseModal = this.onCloseModal.bind(this);
 *   }
