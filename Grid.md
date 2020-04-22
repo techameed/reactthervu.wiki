@@ -121,11 +121,12 @@
         css :
         header,header-data css class have display flex. 
         override the  flex property with keys length.
-1. Create component rowsRender.copmonent  
-       const RenderRow = (props) => {
+1. Create component rowsRender.copmonent 
+ 
+         const RenderRow = (props) => {
          return props.keys.map((key, index)=> {
-           return <div className="list-data" key={props.data[key]}> 
-          {props.data[key]}</div>
+         return <div className="list-data" key={props.data[key]}> 
+         {props.data[key]}</div>
     })
  }
 export default RenderRow; 
