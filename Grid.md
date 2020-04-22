@@ -103,7 +103,7 @@
 1. create a header and header data  
 
      import React, { Component } from 'react';
-     import classes from './Grid.css';
+      import classes from './Grid.css';
 
        const Grid = props => {
          const {headers, listData} = props;
@@ -135,7 +135,7 @@
 1. create a div for listData.
 
      import React, { Component } from 'react';
-     import classes from './Grid.css';
+      import classes from './Grid.css';
 
        const Grid = props => {
         
