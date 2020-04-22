@@ -135,9 +135,8 @@
 
 1. create a div for listData.
 
-     import React, { Component } from 'react';
-
-      import classes from './Grid.css';
+       import React, { Component } from 'react';
+       import classes from './Grid.css';
 
        const Grid = props => {
         
