@@ -44,34 +44,49 @@
         }
         export default Grid;
 
-1. Get the header ad listData object from props
+1. Get data object from props
 
         import React, { Component } from 'react';
         import classes from './Grid.css';
         
         const Grid = props => {
         
-        const {header, listData} = props;
+        const {data} = props;
         return(
         
         );
         }
         export default Grid;
 
-1. create a div for grid-content
+1. Get the keys from data
 
-
-       import React, { Component } from 'react';
-       import classes from './Grid.css';
-
-       const Grid = props => {
+        import React, { Component } from 'react';
+        import classes from './Grid.css';
         
-         const {header, listData} = props;
-         return(
-          <div className={classes['grid-content']>
-          </div>
+        const Grid = props => {
+        
+        const {data} = props;
+        const keys = Object.keys(data[0]);;
+        return(
+        
         );
         }
+        export default Grid;
+
+1. Create a wrapper for grid
+
+       import React, { Component } from 'react';
+        import classes from './Grid.css';
+        
+        const Grid = props => {
+        
+        const {data} = props;
+        const keys = Object.keys(data[0]);;
+        return(
+        
+        );
+        }
+        export default Grid;
      In grid-content css class
      give a css style display as grid.
      height of 60%, when it exceeds scroll will come. 
