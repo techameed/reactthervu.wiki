@@ -100,7 +100,6 @@
      import React, { Component } from 'react';
      import classes from './Grid.css';
        const Grid = props => {
-        
          const {headers, listData} = props;
          const headerFlexLength = headers.length;
          return(
