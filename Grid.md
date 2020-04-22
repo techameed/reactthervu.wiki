@@ -11,50 +11,21 @@
 1. Create a list and listdata based on data length.
 
 ### Heading:
-
-                const headers = [
-                {
-                   id : 1,
-                   name: 'Header 1',
-                   mappingColumn: 'header1'
-                },
-                {
-                   id : 2,
-                   name: 'Header 2',
-                   mappingColumn: 'header2'
-                 },
-                 {
-                   id : 3, 
-                   name: 'Header 3',
-                   mappingColumn: 'header3'
-                },
-               
-             ];
-                    const rows = [
-                  {
-                    id : 1,
-                    header1: "Prabha",
-                    header2: "java",
-                    header3: "Edit delete"
-                  },
-                  {
-                    id : 2,
-                    header1: "Kiran",
-                    header2: "js",
-                    header3: "Edit delete"
-                  },
-                  {
-                    id : 3,
-                    header1: "karthik",
-                    header2: "oops",
-                    header3: "Edit delete"
-                  }
-               ];
-                * sample usage:
-                    <GridComponent headers={headers} rows={rows}></GridComponent>
-                */
-            
-        
+Generic Grid component
+    @param - props
+    props contains data object 
+    const data=[
+        {id: '10601', name: 'Rocky', batch: 'B1', year: 2019},
+        {id: '10602', name: 'Annamalai', batch: 'B1', year: 2019},
+        {id: '10603', name: 'Basha', batch: 'B1', year: 2019},
+        {id: '10604', name: 'Thirumalai', batch: 'B1', year: 2019},
+        {id: '10605', name: 'Thookudurai', batch: 'B1', year: 2019},
+        {id: '10606', name: 'joseph', batch: 'B1', year: 2019},
+      }    
+    ]
+    sample usage:
+      <Grid data={data} />
+       
 ### Implementation:
 
      - create a file Grid.component.js in control folder
