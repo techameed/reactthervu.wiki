@@ -55,7 +55,9 @@
 
      - create a file Grid.component.js in control folder
      - create a file grid.css in control folder
+
 1. create a functional component name it as Grid
+
         import React, { Component } from 'react';
         import classes from './Grid.css';
         
@@ -68,7 +70,8 @@
         export default Grid;
 
 1. Get the header ad listData object from props
-     import React, { Component } from 'react';
+
+        import React, { Component } from 'react';
         import classes from './Grid.css';
         
         const Grid = props => {
@@ -84,6 +87,7 @@
 
      import React, { Component } from 'react';
      import classes from './Grid.css';
+
        const Grid = props => {
         
          const {header, listData} = props;
@@ -92,9 +96,9 @@
           </div>
         );
         }
-    In grid-content css class
-    give a css style display as grid.
-    height of 60%, when it exceeds scroll will come. 
+     In grid-content css class
+     give a css style display as grid.
+     height of 60%, when it exceeds scroll will come. 
 
 1. create a header and header data  
 
