@@ -124,12 +124,11 @@
 1. Create component rowsRender.copmonent 
  
          const RenderRow = (props) => {
-         return props.keys.map((key, index)=> {
-         return <div className="list-data" key={props.data[key]}> 
-         {props.data[key]}</div>
-    })
- }
-export default RenderRow; 
+           return props.keys.map((key, index)=> {
+             return <div className="list-data" key={props.data[key]}> 
+              {props.data[key]}</div>})
+             }
+         export default RenderRow; 
   
 1. Create a list and listdata based on data length.
         
