@@ -1,35 +1,21 @@
 # PROBLEM STATEMENT:
-1. To design the course page of an application using React to add courses to the course page
+1. To design the course page of an application to add courses
 
 ## JOBS TO BE DONE:
-1. Create one textbox in which user can give course name
-1. Text box must contain a placeholder
-1. Create Add button
-1. When Add button is clicked without giving course name, an alert should appear to enter the course name
-1. Create a course table consists of two columns namely Course and Actions
+1. Import textbox from controls folder in which user can give course name
+1. Import button from controls folder and name it as "Add" Button
+1. Import Grid from controls folder and name the two columns as course and actions 
 1. Course column consists of course names and Actions column consists of edit and delete icon
 1. When add button is clicked after giving course name, the course should be prepopulated in the course table
-1. Initially when no course is added, the course table has to show "Nothing to Preview"
-1. Course table must be editable only if either edit or delete icon is clicked
-1. When delete icon is clicked, the pop up should apppear as "Do you want to delete this course?" asking "yes" or "No"
-1. When yes is clicked, the course should be deleted from the table
+1. When no courses are added, the page should display "Nothing to Preview" in the course table 
 
 ### POSSIBILITIES
-1. When no courses are added, the page should display "Nothing to Preview" in the course table
-1. When User clicks the add button without mentioning the course in the textbox, then it should display "Textbox value can't be empty"
+1. User can give CourseName in alphanumeric 
+1. User can give courseName in UpperCase
+1. User can give CourseName in LowerCase
 
 ### IMPLEMENTATION
-**Filename**: ButtonComponent.js
-**Folder**: controls
-
-import React from 'react';
-
-    const ButtonComponent = (props) => {
-        return(
-             <div>{props.name}</div>
-        );
-    }
-export default ButtonComponent;
+//import required dependencies for this component
 
 import Grid from '../controls/Grid/Grid.js';
 
@@ -37,65 +23,67 @@ import Input from '../controls/Input/Input.js';
 
 import ButtonComponent '../controls/ButtonComponent/ButtonComponent.js';
 
+import Classes from 'CoursePage.module.css';
+
 class CoursePage extends React.Component {
 
        constructor(props) {		
           super(props);
 
            this.state = {
-              courseName: {},
-              courseNameError: {}
+              courseName: " ",
+              courseNameError: " ",
+              existingCourse: []
            }
        }
-	
-	canBeSubmitted() {
-           let courseName = this.state;
-		return (
-			if(courseName.length > 0)
-                );
-        }
 
-       onValidation() {
-          let courseName = this.state.courseName;
-          let courseNameError = this.state.courseNameError;
-          let formIsValid = true;
-        
-         if(typeof courseName["courseName"] !== "undefined") {
-             if(!courseName["courseName"].match(/^[a-zA-Z]+$/)) {
-                formIsValid = false;
-                courseNameError["courseName"] = "Only letters";
-             }        
-         }
-      
-          this.setState({courseNameError: courseNameError});
-          return formIsValid;
+       onChange = (event) => {  
+           this.setState({courseName: event.target.value});      		
        }
-	
-        onSubmit(event) {
-           if(this.canBeSubmitted()) {
-	       event.preventDefault();
-	    } else {
-	       alert.show("Please enter course name")
-	    }
+
+       resetCourse() {
+             this.setState({
+                  courseName: " "
+             });
         }
 
-        onChange(courseField, event) {         		
+	  validForm() {
            let courseName = this.state.courseName;
-           courseName[courseField] = event.target.value;        
-           this.setState({courseName});
-       }
+           let courseNameError = this.state.courseNameError;
 
+       	   return (
+	             if(courseName.length > 0) {
+                       if(courseName.match(/^[a-zA-Z]+$/)) {
+                       //Enables the button
+                       } else {
+                      //pop up message as "use only letters"
+                      }
+                  } 
+             );
+        }
+
+        onSubmit = (event) => {
+              const isValid = this.validForm;
+              if(isValid) {
+               //if condition gets satisfied, it gets and stores the course to a variable
+               let existingData = [this.state.existingCourse]  
+               //here we will push the newly added course to the grid
+               //clears the textbox
+               this.resetCourse();
+             }
+        }
+            
        render() {
-	  const isEnabled = this.canBeSubmitted();
+	  const isEnabled = this.validForm();
           return (
             <div>           
-                <form onSubmit= {this.onSubmit.bind(this)}>
+                <form onSubmit= {this.onSubmit}>
 	              <input type="text" 
    		             placeholder="Enter Course Name"
-                         onChange={this.onChange.bind(this, "name")} 
-		             value={this.state.courseName["courseName"]}/>
-                <span style={{color: "red"}}>{this.state.courseNameError["courseNameError"]}</span>
-		<ButtonComponent disabled={!isEnabled}>name="Add"</ButtonComponent>
+                             onChange={this.onChange} 
+		             value={this.state.courseName}/>
+                <Button disabled={!isEnabled}>"Add"<Button>
+                <Grid columns={columns} existingData={this.state.existingCourse}>
                 </form>
             </div>
          )
