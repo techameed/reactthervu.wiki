@@ -1,5 +1,5 @@
 ### Problem Statement:
-1. To create a grid which can be used as generic component.
+1. To create a grid which can be used as generic component .
  
 ### Jobs to be done:
 1. create a functional component name it as Grid.
