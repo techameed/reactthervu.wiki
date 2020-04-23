@@ -93,7 +93,7 @@
         give this method to props of input for onChange.
 
 ### create a validate function            
-      - create a function name it as validateEmployee which accepts employee object as parameter.
+      - create a function name it as validateNameBatch which accepts employee object as parameter.
       - check employee.name allow only alphabets using regex [A-Z a-z] if not match with this
         pattern display a error message. 
       - check employee.batch allow only alphabets and numbers using regex [A-Z a-z 0-9] if not
@@ -107,7 +107,7 @@
 
 ### create a onClick event function for add trainee 
       - create a function name it as onAddEmployee.
-      - invoke validateEmployee function.
+      - invoke validateNameBatch function.
       - prepare a object name it as employee with id,name,batch,year properties
       - assign the values with respective state properties.
       - import axios instance from app.axios.js using that instance create post request
