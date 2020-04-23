@@ -117,18 +117,7 @@ sample usage:
             <div className="header">
               header.map((key, index) => {
                 // Sorting logic will come in future
-                    if (header.isSortable) {
-	                  return ((header.sortConfiguration.order =='desc') ? <a classname = "cursor-pointer" onClick=() 
-                              => {
-		             onSort('desc',header);
-			})>{header.name}</a>
-			   <a className="cursor-pointer" onClick={() => {
-			      onSort('desc',header);
-                        })>(header)</a>);
-                    } else {
-                         return header;
-                    };
-
+                    
                 return (
                   <div 
                     className="header-data " 
