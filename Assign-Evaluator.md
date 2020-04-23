@@ -43,3 +43,29 @@ d
 * After every dropdown in evaluator column is filled, then click assign button below the grid, so that the details will 
   save in database using the axios call
 * Once it is saved, the grid should be emptied and dropdowns will return to its default value 
+
+**Implementation plan:**
+
+    import React, { Component } from 'react';    
+    import Button from './control/Button.js';
+    import Dropdown from './control/Dropdown.js';
+
+    class AssignEvaluator extends Component {
+      
+       constructor() {
+          super();
+          this.state = {};
+       }
+
+
+        return (
+           <div>
+              <Dropdown>
+                  {state}
+              </Dropdown>
+           </div>
+    );
+
+    }
+    
+    export default AssignEvaluator ;
