@@ -195,7 +195,7 @@ sample usage:
         override the  flex property with data length.
   
 ### Sequence Diagram :
-        ![Seq diagram 
+        ![Seq diagram] 
         (http://www.plantuml.com/plantuml/png/SoWkIImgAStDuGf8B4hDAr7GjLDmByfCKR1IS2vAJIn9LKW7yO9I2qjJYqkuG5909K1-NafgKL1- 
         UJ5GeNjgNceHI2c83rUAK08t4rDfSK5-Nd4gt5Y86r3jHgXo09e8T2a0)
         
