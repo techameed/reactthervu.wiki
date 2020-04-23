@@ -14,7 +14,7 @@
      - Fields with correct filled values (Add Trainee button enabled).
      - Fields with null values (Add Trainee button disabled).
      - Fields with with non allowed characters and special characters.
-## Implementation Pan :
+## Implementation Plan :
 ###  Files creation 
        - create a AddTrainee.container in trainee folder.
        - create a addTrainee.css in trainer folder.
@@ -23,8 +23,8 @@
          constructor, state and render method which returns jsx.
        - create constructor with state object, constructor which accepts props 
          call super with props and create state object with employeeId, employeeName,
-         employeeBatch, employeeYear with default values o, null, 0, 0.
-       - bind the on change methods and on add methods.
+         employeeBatch, employeeYear with default values 0, null, 0, 0.
+       - bind the on change methods and on add methods in constructor.
        - create a render method which returns jsx.  
        - export default AddTrainee container.
 
@@ -93,7 +93,7 @@
         give this method to props of input for onChange.
 
 ### create a validate function            
-      - create a function name it as validateNameBatch which accepts employee object as parameter.
+      - create a function name it as validateEmployeeNameBatch which accepts employee object as parameter.
       - check employee.name allow only alphabets using regex [A-Z a-z] if not match with this
         pattern display a error message. 
       - check employee.batch allow only alphabets and numbers using regex [A-Z a-z 0-9] if not
@@ -107,14 +107,14 @@
 
 ### create a onClick event function for add trainee 
       - create a function name it as onAddEmployee.
-      - invoke validateNameBatch function.
+      - invoke validateEmployeeNameBatch function.
       - prepare a object name it as employee with id,name,batch,year properties
       - assign the values with respective state properties.
       - import axios instance from app.axios.js using that instance create post request
       - pass url(backend) and employee object to post method. 
-      - use promise .then and .catch for getting response or error.
+      - use promise .then and .catch method for getting response or error.
       - check the response if positive display the created message,
-      -  invoke OnclearEmployee for clear the boxes.  
+      - finally invoke OnclearEmployee for clear the boxes.  
 
 
 
