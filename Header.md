@@ -48,8 +48,8 @@
     create a hamburger icon content :
         - create a div for hamburger icon, inside that hamburger div use material ui icons or 
           image for hamburger.
-        - get the function props.onChangeSideDrawerHandler and set as reference for onClick 
-          attribute of hamburger, onChangeSideDrawerHandler is the responsible to change 
+        - get the function props.onToggleSideDrawer and set as reference for onClick 
+          attribute of hamburger, onToggleSideDrawer is the responsible to change 
           isCloseSideDrawer variable to true or false. Simply inside of function like this
           using setstate method change property isCloseSideDrawer to 
           negotiation of isCloseSideDrawer.    
