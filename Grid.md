@@ -13,18 +13,28 @@
 ### Heading:
     Generic Grid component
     @param - props
-    props contains data object 
-    const data=[
-        {id: '10601', name: 'Rocky', batch: 'B1', year: 2019},
-        {id: '10602', name: 'Annamalai', batch: 'B1', year: 2019},
-        {id: '10603', name: 'Basha', batch: 'B1', year: 2019},
-        {id: '10604', name: 'Thirumalai', batch: 'B1', year: 2019},
-        {id: '10605', name: 'Thookudurai', batch: 'B1', year: 2019},
-        {id: '10606', name: 'joseph', batch: 'B1', year: 2019},
-      }    
+    props contains header, data object 
+    const header = [
+      {isCheckable: true, name: "selectAll", checkBox:<input type="checkBox" />},
+      {name:"employeeName" isSortable={true} sortOrder="ascending"},
+      {name:"employeeAge"},
+      {name:"action"}               
     ]
-    sample usage:
-      <Grid data={data} />
+    
+    const data = [
+      {
+       'checkBox': <input type="checkBox" />,
+       'employeeName': 'Rocky', 
+       'employeeAge': 21, 
+       'action': <input type="text" value=" />},
+      {
+       'checkBox': <input type="checkBox" />,
+       'employeeName': 'Nagu',
+       'employeeAge': 22, 
+       'action': <button type="button"  onClick={this.OnDelete}>Delete</button>},
+    ]
+sample usage:
+      <Grid header={header} data={data} />
        
 ### Implementation:
 
@@ -65,7 +75,7 @@
         
         const Grid = props => {
         
-        const {data} = props;
+        const {header, data} = props;
         const keys = Object.keys(data[0]);;
         return(
         
@@ -80,11 +90,11 @@
         
         const Grid = props => {
         
-        const {data} = props;
+        const {header, data} = props;
         const keys = Object.keys(data[0]);;
         return(
           <div className="grid">
-            <div className="header" style={flex: keys.length}>
+            <div className="header">
             </div> 
           </div>
         );
@@ -100,19 +110,23 @@
         
         const Grid = props => {
         
-        const {data} = props;
+        const {header, data} = props;
         const keys = Object.keys(data[0]);;
         return(
           <div className="grid">
             <div className="header">
-              keys.map((key, index) => {
+              header.map((key, index) => {
+                // Sorting logic will come in future
+
                 return (
                   <div 
-                    className="header-data"
-                    style={ flex: keys.length }
-                    key={key}>
-                    {key.toUpperCase()}
-                  </div>); })
+                    className="header-data " 
+                    style={{ flex: keys.length }}
+                    key={index}>
+                    { header.isCheckable ?  header.checkBox : ''  }
+                    { header.name ? header.name.split(/(?=[A-Z])/).join(' ').toUpperCase() : ''}
+                  </div>)
+                })
             </div> 
           </div>
         );
@@ -124,10 +138,16 @@
 1. Create component rowsRender.copmonent 
  
          const RenderRow = (props) => {
-           return props.keys.map((key, index)=> {
-             return <div className="list-data" key={props.data[key]}> 
-              {props.data[key]}</div>})
-             }
+           const {keys, data } = props;
+           return keys.map((key, index)=> {
+             return <div
+                      className="list-data" 
+                      style={{ flex: keys.length }}
+                      key={index}> 
+                     {data[key]} 
+                    </div>
+           })
+         }
          export default RenderRow; 
   
 1. Create a list and listdata based on data length.
@@ -137,19 +157,23 @@
         
         const Grid = props => {
         
-        const {data} = props;
+        const {header, data} = props;
         const keys = Object.keys(data[0]);;
         return(
           <div className="grid">
             <div className="header">
-              keys.map((key, index) => {
+               header.map((key, index) => {
+                // Sorting logic will come in future
+
                 return (
                   <div 
-                    className="header-data"
-                    style={ flex: keys.length }
-                    key={key}>
-                    {key.toUpperCase()}
-                  </div>); })
+                    className="header-data " 
+                    style={{ flex: keys.length }}
+                    key={index}>
+                    { header.isCheckable ?  header.checkBox : ''  }
+                    { header.name ? header.name.split(/(?=[A-Z])/).join(' ').toUpperCase() : ''}
+                  </div>)
+                })
             </div> 
             data.map((row, index) => {
               return (
