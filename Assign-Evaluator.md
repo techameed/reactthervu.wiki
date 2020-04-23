@@ -42,4 +42,4 @@ d
 * Evaluator column should have the dropdown to select evaluator name of related sub course in the dropdown
 * After every dropdown in evaluator column is filled, then click assign button below the grid, so that the details will 
   save in database using the axios call
-* Once it is saved, the grid should be emptied and dropdowns will return to its original state value 
+* Once it is saved, the grid should be emptied and dropdowns will return to its default value 
