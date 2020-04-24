@@ -10,10 +10,18 @@ When user uploads file and submit
 ### Implementation Plan - 1 
 1. Create **importTrainee.container.js**
 2. Create **ImportTrainee** container
-3. Import **DropDrown** component, **Grid** component, **Input** component
-3. Maintain **file** as null , **startingRow** as empty array in state
-4. And **filledExcelCells** as empty array in state and set **disableYearValue** and **disableBatchValue** state as false
-4. In **return()**, inside **render()** JSX should contain
+3. Import following
+     * **DropDrown** component, 
+     * **Grid** component, 
+     * **Input** component,
+     * **Button** component,
+     * **rowCells.json** as **Row**
+4. Maintain following in state
+     * **file** as null, 
+     * **startingRow** as empty array 
+     * **filledExcelCells** as empty array
+     * **disableYearValue** and **disableBatchValue** as false
+5. In **return()**, inside **render()** JSX should contain
      1. A **<****input****>** must be of type **file** 
      2. And **accept** attribute in **<****input****>** must accept only excel files
      3. A **<****label****>** near **Upload File** **<****Button****>**
@@ -40,13 +48,14 @@ When user uploads file and submit
           8. For year and batch , it should depend upon **disableYearValue** and **disableBatchValue**
     
      6. And **Upload Trainee** **<****Button****>**
-5. Create **onFileSelected(event)** and bind this inside state 
+6. Create **onFileSelected(event)** for **onChange** event in input file and bind this to state 
      1. Get target value, set value to **file** using **setState**
-6. Create **onUploadFile()**, 
+7. Create **onUploadFile()**, for **onClick** event in upload file button and bind this to state
      1. Prepare axios , pass URL to that  
      2. Response from axios will contain columns filled in excel 
      3. Set response to **filledExcelCells** in state
-7. 
+     4. Set **Row** to **startingRow** in state
+
      
 
 
