@@ -58,7 +58,7 @@ When user uploads file and submit
      5. Set response to **filledExcelCells** in state
      6. Set **Row** to **startingRow** in state
 ### Possibilities - 2
-When no file is selected 
+When user does select any file and submit
 ### Jobs to done
 1. Display text says 'Select File for Upload!'
 ### Implementation Plan - 2
