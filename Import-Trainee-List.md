@@ -46,16 +46,26 @@ When user uploads file and submit
           6. **Default Value** should be populated with **<****Input****>** component
           7. Corresponding **<****Input****>** for **Employee ID**, **Name** Should disabled always
           8. For year and batch , it should depend upon **disableYearValue** and **disableBatchValue**
-    
      6. And **Upload Trainee** **<****Button****>**
 6. Create **onFileSelected(event)** for **onChange** event in input file and bind this to state 
      1. Get target value, set value to **file** using **setState**
-7. Create **onUploadFile()**, for **onClick** event in upload file button and bind this to state
-     1. Prepare axios , pass URL to that  
-     2. Response from axios will contain columns filled in excel 
-     3. Set response to **filledExcelCells** in state
-     4. Set **Row** to **startingRow** in state
-
+### Implementation Plan - 2
+1. Create **onUploadFile()**, for **onClick** event in upload file button and bind this to state
+     1. Check any file is selected, if this.state.file is not null
+     2. Then prepare axios, pass URL to that  
+     3. Set **file** along with URL
+     4. Response from axios will contain columns filled in excel 
+     5. Set response to **filledExcelCells** in state
+     6. Set **Row** to **startingRow** in state
+### Possibilities - 2
+When no file is selected 
+### Jobs to done
+1. Display text says 'Select File for Upload!'
+### Implementation Plan - 2
+1. Maintain **textForInvalidFileUpload** in state
+1. In **onUploadFile()**,
+     1. Check any file is selected, if this.state.file is null
+     2. Set **textForInvalidFileUpload** to **'Select File for Upload!'** using setState
      
 
 
