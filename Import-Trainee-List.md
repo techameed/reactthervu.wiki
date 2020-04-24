@@ -16,7 +16,7 @@ When user uploads file and submit
 4. In **return()**, inside **render()** JSX should contain
      1. A **<****input****>** must be of type **file** 
      2. And **accept** attribute in **<****input****>** must accept only excel files
-     3. A **<****label****>** near **Upload File** **<****button****>**
+     3. A **<****label****>** near **Upload File** **<****Button****>**
      4. Use **<** **DropDown**
                   **option={startingRow}**
                   **value="1"**
@@ -38,6 +38,16 @@ When user uploads file and submit
           6. **Default Value** should be populated with **<****Input****>** component
           7. Corresponding **<****Input****>** for **Employee ID**, **Name** Should disabled always
           8. For year and batch , it should depend upon **disableYearValue** and **disableBatchValue**
+    
+     6. And **Upload Trainee** **<****Button****>**
+5. Create **onFileSelected(event)** and bind this inside state 
+     1. Get target value, set value to **file** using **setState**
+6. Create **onUploadFile()**, 
+     1. Prepare axios , pass URL to that  
+     2. Response from axios will contain columns filled in excel 
+     3. Set response to **filledExcelCells** in state
+7. 
+     
 
 
 
