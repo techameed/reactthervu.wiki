@@ -1,14 +1,14 @@
 # PROBLEM STATEMENT:
-1. To design the course page of an application to add courses
+1. Load the course page
 
 ## JOBS TO BE DONE:
 1. Show empty course name textbox with an Add button.
 2. Show a course grid. Populate grid with data.
 
 ### POSSIBILITIES
-1. User can give CourseName in alphanumeric 
-1. User can give courseName in UpperCase
-1. User can give CourseName in LowerCase
+1. No record in course data.
+2. API not available.
+
 
 ### IMPLEMENTATION
 //import required dependencies for this component
