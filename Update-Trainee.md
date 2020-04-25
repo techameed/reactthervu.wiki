@@ -67,36 +67,34 @@
 *   }
 *  
 *   onOpenModal () {
-*     this.setState({ showModal: true });
+*     setState showmodal to true
 *   }
 *   
 *   onCloseModal = () => {
-*     this.setState({ showModal: false });
+*     setStateshowmodal to false
 *   }
 * 	  
 *   onCancel() {}
 *     
 *   onUpdateTrainee() {
 *     const employee = {
-*       name: this.state.name,
-*       batch: this.state.bath,
-*       year: this.state.year,
+*      set name, batch,year for updating
 *     }
-*     axios.put('update/{this.state.id}', employee)
+*     axios.put('update/{this.state.id}', employee) // axios call for update.
 *     .then(res => console.log(res.data));
 *   }
 
 *   onSelectYes = () => {
-*     axios.delete('/delete/{this.state.id}')
+*     axios.delete('/delete/{this.state.id}') //axios call for delete
 *     .then(res => console.log(res.data));
-*     this.onCloseModal();
+*     this.onCloseModal();//close the popup after the axios call.
 *   }
 *   onSelectNo = () => {
-*     this.onCloseModal();
+*     this.onCloseModal(); // close the popup
 *   }
 * 	  
 *   onDeleteTrainee() {
-*     this.onOpenModal();
+*     this.onOpenModal(); // open the popup
 *   }
 * 	  
 *   render() {
@@ -106,21 +104,21 @@
 *           onclickYes={this.onSelectYes}
 *           open={this.state.showModal} 
 *         />
-*         <button onClick={this.onUpdateTrainee}></button>
-*         <button onClick={this.onDeleteTrainee}></button>
+*         <button onClick={this.onUpdateTrainee}>UPDATE</button>
+*         <button onClick={this.onDeleteTrainee}>DELETE</button>
 *       </>
 *     );
 *   }
 * }
 * 	
-* const Popup = () => {
+* const Popup = props => {
 *     const {
 *         error,
 *         open,
 *         onClose,
 *         onClickYes,
 *         onClickNo
-*     } = this.props;
+*     } = props;
 *     
 *     return (
 *         <div>
@@ -128,7 +126,7 @@
 *                 isOpen={open}
 *                 onRequestClose={onClose}
 *                 className={classes.modal}
-* 				>
+*		>
 *                 <p>DO YOU WANT TO DELETE THE EMPLOYEE</p>
 *                 <button onClick={onClickNo}>NO</button>
 *                 <button onclick={onClickYes}>YES</button>
@@ -136,3 +134,116 @@
 *         </div>
 *     );
 * }
+
+class Form extends Component {
+  constructor(props){
+    super(props);
+    this.state = {
+      fields: {},
+      errors: {}
+    }
+  onHandle validation() {
+    let fields = this.state.fields;
+    let errors = {};
+    let formIsValid = true;
+
+    if(!fields["name"]){
+      formIsValid is set false;
+      errors name = "Cannot be empty";
+    }
+
+    if(!fields["batch"]){
+      formIsValid is set false;
+      errors batch = "Cannot be empty";
+    }
+        
+    if(!fields["year"]){
+      formIsValid is set false;
+      errors year = "Cannot be empty";
+    }
+
+    if(typeof fields["name"] !== "undefined") {
+      if(!fields["name"].match(/^[a-zA-Z]+$/)) { //name character validation
+        formIsValid is set false;
+        errors name = "Only letters";
+      }        
+    }
+
+    if(typeof fields["batch"] !== "undefined"){
+      if(!fields["batch"].match(/^[0-9]+$/)) { //number validation
+        formIsValid is set false;
+        errors batch = "Only numbers";
+      }        
+    }
+
+    if(typeof fields["year"] !== "undefined"){
+      if(!fields["year"].match(/^[0-9]+$/)) { // number validation
+        formIsValid is set false;
+        errors year = "Only numbers";
+      }        
+    }
+
+    this.setState({errors: errors});
+    return formIsValid;
+  }
+  contactSubmit(e){
+    e.preventDefault(); //to prevent refreshing the page
+    this.onHandleValidation();     
+  }
+
+  onHandleChange(field, e){         
+    let fields = this.state.fields;
+    fields[field] = e.target.value;        
+    this.setState({fields});
+  }
+  render(){
+    return (
+      <div>           
+        <form name="contactform" 
+          className="contactform" 
+          onSubmit={this.onContactSubmit.bind(this)}
+          id="clearForm"
+          >
+          <div className="col-md-6">
+            <fieldset>
+              <input name="name" 
+                type="text" 
+                size="30" 
+                placeholder="Name"
+                onChange={this.onHandleChange.bind(this, "name")} 
+                value={this.state.fields["name"]}
+                minLength={3} maxLength={50}/>
+              <span style={{color: "red"}}>
+                {this.state.errors["name"]}
+              </span>
+              <br/>
+              <input name="batch" 
+                type="text" 
+                size="30" 
+                placeholder="Batch" 
+                onChange={this.onHandleChange.bind(this, "batch")} 
+                value={this.state.fields["batch"]}/>
+              <span style={{color: "red"}}>
+                {this.state.errors["batch"]}
+              </span>
+              <br/>
+              <input name="year" 
+                type="text" 
+                size="30" 
+                placeholder="Year" 
+                onChange={this.onHandleChange.bind(this, "year")} 
+                value={this.state.fields["year"]}
+                maxLength={4}/>
+              <span style={{color: "red"}}>
+                {this.state.errors["year"]}
+              </span>
+              <br/>
+              <button onClick={this.onCancelCourse}>cancel</button>
+              <EditTrainee onClick={this.onContactSubmit.bind(this)}/>
+            </fieldset>
+          </div>
+        </form>
+      </div>
+    )
+  }
+}
