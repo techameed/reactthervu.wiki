@@ -2,12 +2,8 @@
 1. To design the course page of an application to add courses
 
 ## JOBS TO BE DONE:
-1. Import textbox from controls folder in which user can give course name
-1. Import button from controls folder and name it as "Add" Button
-1. Import Grid from controls folder and name the two columns as course and actions 
-1. Course column consists of course names and Actions column consists of edit and delete icon
-1. When add button is clicked after giving course name, the course should be prepopulated in the course table
-1. When no courses are added, the page should display "Nothing to Preview" in the course table 
+1. Show empty course name textbox with an Add button.
+2. Show a course grid. Populate grid with data.
 
 ### POSSIBILITIES
 1. User can give CourseName in alphanumeric 
