@@ -7,7 +7,7 @@
     1. create a wrapper for axios
       
         * The axios file is located at app level and the file is named as "app.axios.js".
-        * axios wrapper is named as instance. 
+        * axios wrapper is named as ProtectedAxios. 
         * Axios is a third party library, so install axios in our react application
           (npm install axios --save).
         * The axios have the following functionalities 
@@ -17,12 +17,12 @@
 
       2. create a wrapper for error handling
         * The error handling file is located at app level and the file is named as "error.boundary.js". 
-        * Errorboundary wrapper is named as errorBoundary.
+        * Errorboundary wrapper is named as ErrorBoundary.
         * error.boundary.js uses the following lifecycles
                           2.1 "componentDidCatch(error, info)" 
                           2.2  static method "getDerivedStateFromError(error)". 
-        * const errorBoundary has two arguments "wrappedComponent" and "axios".
-        * errorBoundary returns a class. 
+        * const ErrorBoundary has two arguments "wrappedComponent" and "axios".
+        * ErrorBoundary returns a class. 
         * add interceptors to handle errors in componentDidMount(). 
         * Show user end messages.
         * Error messages are dialogues(alert dialogue boxes), should appear with a OK button.
