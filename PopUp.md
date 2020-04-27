@@ -15,20 +15,10 @@ import Button from './ButtonComponent'
 2. get open, onClose, onClickYes, onClickNo from props.
 3. return Modal with 
       <Modal 
-        isOpen={open}
-        onRequestClose={onClose}
-        className={classes.modal}
-      > 
+        isOpen={open} onRequestClose={onClose}  className={classes.modal}> 
    a message "Do you want to delete"
-        <Button type={button} 
-          value={NO}
-          color={green}
-          onClick={onClickNo} 
-        />
-        <Button type={button} 
-          value={YES}
-          color={red}
-          onClick={onClickYes} />
+        <Button type={button} value={NO} color={green} onClick={onClickNo} />
+        <Button type={button} value={YES} color={red} onClick={onClickYes} />
       </Modal>
 
 ### SEQUENCE DIAGRAM 
