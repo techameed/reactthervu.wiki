@@ -16,37 +16,43 @@ const Button = [
          {
              type:Button  
              onClick:function
-             color:'primary'
+             variant:'primary'
+             value:'Eg.Add'
          };
     
          {
              type:Button
              onClick:function
-             color:'secondary'
+             variant:'secondary'
+             value:'Eg.Add'
          };
 
          {
              type:Submit
              onClick:function
-             color:'primary'
+             variant:'primary'
+             value:'Eg.Add'
          };
 
          {
              type:Submit
              onClick:function
-             color:'secondary'
+             variant:'secondary'
+             value:'Eg.Add'
          };
 
           {
              type:Reset
              onClick:function
-             color:'primary'
+             variant:'primary'
+             value:'Eg.Add'
           };
 
           {
              type:Reset
              onClick:function
-             color:'secondary'
+             variant:'secondary'
+             value:'Eg.Add'
           };
 
 ]
@@ -56,7 +62,7 @@ const Button = [
     <Button 
          type={type} 
          value={value}
-         color={primary}
+         variant={primary}
          onClick={function}/>
 
 **Implementation**
@@ -68,11 +74,10 @@ const ButtonComponent = (props) => {
 
       return(
              <div>
-              <Button 
-                   type={props.type}          //type of the button
-                   value={props.value}        //name of the button eg.Add, Delete
-                   color={props.color}        //color represents primary or sec button
-                   onClick={props.onClick}/>  //onclicking the button
+              <button 
+                   type={props.type}                                          //type of the button
+                   variant={props.variant}                                        //color represents primary or sec button
+                   onClick={props.onClick}> value={props.value} <button>      //name of the button eg.Add, Delete 
              </div> 
       );
 }
