@@ -19,7 +19,7 @@ import Button from './ButtonComponent'
         onRequestClose={onClose}
         className={classes.modal}
       > 
-   a message "Do you want to delete";
+   a message "Do you want to delete"
         <Button type={button} 
           value={NO}
           color={green}
@@ -30,13 +30,6 @@ import Button from './ButtonComponent'
           color={red}
           onClick={onClickYes} />
       </Modal>
-
-
-
-
-
-
-
 
 ### SEQUENCE DIAGRAM 
 ![](http://www.plantuml.com/plantuml/png/ZT71JiCm30RW-vx23r1u0AIX2SIH3S5fnv1weoAnG-o0fghlZjjCLIMqYLD-EzEtsDs8kgmb1aYSIbf1FU7c_Xpkm6TqYk3WKCXhn-G2U8w92Kd1KGla8a9dMU3bad941Kv83J0z1XQieVEVUvGvRnaEcIEap4cMp3EtBXZJoSwGTJzIGyFqYby5HIVHkkJ7C3G-E96jYzQR8ifj78NXijbhBcZtjRryUZqx0VdW7reA3qMLoNwYfsH_zJwLG_FjGh5okxE7SE2yxeyPqIxEKwxxUTpX_zp-wMtsChP_DLlao5LbCS09fNucXafQcR5ESsKV1nVasa9QDfTO9sYrGMfB3By0)
