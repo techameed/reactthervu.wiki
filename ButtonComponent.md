@@ -59,11 +59,10 @@ const Button = [
 
 **Sample Usage**
 
-    <Button 
+    <button 
          type={type} 
-         value={value}
          variant={primary}
-         onClick={function}/>
+         onClick={function}> value={eg.Add}</button>
 
 **Implementation**
 
