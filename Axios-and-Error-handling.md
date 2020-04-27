@@ -6,7 +6,7 @@
 ### IMPLEMENTATION PLAN
     1. create a wrapper for axios
       
-        * The axios file is located at app level and the file is named as "app.axios.js".
+        * The axios file is located at app level and the file is named as "appAxios.js".
         * axios wrapper is named as ProtectedAxios. 
         * Axios is a third party library, so install axios in our react application
           (npm install axios --save).
@@ -16,7 +16,7 @@
                           1.3. delete 
 
       2. create a wrapper for error handling
-        * The error handling file is located at app level and the file is named as "error.boundary.js". 
+        * The error handling file is located at app level and the file is named as "errorBoundary.container.js". 
         * Errorboundary wrapper is named as ErrorBoundary.
         * error.boundary.js uses the following lifecycles
                           2.1 "componentDidCatch(error, info)" 
