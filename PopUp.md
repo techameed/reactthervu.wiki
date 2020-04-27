@@ -30,5 +30,8 @@ import Button from './ButtonComponent'
           color={red}
           onClick={onClickYes} />
       </Modal>
+
 ### SEQUENCE DIAGRAM 
-[popup sequence digram](file:///C:/Users/Dakshina/dakshina.ofs/temp/src/thervu/out/src/popup/popup.png)
+[popup sequence diagram](http://www.plantuml.com/plantuml/png/ZT71JiCm30RW-vx23r1u0AIX2SIH3S5fnv1weoAnG-o0fghlZjjCLIMqYLD-EzEtsDs8kgmb1aYSIbf1FU7c_Xpkm6TqYk3WKCXhn-G2U8w92Kd1KGla8a9dMU3bad941Kv83J0z1XQieVEVUvGvRnaEcIEap4cMp3EtBXZJoSwGTJzIGyFqYby5HIVHkkJ7C3G-E96jYzQR8ifj78NXijbhBcZtjRryUZqx0VdW7reA3qMLoNwYfsH_zJwLG_FjGh5okxE7SE2yxeyPqIxEKwxxUTpX_zp-wMtsChP_DLlao5LbCS09fNucXafQcR5ESsKV1nVasa9QDfTO9sYrGMfB3By0)
+
+
