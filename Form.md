@@ -4,7 +4,10 @@
 # Jobs to be Done:
      * Get props from parent component
      * Destructure props
-     * Set the values to Input Tag
+     * check whether Add or Update action 
+     * Set the values to Input Tag accordingly
+
+# Sequence Diagram:
      
 
  
