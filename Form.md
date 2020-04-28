@@ -6,25 +6,25 @@
     1. const field = [{
                       "name": "empId",
                       "labelValue": "Employee Id",
-                      "type": "text"
+                      "type": "text",
+                      "min" : "3",
+                      "max" : "4"
                      },
                      {
                       "name": "empName",
                       "labelValue": "Employee Name",
-                      "type": "text"
+                      "type": "text",
+                      "min": "4",
+                      "max": "5",
                      }
                     ]
     2. const value = ["10677", "Sai Ramya"]
-    3. const onChange = onFieldValueChange();
-    4. const buttonType = "hidden" / "submit"; 
-    5. const action = "Add" / "Edit"
-    6. const onSubmit = onSubmit();
-    7. const onDelete = onDelete();
+    3. const buttonType = "hidden" / "submit"; 
+    4. const action = "Add" / "Edit"
+    5. const onDelete = onDelete();
 
 * sample usage < Form field={field} 
                       value={value} 
-                      onChange={onChange}
-                      onSubmit={onSubmit}
                       onDelete={onDelete}
                       buttonType={buttonType}
                       action={action} />  
@@ -37,7 +37,9 @@
      * Set the values to Input Tag accordingly
 # Implementation Plan:
 ### Get props from parent component
-1. Get props
+1. Create form.container.js
+2. Create form component with **fields**, **error**, **disabled**
+3. Create 
 ### Destructure props
 1. Destructure **props** into **field**, **onChange**, **value**, **buttonType**, **action**, **onSubmit**, ****onDelete****
 ### Set the values to Input Tag accordingly
