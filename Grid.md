@@ -2,48 +2,94 @@
 1. To create a grid which can be used as generic component .
  
 ### Jobs to be done: 
-1. create a functional component name it as Grid.
-1. Get header, data object from props.
+1. create a functional component for grid.
+1. Destructure the props
 1. Get the keys from data.
 1. Create a wrapper for grid and header.
-1. Create header data based on keys length.
-1. Create component rowsRender.copmonent. 
-1. Create a list and listdata based on data length.
+1. Create a functional component for header.
+     * Create header data based on keys length.
+1. Create a functional component for rows. 
+     * Create a list and listdata based on data length.
 1. create a footer.
+     * create a footer list data based on footer length
 
 ### Heading:
     Generic Grid component
     @param - props
     props contains header, data object 
     header : [
-      {isCheckable: true, name: 'selectAll', onChangecheckbox:onChangecheckbox},
-      {name:'employeeName' isSortable:true,
-      {name:'employeeAge'},
-      {name:'employeeGender', doRadiobutton:true , values:{valueOne: yes , valueTwo: no}
-      {name:"action", edit=onEditEmployee , delete=onDelete }               
-    ]
+    {
+     isCheckable: true, 
+     checkBoxConfig : {
+                         name: Select All, 
+                         callBack: onChangeCheckBox,
+                         mappingColumn : selectAll
+                      }
+
+    },
+    {
+     name:'Employee Name',
+     isSortable:true,
+     mappingColumn : employeeName
+
+    },
+    {
+     name: 'Employee Age'
+     mappingColumn:'employeeAge'
+    },
+    {
+     isRadio: true,
+     radioConfig : {
+                    name: 'Employee Gender',
+                    values:{
+                            valueOne: male, 
+                            valueTwo: female
+                           }
+                    mappingColumn : 'employeeGender',
+                   }
+                
+                   
+    },
+    {
+     isAction: true,
+     actionConfigList: [
+      {
+       name: 'Edit',
+       useEditIcon: true,
+       callback: onEdit
+       },
+       {
+       name: 'Delete',
+       useDeleteIcon: true,
+       callback: onDelete
+       }
+     ]
+    }
+  ]
      
     data : [
       {
-       'employeeName': 'Rocky', 
-       'employeeAge': 21, 
+       employeeName: 'Rocky', 
+       employeeAge: 21, 
       }
       {
-       'employeeName': 'Nagu',
-       'employeeAge': 22, 
+       employeeName: 'Nagu',
+       employeeAge: 22, 
       }
     ]
     footer: [
       {
         textContent: 'Remarks',
-        includeInputBox : true,
-        type : 'Text',
-        placeholder : 'Enter Remarks',
-        value : '',
-        onChange : onChangeInputBox (function)  
+        useInputBox : true,
+        inputBoxConfig : {
+                           type : 'Text',
+                           placeholder : 'Enter Remarks',
+                           value : '',
+                           callBack: onChangeInputBox (function)  
+                         }
       }    
       {
-        textContent: '',
+        textContent: 'evaluated by',
       }
 
     ] 
@@ -56,47 +102,13 @@ sample usage:
      - create a file Grid.component.js in control folder
      - create a file grid.css in control folder
 
-1. create a functional component name it as Grid
-
-        import React, { Component } from 'react';
-        import classes from './Grid.css';
-        
-        const Grid = props => {
-        
-        return(
-        
-        );
-        }
-        export default Grid;
-
-1. Get header data object from props
-
-        import React, { Component } from 'react';
-        import classes from './Grid.css';
-        
-        const Grid = props => {
-        
-        const {header, data} = props;
-        return(
-        
-        );
-        }
-        export default Grid;
-
+1. create a functional component. 
+     create a component name it as Grid type of const
+     export it default
+1. Destructure the props
+      Destructure the props header, data, footer.
 1. Get the keys from data
-
-        import React, { Component } from 'react';
-        import classes from './Grid.css';
-        
-        const Grid = props => {
-        
-        const {header, data} = props;
-        const keys = Object.keys(data[0]);;
-        return(
-        
-        );
-        }
-        export default Grid;
+      create a variable keys type const and assign 
 
 1. Create a wrapper for grid and header
        
