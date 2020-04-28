@@ -1,16 +1,16 @@
 # Heading
 * Form Component
 * @param - props
-* props contain field, value, onChange, value, action
+* props contain field, value, onChange, value, action, onSubmit , onDelete
 * sample props
     1. const field = [{
                       "name": "empId",
-                      "labelValue": "Year",
+                      "labelValue": "Employee Id",
                       "type": "text"
                      },
                      {
                       "name": "empName",
-                      "labelValue": "Batch",
+                      "labelValue": "Employee Name",
                       "type": "text"
                      }
                     ]
@@ -18,6 +18,9 @@
     3. const onChange = onFieldValueChange();
     4. const buttonType = "hidden" / "submit"; 
     5. const action = "Add" / "Edit"
+    6. const onSubmit = onSubmit();
+    7. const onDelete = onDelete();
+
 * sample usage < Form field={field} 
                       value={value} 
                       onChange={onChange}
@@ -25,10 +28,9 @@
                       onDelete={onDelete}
                       buttonType={buttonType}
                       action={action} />  
-* **onDelete** is used in case of update trainee only 
+* **onDelete** is used on basis of user requirement 
 # Problem Statement:
      To create a form component
-
 # Jobs to be Done:
      * Get props from parent component
      * Destructure props 
@@ -43,4 +45,4 @@
 2. **value** prop is based on **field's** index
 3. Also set **onChange** , **buttonType**, **action** 
 # Sequence Diagram:
-![Form](http://www.plantuml.com/plantuml/png/xP1DImGn38Rl_HLXBwkmubtSPVKWUF8YthDDd0cRIOSsLVptrYaYYE37sKlfc-Rf2y--E6QlauO7uUVxZ6BCSBQ3cvGdk80xYohn25T4xu_NrJqPX83gVIsp4UUmt1jwQtFrnfOsXfZiKOQQqQL1FkPKXn7cdERo6UZJ4yK3wmQUK2jl85aSqGO6D6gXrCCaVlf5byEbBC5VPeOjhFhggd-qNIFH-dpt4p1puGykeaNMXlwXarZPkR4WXQJWGJcmKVX6DfCugDZnN_Al93SMUWACRoeMsVjsr4bV0G00)
+![Form](http://www.plantuml.com/plantuml/png/xP91Jm8n48Nl-oicND04uzq8GK4JJXuWthlR9pHsfvjs2Z64_sxBka3KH2vwyjBCPAPllfcySH3b9TQsU3ROBBmo3D3LY1wTh-c6dhYofdgbEwsxudqKSKn5xZZfd2A8ZvL43sgyQm8P5aSl1bOFQArin80SJrQAboagzogBjoR5gXBZE5VdiQoDv6WA2y5Xo8oRA6dAh6wSbuzqubB6O2aAPONc498LsbdXCr-kwYEZFeLivHHhigg4fHWCBwbMpSNb5u80eTisaKHFG-g5FNMl7JpSjkliyhBvTiDjjzVkUdIEd4V0GQrVAQvW-sTztHwlkkl-QrW8-aUQxhQ9XZR6MYf1AwCrc4eLe5FdNgy0w-87Mpne8x_cY_QE_nRu6mjav3M-iS0uFR6sxm00)
