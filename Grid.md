@@ -120,9 +120,7 @@ sample usage:
       for header div as classname header
     * Export default grid
 
- 
-    4.1 
-    Create a header data based on keys length.
+1. Create a header data based on keys length.
     * create a map function which passes key to index
     * If sorting is needed we return the sorting here.
     * In return create a div with class name header-data and 
@@ -146,7 +144,7 @@ CSS:
     * export default RenderRow.
 
   
-    5.1 
+    6.1 
     Create a list and listdata based on datalength.
     * Create the map function to map data to rows index
     * In return create a div with classname list and index as 
