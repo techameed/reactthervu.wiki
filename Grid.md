@@ -18,104 +18,96 @@
     @param - props
     props contains header, data object 
     header : [
-    {
-     isCheckable: true, 
-     checkBoxConfig : {
-                         name: Select All, 
-                         callBack: onChangeCheckBox,
-                         mappingColumn : selectAll
-                      }
+          {
+            isCheckable: true, 
+            checkBoxConfig : {
+              name:' Select All', 
+              callBack: onChangeCheckBox,
+              mappingColumn : selectAll
+            }
 
-    },
-    {
-     name:'Employee Name',
-     isSortable:true,
-     mappingColumn : employeeName
-     isDropDown : true,
-     dropDownConfig : {
-                       name : 'Employee Name',
-                       callBack : onChangeEmployeeName
-                       options : [
-                       {
-                        optionName: 'Harsha'
-                        value : 'harsha'
-                       },
-                       {
-                        optionName: 'Murugan'
-                        value : 'murugan'
-                       }
-                       {
-                        optionName: 'Yashwanth'
-                        value : 'yashwanth'
-                       }
-                      ]
-                     }
-
-    },
-    {
-     name: 'Employee Age'
-     mappingColumn:'employeeAge'
-    },
-    {
-     isRadio: true,
-     name: 'Employee Gender',
-     mappingColumn : 'employeeGender',
-     radioConfig : {
-                    values:{
-                            valueOne: male, 
-                            valueTwo: female
-                           }
-                   }
-                
-                   
-    },
-    {
-     isAction: true,
-     name : Action,
-     mappingColumn:'action',
-     actionConfigList: [
-      {
-       name: 'Edit',
-       useEditIcon: true,
-       callback: onEdit
-       },
-       {
-       name: 'Delete',
-       useDeleteIcon: true,
-       callback: onDelete
-       }
-     ]
-    }
-  ]
-     
+          },
+          {
+            name:'Employee Name',
+            isSortable:true,
+            mappingColumn : employeeName,
+            isDropDown : true,
+            dropDownConfig : {
+              name : 'Employee Name',
+              callBack : onChangeEmployeeName,
+              options : [
+              {
+                optionName: 'Harsha',
+                value : 'harsha'
+              },
+              {
+              optionName: 'Murugan',
+              value : 'murugan'
+              },
+              {
+                optionName: 'Yashwanth',
+                value : 'yashwanth'
+              }                           
+            },
+          {         
+            name: 'Employee Age',
+            mappingColumn:'employeeAge'
+          },
+          {
+            isRadio: true,
+            name: 'Employee Gender',
+            mappingColumn : 'employeeGender',
+            radioConfig : {
+              values:{
+              valueOne: male, 
+              valueTwo: female
+              }
+            }
+          },
+          {
+            isAction: true,
+            name : Action,
+            mappingColumn:'action',
+            actionConfigList: [
+              {
+                name:   'Edit',
+                useEditIcon: true,
+                callback: onEdit
+              },
+              {
+                name: 'Delete',
+                useDeleteIcon: true,
+                callback: onDelete
+              }
+            ]
+            }
+           ]
     data : [
-      {
-       employeeName: 'Rocky', 
-       employeeAge: 21, 
-      }
-      {
-       employeeName: 'Nagu',
-       employeeAge: 22, 
-      }
-    ]
+         {
+          employeeName: 'Rocky', 
+          employeeAge: 21, 
+         },
+         {
+          employeeName: 'Nagu',
+          employeeAge: 22, 
+         }
+        ]
     footer: [
       {
-        textContent: 'Remarks',
-        useInputBox : true,
-        inputBoxConfig : {
-                           type : 'Text',
-                           placeholder : 'Enter Remarks',
-                           value : '',
-                           callBack: onChangeInputBox (function)  
-                         }
-      }    
+      textContent: 'Remarks',
+      useInputBox : true,
+      inputBoxConfig : {
+                         type : 'Text',
+                         placeholder : 'Enter Remarks',
+                         value : '',
+                         callBack: onChangeInputBox (function)  
+                       }
+      },    
       {
-        textContent: 'evaluated by',
+      textContent: 'evaluated by',
       }
-
-    ] 
-
-sample usage: <Grid header={header} data={data} footer={footer} />
+      ]
+    sample usage:  <Grid header={header} data={data} footer={footer} />
        
 ### Implementation:
 
@@ -194,3 +186,4 @@ sample usage: <Grid header={header} data={data} footer={footer} />
      
 
 ### Sequence Diagram : 
+![](http://www.plantuml.com/plantuml/png/hLP1RzDC4BtxLypn-wGGE7D0XI9A3qYeKiM1SDZOatYfCsljZflst-FnJDUDun2AwAdnpZo_UUzDDXU9NUHkry1Lz1KKu1ek002-keZ4yEgT7ho5suImbN_tdcjO4RGnj0bgT1N6HUNOBJOXCCO2gIeAqBwn_oCcZbt9NKJW6hLTSFQrBsketJq-WS601WftZ7I5F23SuME2JGoxeVxxcn-2bZX41C_WIGluiKK86oW39Lu-9nQHAemts5EY7XRAY8uHxZtkOHDYJomqElEoWCFgusvhTh2Fhcqn2iAAXkx5DILVoTIA9ZJdoctykPS9vS_3QVygXRFg3B0YwmBGIZNAN39aTNT4cs9FNSe-7xlqUvmy7xgojWu14wUWIvwsJvnsheLDHoNxG8CoDPPtu3TFvpvToXEtRX1wQWX-ruOe_hOTzmrQlmuFHuIkfSAIgzMvLhMHQ2nM5EYoThH5SCpHhpl6z9z9kQzHI6KsC6NpFnHWBvfAOEvnZLPGXfuv8PsnmCX8dqb0ReSIa9rZwDceV16t-00Se1liBrr2S5GD8llKDkvHjy10HFWbFFkJDGMOKfd6UXpY85M2zZgh-PBrQ7nY2u203FQF_fktGkacx6TWxSHSjK_7IL_8wWzVIZdoMZb2p8Pz7cCv3p19kOuczTaZGJWCU4xtYaxbUqLS8nt4V0aZWt-Ix37OvnDjivwEyqbv9giCxrK3h3n3Y19KR53qktU-KGBF9oy37I9_SOpHk-RMN_TdoGGmE0EJDfbixH9M46ZyxWdhdrWoE2MH5L711gqQtzCTivXxjLF6d32OKsYEJz-AL4rCFBrfCUpJ42JbDdhhg1hmaeXAY1N-xTLabwiYgjwVz4cszSJsMPbgFpvGgegggvXlcrmpXHYPMPzkZNwGlHaJPCyybKrNuH303-5XvaAOlF1FT-NS7V226q3VVUO6wA6B2T7vFEZvifZrOYpxLeT6xLY20akD_eZBLNfUNFH8tQxv1G00)
