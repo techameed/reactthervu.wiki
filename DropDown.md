@@ -45,3 +45,6 @@ const {
                             : (<option>No data found</option>)
        } 
      < select/>
+
+### Sequence diagram
+![](http://www.plantuml.com/plantuml/png/TSxFJeGm4CVnEq_nymQ9VpmJYvkiYJVVeTA19ROp3KoLXF3k0Ykh1_VKRwRDPteOrFQQWeVh9JhvucoDboLmLs7lLsBgk_ee8GeJAqe4-q43qa2G1ktv7lNbGICzEev9eJJgkupPLUlFdiMTEZVVJf_M9rfEuUF9Shjbr4vu_lT_9MYq8Nh24mRoL2iwPrOAcsH-GEoU-PLHOS8Pl_V4hPvmOmmUyRnFWurvaJkh5gP2Fgqr5mLAv6-2RTv8ObTWlkn_gB83iKl1VmC0)
