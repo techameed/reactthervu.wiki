@@ -127,7 +127,7 @@ sample usage:
       give style as flex based on keys length
     * In this case if header is checkable create a checkbox as 
       input type and create event handler as onChange.
-    * Give Regex pattern to header name to display as uper 
+    * Give Regex pattern to header name to display as upper    
       case based on the input given
 CSS:
     * In header-data css class give display as flex.
