@@ -4,12 +4,12 @@
 ### Jobs to be done: 
 1. create a functional component for grid.
 1. Destructure the props
-1. Get the keys from data.
 1. Create a wrapper for grid and header.
 1. Create a functional component for header.
      * Create header data based on keys length.
+1.create a wrapper for row data
 1. Create a functional component for rows. 
-     * Create a list and listdata based on data length.
+     * Create a list and row data based on data length.
 1. create a footer.
      * create a footer list data based on footer length
 
@@ -31,6 +31,25 @@
      name:'Employee Name',
      isSortable:true,
      mappingColumn : employeeName
+     isDropDown : true,
+     dropDownConfig : {
+                       name : 'Employee Name',
+                       callBack : onChangeEmployeeName
+                       options : [
+                       {
+                        optionName: 'Harsha'
+                        value : 'harsha'
+                       },
+                       {
+                        optionName: 'Murugan'
+                        value : 'murugan'
+                       }
+                       {
+                        optionName: 'Yashwanth'
+                        value : 'yashwanth'
+                       }
+                      ]
+                     }
 
     },
     {
@@ -39,19 +58,21 @@
     },
     {
      isRadio: true,
+     name: 'Employee Gender',
+     mappingColumn : 'employeeGender',
      radioConfig : {
-                    name: 'Employee Gender',
                     values:{
                             valueOne: male, 
                             valueTwo: female
                            }
-                    mappingColumn : 'employeeGender',
                    }
                 
                    
     },
     {
      isAction: true,
+     name : Action,
+     mappingColumn:'action',
      actionConfigList: [
       {
        name: 'Edit',
@@ -107,165 +128,70 @@ sample usage:
 1. Then Destructure the props
     * Destructure the props header, data, footer.
 
-1. Get the keys from data.
-    * Create a variable keys.
-    * with of type const and assign.
-
 1. Create a wrapper for grid and header.
-    * Pass a props to header component of type const {header, 
-      data} = props;
-    * Create a method Object.Keys(); which returns an array of 
-      the given object which is of type const.
-    * Then return the wrapper with div as classname grid and 
-      for header div as classname header
-    * Export default grid
+    * create a wrapper for grid and give a class name as grid.
+    * create a wrapper for header row and give a class name as header
+      class contains display flex which is parent for header data.
 
-1. Create a header data based on keys length.
-    * create a map function which passes key to index
-    * If sorting is needed we return the sorting here.
-    * In return create a div with class name header-data and 
-      give style as flex based on keys length
-    * In this case if header is checkable create a checkbox as 
-      input type and create event handler as onChange.
-    * Give Regex pattern to header name to display as upper    
-      case based on the input given
-CSS:
-    * In header-data css class give display as flex.
-    * Override the flex property with keys length.  
+1. Create a functional component for header.
 
-1. Create a functional component for rows
-    * Name the functional component as RenderRow which is of 
-      type const passes props 
-    * In return create a div with className list-data by 
-      adding style as flex based on keys length
-    * key={index}
-    * If header index ischeckble it calls the event handler 
-      and the data is based on the key.
-    * export default RenderRow.
+    * create a file in control folder name it as GridHeader.component
+    * create a functional component name it as GridHeader which is 
+      of type const and export it.
+    * destructure the props header and data.
+    * Inside the return create header data based on header length so 
+      use map function for create a header data,
+      inside the map function create a div give a class anme as header-data
+      check if header.isCheckable true then import input from control folder
+      with props type, onChange for when select all checks whole data will 
+      select. 
+      example <Input type='checkBox' onchange={() => { header.callBack(data) }}
+   *  Display the header.name it is a column name which is already formatted. 
+   *  Sorting will also come here in future
 
-  
-    6.1 
-    Create a list and listdata based on datalength.
-    * Create the map function to map data to rows index
-    * In return create a div with classname list and index as 
-      a key
-    * Then RenderRow with header as header, index as keys, row 
-      as data, keys as keys and close the particular div 
-CSS:
-    * In list-data css class have display flex.
-    * override the flex property with data length.
+   *  css : 
+        Header Data have flex length which  is 1/header.length(overallColumn).
 
-1. Create a footer list data based on footer length.
-    * Create the map function to map footer length to rows
-    * return, create a div with className list-no-flex
-    * Then, RenderRow with footer as footer, index as key 
-      rows as data, keys as keys and close the particular div
-    * export default Grid.
-CSS:
-    * Footer contains no flex.
+1.create a wrapper for row data
+    * create a row based on data length so use data.map function for create
+      a wrapper give a css class name as row.
+    * Inside that wrapper use GridRow component with props header, data.
+
+1. Create a functional component for rows. 
+     * create a file in control folder name it as GridRow.component.
+     * create a functional component name it as GridRow which is 
+       of type const and export it.
+     * destructure the props header and data.
+     * Inside the return create row data based on header length so 
+       use map function for create a row data,
+       inside the map function create a div give a class name as row-data
+     * we used header.map so we get each header check if isCheckable then 
+       import input checkbox from control folder. 
+     * Same like checkbox check isRadio is true then import radio from 
+       control folder based on radioConfig.values keys use map function 
+       for each value create radio button.
+     * check if header.isAction true then create a action based on 
+       header.actionConfigList length so use map function Inside the 
+       map function check if useEditIcon true then import from material ui
+       icons with props onClick= { () => action.callBack(current data) )
+       also check if useDeleteIcon true then import from material ui icons
+       with props onClick= { () => action.callBack(current data) ).
+     * check if header.isDropDown true then import a drop down list 
+       from control folder with header.dropDownConfig.callback function
+       dropDownConfig.option array. 
+     * Give row data which is data[header.mappingcolumn].
+    css : 
+       
+
+1. Create a footer
+    * create a wrapper for footer in Grid component give
+      css class name as footer data which dont have flex 
+      display because it has no column.
+    * Import footer with props footer.
+    * create a component in another file Grid.Footer
+    * based on footer length create a footer data
+    * check if useInput then import input from control folder
+      with props.
      
-   
-    
-      
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ### Sequence Diagram : 
-![](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuGf8B4hDAr7GjLDmByfCKR1IS2vAJIn9LKW7yO9I2qjJYqkuG5909K1-NafgKL1-UJ5GeNjgNceHI2c83rUAK08t4rDfSK5-Nd4gt5Y86r3jHgXo09e8T2a0z)
