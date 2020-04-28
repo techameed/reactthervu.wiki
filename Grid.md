@@ -115,8 +115,7 @@
 
     ] 
 
-sample usage:
-      <Grid header={header} data={data} footer={footer} />
+sample usage: <Grid header={header} data={data} footer={footer} />
        
 ### Implementation:
 
