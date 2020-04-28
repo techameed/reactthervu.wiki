@@ -99,184 +99,175 @@ sample usage:
        
 ### Implementation:
 
-     - create a file Grid.component.js in control folder
-     - create a file grid.css in control folder
+1. Create a functional component for grid.
+    * Name the functional component as Grid which is type of 
+      const.
+    * Export it as Default.
 
-1. create a functional component. 
-     create a component name it as Grid type of const
-     export it default
-1. Destructure the props
-      Destructure the props header, data, footer.
-1. Get the keys from data
-      create a variable keys type const and assign 
+1. Then Destructure the props
+    * Destructure the props header, data, footer.
 
-1. Create a wrapper for grid and header
-       
-        import React, { Component } from 'react';
-        import classes from './Grid.css';
-        
-        const Grid = props => {
-        
-        const {header, data} = props;
-        const keys = Object.keys(data[0]);;
-        return(
-          <div className="grid">
-            <div className="header">
-            </div> 
-          </div>
-        );
-        }
-        export default Grid;
-     In grid css class
-     height of 60%, when it exceeds scroll will come. 
+1. Get the keys from data.
+    * Create a variable keys.
+    * with of type const and assign.
 
-1. Create header data based on keys length.
+1. Create a wrapper for grid and header.
+    * Pass a props to header component of type const {header, 
+      data} = props;
+    * Create a method Object.Keys(); which returns an array of 
+      the given object which is of type const.
+    * Then return the wrapper with div as classname grid and 
+      for header div as classname header
+    * Export default grid
 
-        import React, { Component } from 'react';
-        import classes from './Grid.css';
-        
-        const Grid = props => {
-        
-        const {header, data} = props;
-        const keys = Object.keys(data[0]);;
-        return(
-          <div className="grid">
-            <div className="header">
-              header.map((key, index) => {
-                // Sorting logic will come in future
-                    
-                return (
-                  <div 
-                    className="header-data " 
-                    style={{ flex: keys.length }}
-                    key={index}>
-                    { header.isCheckable ?  <input type="checkbox" onChange=key.onChangecheckbox />}
-                    { header.name ? header.name.split(/(?=[A-Z])/).join(' ').toUpperCase() : ''}
-                  </div>)
-                })
-            </div> 
-          </div>
-        );
-        }
-        export default Grid;
-        css :
-        header,header-data css class have display flex. 
-        override the  flex property with keys length.
+1. 
+    5.1 
+    Create a header data based on keys length.
+    * create a map function which passes key to index
+    * If sorting is needed we return the sorting here.
+    * In return create a div with class name header-data and 
+      give style as flex based on keys length
+    * In this case if header is checkable create a checkbox as 
+      input type and create event handler as onChange.
+    * Give Regex pattern to header name to display as uper 
+      case based on the input given
+CSS:
+    * In header-data css class give display as flex.
+    * Override the flex property with keys length.  
 
-1. Create component rowsRender.copmonent 
- 
-         const RenderRow = (props) => {
-           const {keys, data, header } = props;
-           return keys.map((key, index)=> {
-             return <div
-                      className="list-data" 
-                      style={{ flex: keys.length }}
-                      key={index}> 
-                     {header[index].isCheckable ? <input type="checkbox" onChange=key.onChangecheckbox /> : ''}
-                     {data[key]} 
-                    </div>
-           })
-         }
-         export default RenderRow; 
-  
-1. Create a list and listdata based on data length.
-        
-        import React, { Component } from 'react';
-        import classes from './Grid.css';
-        
-        const Grid = props => {
-        
-        const {header, data} = props;
-        const keys = Object.keys(data[0]);;
-        return(
-          <div className="grid">
-            <div className="header">
-               header.map((key, index) => {
-                // Sorting logic will come in future
+1. Create a functional component for rows
+    * Name the functional component as RenderRow which is of 
+      type const passes props 
+    * In return create a div with className list-data by 
+      adding style as flex based on keys length
+    * key={index}
+    * If header index ischeckble it calls the event handler 
+      and the data is based on the key.
+    * export default RenderRow.
 
-                return (
-                  <div 
-                    className="header-data " 
-                    style={{ flex: keys.length }}
-                    key={index}>
-                     { header.isCheckable ?  <input type="checkbox" onChange=key.onChangecheckbox />}
-                    { header.name ? header.name.split(/(?=[A-Z])/).join(' ').toUpperCase() : ''}
-                  </div>)
-                })
-            </div> 
-            data.map((row, index) => {
-              return (
-                <div 
-                  className="list" 
-                  key={index}>
-                  <RenderRow 
-                    header={header}
-                    key={index}
-                    data={row} 
-                    keys={keys}/>
-                </div>); 
-            })
-          </div>
-        );
-        }
-        export default Grid; 
-        css : 
-        list,list-data css class have display flex. 
-        override the  flex property with data length.
+1.  
+    6.1 
+    Create a list and listdata based on datalength.
+    * Create the map function to map data to rows index
+    * In return create a div with classname list and index as 
+      a key
+    * Then RenderRow with header as header, index as keys, row 
+      as data, keys as keys and close the particular div 
+CSS:
+    * In list-data css class have display flex.
+    * override the flex property with data length.
 
-1. create a footer : 
- import React, { Component } from 'react';
-        import classes from './Grid.css';
-        
-        const Grid = props => {
-        
-        const {header, data} = props;
-        const keys = Object.keys(data[0]);;
-        return(
-          <div className="grid">
-            <div className="header">
-               header.map((key, index) => {
-                // Sorting logic will come in future
+1. Create a footer list data based on footer length.
+    * Create the map function to map footer length to rows
+    * return, create a div with className list-no-flex
+    * Then, RenderRow with footer as footer, index as key 
+      rows as data, keys as keys and close the particular div
+    * export default Grid.
+CSS:
+    * Footer contains no flex.
+     
+   
+    
+      
 
-                return (
-                  <div 
-                    className="header-data " 
-                    style={{ flex: keys.length }}
-                    key={index}>
-                     { header.isCheckable ?  <input type="checkbox" onChange=key.onChangecheckbox />}
-                    { header.name ? header.name.split(/(?=[A-Z])/).join(' ').toUpperCase() : ''}
-                  </div>)
-                })
-            </div> 
-            data.map((row, index) => {
-              return (
-                <div 
-                  className="list" 
-                  key={index}>
-                  <RenderRow 
-                    header={header}
-                    key={index}
-                    data={row} 
-                    keys={keys}/>
-                </div>); 
-            })
-            footer.map((row, index) => {
-              return (
-                <div 
-                  className="list-no-flex" 
-                  key={index}>
-                  <RenderRow
-                    footer={footer} 
-                    key={index}
-                    data={row} 
-                    keys={keys}/>
-                </div>); 
-            })
-          </div>
-        );
-        }
-        export default Grid; 
-  Css part : 
-   Footer contains no flex. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Sequence Diagram : 
 ![](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuGf8B4hDAr7GjLDmByfCKR1IS2vAJIn9LKW7yO9I2qjJYqkuG5909K1-NafgKL1-UJ5GeNjgNceHI2c83rUAK08t4rDfSK5-Nd4gt5Y86r3jHgXo09e8T2a0z)
