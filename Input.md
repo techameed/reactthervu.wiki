@@ -96,3 +96,5 @@
 
 export default Input;
 
+### Sequence diagram
+![](http://www.plantuml.com/plantuml/png/VSx1JiCm30RW-vx23m3YFf5fOWVW32-GPUuQaTXHwg2YAEzEcb1KEEpa_gxrvJzEegCaxy1IIFAEippnl6i1xWz_jiz86AqviGzCI09xyFe39qWJ0WzmxV_1_1uC7Bi0KebpXMzwwtiLpltmAs2vov_QfMK6fms-iBjWh8dfD6gwOljyIsTlfVmhlWUSjGyEuV6rrwWWgBoC0erLFpgidCf38YEMgS3gRdUjnDXAgBm9vU6mEo9TadVV)
