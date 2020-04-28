@@ -1,7 +1,7 @@
 # Heading
 * Form Component
 * @param - props
-* props contain field, value, onChange, action, onSubmit , onDelete
+* props contain field, value, onChange, buttonType, action, onSubmit , onDelete
 * sample props
     1. const field = [{
                       "name": "empId",
