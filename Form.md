@@ -15,14 +15,17 @@
                      }
                     ]
     2. const value = ["10677", "Sai Ramya"]
-    3. const onChange = onInputValueChange();
+    3. const onChange = onFieldValueChange();
     4. const buttonType = "hidden" / "submit"; 
     5. const action = "Add" / "Edit"
 * sample usage < Form field={field} 
                       value={value} 
-                      onChange={onChange} 
+                      onChange={onChange}
+                      onSubmit={onSubmit}
+                      onDelete={onDelete}
                       buttonType={buttonType}
                       action={action} />  
+* **onDelete** is used in case of update trainee only 
 # Problem Statement:
      To create a form component
 
