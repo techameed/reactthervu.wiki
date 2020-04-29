@@ -138,13 +138,13 @@
       with props type, onChange for when select all checks whole data will 
       select. 
       example <Input type='checkBox' onchange={() => { header.callBack(data) }}
-   *  Display the header.name it is a column name which is already formatted. 
-   *  Sorting will also come here in future
+    *  Display the header.name it is a column name which is already formatted. 
+    *  Sorting will also come here in future
 
-   *  css : 
+    *  css : 
         Header Data have flex length which  is 1/header.length(overallColumn).
 
-1.create a wrapper for row data
+1. create a wrapper for row data
     * create a row based on data length so use data.map function for create
       a wrapper give a css class name as row.
     * Inside that wrapper use GridRow component with props header, data.
@@ -172,17 +172,16 @@
        from control folder with header.dropDownConfig.callback function
        dropDownConfig.option array. 
      * Give row data which is data[header.mappingcolumn].
-    css : 
+   css : 
        
-
 1. Create a footer
-    * create a wrapper for footer in Grid component give
+     * create a wrapper for footer in Grid component give
       css class name as footer data which dont have flex 
       display because it has no column.
-    * Import footer with props footer.
-    * create a component in another file Grid.Footer
-    * based on footer length create a footer data
-    * check if useInput then import input from control folder
+     * Import footer with props footer.
+     * create a component in another file Grid.Footer
+     * based on footer length create a footer data
+     * check if useInput then import input from control folder
       with props.
      
 
