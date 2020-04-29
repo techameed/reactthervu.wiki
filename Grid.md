@@ -62,6 +62,7 @@
               valueOne: male, 
               valueTwo: female
               }
+            callback: onChangeRadio
             }
           },
           {
