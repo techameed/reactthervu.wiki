@@ -36,19 +36,19 @@
               name : 'Employee Name',
               callBack : onChangeEmployeeName,
               options : [
-              {
-                optionName: 'Harsha',
-                value : 'harsha'
-              },
-              {
-              optionName: 'Murugan',
-              value : 'murugan'
-              },
-              {
-                optionName: 'Yashwanth',
-                value : 'yashwanth'
-              }                           
-            },
+                {
+                  optionName: 'Harsha',
+                  value : 'harsha'
+                },
+                {
+                  optionName: 'Murugan',
+                  value : 'murugan'
+                },
+                {
+                  optionName: 'Yashwanth',
+                  value : 'yashwanth'
+                }                           
+          },
           {         
             name: 'Employee Age',
             mappingColumn:'employeeAge'
@@ -59,8 +59,8 @@
             mappingColumn : 'employeeGender',
             radioConfig : {
               values:{
-              valueOne: male, 
-              valueTwo: female
+                  valueOne: male, 
+                  valueTwo: female
               }
             callback: onChangeRadio
             }
@@ -83,33 +83,33 @@
             ]
             }
            ]
-    data : [
+       data : [
+           {
+             employeeName: 'Rocky', 
+             employeeAge: 21, 
+           },
+           {
+             employeeName: 'Nagu',
+             employeeAge: 22, 
+           }
+         ]
+       footer: [
          {
-          employeeName: 'Rocky', 
-          employeeAge: 21, 
-         },
-         {
-          employeeName: 'Nagu',
-          employeeAge: 22, 
-         }
+             textContent: 'Remarks',
+             useInputBox : true,
+             inputBoxConfig : {
+                     type : 'Text',
+                     placeholder : 'Enter Remarks',
+                     value : '',
+                     callBack: onChangeInputBox (function)  
+              }
+          },    
+          {
+             textContent: 'evaluated by',
+          }
         ]
-    footer: [
-      {
-      textContent: 'Remarks',
-      useInputBox : true,
-      inputBoxConfig : {
-                         type : 'Text',
-                         placeholder : 'Enter Remarks',
-                         value : '',
-                         callBack: onChangeInputBox (function)  
-                       }
-      },    
-      {
-      textContent: 'evaluated by',
-      }
-      ]
-    sample usage:  <Grid header={header} data={data} footer={footer} />
-       
+     sample usage:  <Grid header={header} data={data} footer={footer} />
+        
 ### Implementation:
 
 1. Create a functional component for grid.
