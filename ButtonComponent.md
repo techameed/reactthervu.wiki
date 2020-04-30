@@ -1,5 +1,5 @@
 **Problem Statement**
-To create ButtonComponent as generic component
+To create button as a generic component
 
 **Jobs to be Done**
 1. Create a functional ButtonComponent
@@ -9,60 +9,22 @@ To create ButtonComponent as generic component
 
 **Generic ButtonComponent**
 * @param - props
-* props contain ButtonName and onClick function
+* props contain name, isPrimary(attribute to describe whether it is primary or secondary button), onClick function
 
-const Button = [
-
-         {
-             type:Button  
-             onClick:function
-             variant:'primary'
-             value:'Eg.Add'
-         };
-    
-         {
-             type:Button
-             onClick:function
-             variant:'secondary'
-             value:'Eg.Add'
-         };
+      const Button = [
 
          {
-             type:Submit
+             name:Eg.Add 
+             isPrimary:true;
              onClick:function
-             variant:'primary'
-             value:'Eg.Add'
          };
-
-         {
-             type:Submit
-             onClick:function
-             variant:'secondary'
-             value:'Eg.Add'
-         };
-
-          {
-             type:Reset
-             onClick:function
-             variant:'primary'
-             value:'Eg.Add'
-          };
-
-          {
-             type:Reset
-             onClick:function
-             variant:'secondary'
-             value:'Eg.Add'
-          };
-
-]
+      ]
 
 **Sample Usage**
 
     <button 
-         type={type} 
-         variant={primary}
-         onClick={function}> value={eg.Add}</button>
+         isPrimary=true;
+         onClick={function}/> name='Add'</button>
 
 **Implementation**
 
