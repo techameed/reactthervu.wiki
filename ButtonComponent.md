@@ -36,9 +36,10 @@ const ButtonComponent = (props) => {
       return(
              <div>
               <button 
-                   type={props.type}                                          //type of the button
-                   variant={props.variant}                                        //color represents primary or sec button
-                   onClick={props.onClick}> value={props.value} <button>      //name of the button eg.Add, Delete 
+                   {props.isPrimary}
+                   {props.onClick}>
+                   {props.name}
+               </button>      
              </div> 
       );
 }
