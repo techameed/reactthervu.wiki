@@ -28,9 +28,12 @@
 
           },
           {
-            name:'Employee Name',
             isSortable:true,
             mappingColumn : employeeName,
+            columnSizeConfig: {
+              type:wider,
+              length:2
+            }
             isDropDown : true,
             dropDownConfig : {
               name : 'Employee Name',
@@ -131,13 +134,25 @@
     * create a functional component name it as GridHeader which is 
       of type const and export it.
     * destructure the props header and data.
+    * create a variable checkBox value is 0.
     * Inside the return create header data based on header length so 
       use map function for create a header data,
-      inside the map function create a div give a class anme as header-data
-      check if header.isCheckable true then import input from control folder
-      with props type, onChange for when select all checks whole data will 
-      select. 
-      example <Input type='checkBox' onchange={() => { header.callBack(data) }}
+        - create a function name it as flexLength.
+        - create a variable length = 1/props.header.length
+        - check if isCheckable true then assign checkBox=0.040
+          and return it. 
+        - If columnSizeConfig give as per type wider means return 
+          props.header.length*header.columnSizeCofig.length 
+        - smaller means divide with length.
+        - check if checkBox > 0 then calculate 
+          flexLength+=(flexLength-checkBox)/(props.header.length-1)
+        - Return flex length.
+
+    *  inside the map function create a div give a class name as header-data
+       check if header.isCheckable true then import input from control folder
+       with props type, onChange for when select all checks whole data will 
+       select so we can give data object to that handler. 
+       example <Input type='checkBox' onchange={() => { header.callBack(data) }}
     *  Display the header.name it is a column name which is already formatted. 
     *  Sorting will also come here in future
 
