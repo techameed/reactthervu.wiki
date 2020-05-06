@@ -5,6 +5,7 @@
 1. create a functional component for grid.
 1. Destructure the props
 1. Create a wrapper for grid and header.
+1. Create a function of calculateFlexLength(header).
 1. Create a functional component for header.
      * Create header data based on keys length.
 1.create a wrapper for row data
@@ -28,7 +29,6 @@
 
           },
           {
-            isSortable:true,
             mappingColumn : employeeName,
             basicColumnConfig: {
               type:wider,
@@ -129,26 +129,23 @@
     * create a wrapper for header row and give a class name as header
       class contains display flex which is parent for header data.
 
+1. Create a function of calculateFlexLength(header).
+      - create a variable length = 1
+      - check if isCheckable true then return 0.15
+      - If basicColumnConfig is used then give as per the type 'wider' means return 
+        (length*header.basicColumnConfig.length)
+      - smaller means divide with length(length/header.basicColumnConfig.length).
+      - Return length.
+
+
 1. Create a functional component for header.
 
     * create a file in control folder name it as GridHeader.component
     * create a functional component name it as GridHeader which is 
       of type const and export it.
-    * destructure the props header and data.
-    * create a variable checkBox value is 0.
+    * destructure the props header.
     * Inside the return create header data based on header length so 
       use map function for create a header data,
-        - create a function name it as flexLength.
-        - create a variable length = 1/props.header.length
-        - check if isCheckable true then assign checkBox=0.040
-          and return it. 
-        - If columnSizeConfig give as per type wider means return 
-          props.header.length*header.columnSizeCofig.length 
-        - smaller means divide with length.
-        - check if checkBox > 0 then calculate 
-          flexLength+=(flexLength-checkBox)/(props.header.length-1)
-        - Return flex length.
-
     *  inside the map function create a div give a class name as header-data
        check if header.isCheckable true then import input from control folder
        with props type, onChange for when select all checks whole data will 
@@ -158,7 +155,7 @@
     *  Sorting will also come here in future
 
     *  css : 
-        Header Data have flex length which  is 1/header.length(overallColumn).
+        Header data have flex property(as a inline css) which is assign to calculateFlexLength(header). 
 
 1. create a wrapper for row data
     * create a row based on data length so use data.map function for create
@@ -189,6 +186,7 @@
        dropDownConfig.option array. 
      * Give row data which is data[header.mappingcolumn].
    css : 
+       Row data have flex property(as a inline css) which is assign to calculateFlexLength(header). 
        
 1. Create a footer
      * create a wrapper for footer in Grid component give
