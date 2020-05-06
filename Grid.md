@@ -30,9 +30,10 @@
           {
             isSortable:true,
             mappingColumn : employeeName,
-            columnSizeConfig: {
+            basicColumnConfig: {
               type:wider,
-              length:2
+              length:2,
+              align:'left'
             }
             isDropDown : true,
             dropDownConfig : {
@@ -48,8 +49,8 @@
                   value : 'murugan'
                 },
                 {
-                  optionName: 'Yashwanth',
-                  value : 'yashwanth'
+                  optionName: 'Yaswanth',
+                  value : 'yaswanth'
                 }                           
           },
           {         
