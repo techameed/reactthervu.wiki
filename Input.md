@@ -14,12 +14,13 @@
 ### Generic input component
 
  * @param - props
- * props contains type,value,onChange,onSubmit and placeholder
+ * props contains id, type, value, onChange, onSubmit, checked, onCheckbox and placeholder
  * sample props
  * const input = [
 
 		{
-			type: 'text',
+			id: 'parameter name'
+                        type: 'text',
 			value: 'System Environment',
 			placeholder: 'Enter a parameter',
                         onChange: function
@@ -27,26 +28,28 @@
 		},
 	
             	{
-			type: 'text',
-			value: 'Thought Process',
-			placeholder: 'Enter a parameter',
-                        onChange: function
+			type: 'radio',
+			value: '0' or '1',
+                        checked: function,
+                        onChange: function,
                         onSubmit: function
 		},
 	
          	{
-			type: 'text',
-			value: 'Caliber',
-			placeholder: 'Enter a parameter',
-                        onChange: function
+			type: 'checkbox',
+                        onCheckbox: function,
+                        onChange: function,
                         onSubmit: function
 		}
 	]
  * sample usage:
 
         <Input
+           id={id}
     	   type ={type} 
            value={value}
+           checked={function}
+           onCheckbox={function}
 	   onChange={function}
            onSubmit={function}
            placeholder={placeholder}/>
@@ -69,11 +72,17 @@
          <div>
 
 	    <input
-
+                
+                id={props.id} //name of the parameter
+ 
 		type={props.inputType} //type of the parameter
 					
                 value={props.value}  // content of the parameter
-					
+		
+                checked={props.checked}// used for type radio
+                
+                onCheckbox={props.onCheckbox}// used for type checkbox
+           			
                 onChange={props.onChange}  // update the parameter
 		
 		onSubmit={props.onSubmit}  // submit the parameter
@@ -88,6 +97,8 @@
 	
       Input.propTypes = {
 		inputType: React.PropTypes.string,
+                onCheckbox: React.PropTypes.func,
+                checked: React.PropTypes.func,
 		onChange: React.PropTypes.func,
                 onSumbit: React.PropTypes.func,
 		value: React.PropTypes.string,
