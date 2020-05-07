@@ -9,26 +9,28 @@ To create button as a generic component
 
 **Generic ButtonComponent**
 * @param - props
-* props contain name, isPrimary(attribute to describe whether it is primary or secondary button), onClick function
+* props contain name, isPrimary(attribute to specify whether it is primary or secondary button), onClick function
 
       const Button = [
 
          {
-             name:Eg.Add 
-             isPrimary:true;
-             onClick:function
+             name:'Eg.Add' 
+             isPrimary:{true};
+             onClickFunction:{function}
          };
       ]
 
 **Sample Usage**
 
-    <button 
-         isPrimary=true;
-         onClick={function}/> name='Add'</button>
+    <ButtonComponent
+         name='Add'
+         isPrimary={true};
+         onClickFunction={function}/>
 
 **Implementation**
 
 import React from 'react';
+
 import PropTypes from 'prop-types';
 
 const ButtonComponent = (props) => {
@@ -36,21 +38,22 @@ const ButtonComponent = (props) => {
       return(
              <div>
               <button 
-                   {props.isPrimary}
-                   {props.onClick}>
+                   className={props.isPrimary ? 'primary' : 'secondary'}
+                   onClick={props.onClickFunction}>
                    {props.name}
                </button>      
              </div> 
       );
 }
 
-//prototypes for ButtonComponent
-
-Input.propTypes = {
+    //prototypes for ButtonComponent
+       
+    ButtonComponent.propTypes = {
 	
-        onSumbit: React.PropTypes.func,
-	value: React.PropTypes.string,
-};
+          isPrimary: PropTypes.bool,
+          name: PropTypes.string.isRequired,
+	      onClickFunction: PropTypes.func
+    };
 
-export default ButtonComponent;
+    export default ButtonComponent;
 
