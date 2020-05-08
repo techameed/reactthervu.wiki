@@ -50,7 +50,7 @@ const ButtonComponent = (props) => {
        
     ButtonComponent.propTypes = {
 	
-          isPrimary: PropTypes.bool,
+          isPrimary: PropTypes.bool.isRequired,
           name: PropTypes.string.isRequired,
 	      onClickFunction: PropTypes.func
     };
