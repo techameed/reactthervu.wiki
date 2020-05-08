@@ -19,8 +19,7 @@
  * const input = [
 
 		{
-			id: 'parameter name'
-                        type: 'text',
+			type: 'text',
 			value: 'System Environment',
 			placeholder: 'Enter a parameter',
                         onChange: function
