@@ -1,5 +1,4 @@
-## Problem Statement :
-       To create a page for add trainee.
+## Event : OnLoad (Add trainee page)
 ## Jobs to be done : 
      - create a container with constructor and state object. 
      - create a div wrapper for add trainee page.
@@ -7,9 +6,7 @@
      - create a labels and import input box. 
      - create a div wrapper for buttons.
      - create a div for cancel and add trainee button. 
-     - create a onChange methods for employee id, name, batch, year.
-     - create a validate function for employee.
-     - create onClick event methods for cancel and add trainee button.
+     
 ## Possibilities :
      - Fields with correct filled values (Add Trainee button enabled).
      - Fields with null values (Add Trainee button disabled).
@@ -74,9 +71,12 @@
         disabled give conditionally css class name when if employeeid,name,batch,year is not null
         give enabled css class name using template literal,then use primary button from
         control folder make it as right of buttons wrapper. 
- 
-### create a onChange method for all inputs
-      - create a function name it as onChangeEmployeeId which accepts event as parameter
+## Event : OnChange (Add trainee page)
+## Jobs to be done : 
+     - create a onChange methods for employee id, name, batch, year.
+
+## Implementation Plan :
+- create a function name it as onChangeEmployeeId which accepts event as parameter
         get the event target value and set to property employeeId in state using set state,
         give this method toprops of input for onChange.
 
@@ -92,18 +92,33 @@
         get the event target value and set to property employeeYear in state using set state.
         give this method to props of input for onChange.
 
-### create a validate function            
-      - create a function name it as validateEmployeeNameBatch which accepts employee object as parameter.
-      - check employee.name allow only alphabets using regex [A-Z a-z] if not match with this
-        pattern display a error message. 
-      - check employee.batch allow only alphabets and numbers using regex [A-Z a-z 0-9] if not
-        match with this pattern display a error message. 
+
+## Event : OnClear (Add trainee page)
+
+## Jobs to be done : 
+     - create a onClick event function for cancel.
+
+## Implementation Plan :
 
 ### create a onClick event function for cancel
       - create a function name it as onClearEmployee.
       - set the null values for employeeId, employeeName, employeeBatch, employeeYear in state 
         using set state method.
       - give this method for onClick attribute of cancel button.
+
+## Event : OnAdd (Add trainee page)
+
+## Jobs to be done : 
+     - create a validate function for employee.
+     - create onClick event methods for add trainee button.
+
+## Implementation Plan :
+### create a validate function            
+      - create a function name it as validateEmployeeNameBatch which accepts employee object as parameter.
+      - check employee.name allow only alphabets using regex [A-Z a-z] if not match with this
+        pattern display a error message. 
+      - check employee.batch allow only alphabets and numbers using regex [A-Z a-z 0-9] if not
+        match with this pattern display a error message. 
 
 ### create a onClick event function for add trainee 
       - create a function name it as onAddEmployee.
@@ -115,6 +130,7 @@
       - use promise .then and .catch method for getting response or error.
       - check the response if positive display the created message,
       - finally invoke OnclearEmployee for clear the boxes.  
+
 
 
 
