@@ -8,7 +8,7 @@
     4. When cancel button is clicked.
 ### 1. Update trainee page onload
 ### JOBS TO BE DONE
-    * Employee id, name, batch, yearinput fields must have the datas about a selected employee.
+    * Employee id, name, batch, year input fields must have the datas about a selected employee.
     * Three buttons DELETE, CANCEL, UPDATE at the bottom of the page.
     
 
