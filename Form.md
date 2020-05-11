@@ -3,33 +3,34 @@
 * @param - props
 * props contain field, button
 * sample props
-    1. const field = [{
-                      "name": "id",
-                      "labelValue": "Employee Id",
-                      "type": "number",
-                      },
-                      {
-                      "name": "name",
-                      "labelValue": "Employee Name",
-                      "type": "text",
-                      }
-                     ]
-    2. const button = [
-                       {
-                        "type": "button",
-                        "value": "Delete"
-                        }, 
-                       {
-                        "type": "button",
-                        "value": "Cancel"
-                        }, 
-                        {
-                        "type": "submit",
-                        "value": "Submit"
-                        }, 
-                      ]
-* sample usage < Form field={field} 
-                      button={button}
+    1. const field = {
+  name: {
+    config: {
+      labelValue: "User Name",
+      placeholder: "Enter User Name",
+      type: "text",
+      id: "name"
+    },
+    validation: {
+      config: {
+        required: true,
+        isEmail: false,
+        onlyLetter: true,
+        min: 5,
+        max: 12
+      },
+      message: {
+        required: "User Name should not be empty",
+        min: "User Name must contain minimum of 5 character",
+        max: "User Name should be within 12 character"
+      }
+    }
+  }
+ 2. const value = ["Sai Ramya"]
+ 3. const setValuesInState = this.updateState()
+ sample usage < Form field={field} 
+                     value={value}
+                     setValuesInState={setValuesInState}
                />  
 # Problem Statement:
      To create a form component
