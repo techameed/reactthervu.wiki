@@ -51,10 +51,9 @@
 			
 				1.1 Navigate to configure subcourse sheet
 
-
 	
-## Sequence Diagram:
+### Sequence Diagram:
    
-      
+      ![onloadManageSubcourse](http://www.plantuml.com/plantuml/png/XOz1QyCm38Nl-HMwjOLilUSmobROBZdbseiRguvPOWT9flJVJwPXBA7DT13O-jwJte75aAIXBqmlyD7xzXjg4up39ftRc8WHQWof0At6MpoIkIB1ozlVLmKnDDXZAvdTRkuEy6knsJtGVtcMI3SLZucxxMR_H3LnAbbULa4R0mkbLe7CWePOGaicrv9vx4re184bzqia63BXWmDBSRJn6hPn5A_kk_8K08THRk38M-ZGMAIzDMBozejtYKmcJw64SnA9OVvV0X95gf7PEEJN0hGmsAUPI8Uu6kSutLW1Apkj0-ae9jV1g5DUatzgZfdqdcQcXpM3znppt-rvMEIW1srfw7y0)
 
 
