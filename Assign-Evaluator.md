@@ -29,7 +29,7 @@
 * Assign button at bottom right side of the page.
 
 2. **Without select dropdowns**
-d
+
 * If admin used to click the search button without selecting the drop-downs, the search button should be disable
 * The grid should be empty 
 
