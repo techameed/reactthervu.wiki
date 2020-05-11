@@ -5,7 +5,7 @@
 1. create a functional component for grid.
 1. Destructure the props
 1. Create a wrapper for grid and header.
-1. Create a function of calculateFlexLength(header).
+1. Create a function of calculateFlexLength(header).  
 1. Create a functional component for header.
      * Create header data based on keys length.
 1.create a wrapper for row data
