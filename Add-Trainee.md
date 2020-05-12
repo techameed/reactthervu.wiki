@@ -73,7 +73,7 @@
      - Fields with null values (Add Trainee button disabled).
      - Fields with with non allowed characters and special characters.
 ## Implementation Plan :
-- create a function name it as onChangeEmployeeId which accepts id as parameter
+- create a function name it as onChangeEmployeeId which accepts event as parameter
         get the event target value and set to property employeeId in state using set state,
         give this method to props of input for onChange.
 
