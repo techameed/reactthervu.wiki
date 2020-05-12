@@ -14,6 +14,7 @@
     validation: {
       config: {
         required: true,
+        custom: true,
         isEmail: false,
         onlyLetter: true,
         min: 5,
@@ -26,11 +27,13 @@
       }
     }
   }
- 2. const value = ["Sai Ramya"]
+ 2. const value = {id: "10677", name: "Sai Ramya", year:"2019", batch: "B1" }
+ 3. const customValidation = this.onCheckPasswordWithAtleastOneLetter()
  3. const setValuesInState = this.updateState()
  sample usage < Form field={field} 
                      value={value}
-                     setValuesInState={setValuesInState}
+                     validateFormValues={validateFormValues}
+                     customValidatation={customValidatation}
                />  
 # Problem Statement:
      To create a form component
