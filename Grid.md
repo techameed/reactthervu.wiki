@@ -17,102 +17,114 @@
 ### Heading:
     Generic Grid component
     @param - props
-    props contains header, data object 
-    header : [
-          {
-            isCheckable: true, 
-            checkBoxConfig : {
-              name:' Select All', 
-              callBack: onChangeCheckBox,
-              mappingColumn : selectAll
-            }
-
-          },
-          {
-            mappingColumn : employeeName,
-            basicColumnConfig: {
-              type:wider,
-              length:2,
-              align:'left'
-            }
-            isDropDown : true,
-            dropDownConfig : {
-              name : 'Employee Name',
-              callBack : onChangeEmployeeName,
-              options : [
-                {
-                  optionName: 'Harsha',
-                  value : 'harsha'
-                },
-                {
-                  optionName: 'Murugan',
-                  value : 'murugan'
-                },
-                {
-                  optionName: 'Yaswanth',
-                  value : 'yaswanth'
-                }                           
-          },
-          {         
-            name: 'Employee Age',
-            mappingColumn:'employeeAge'
-          },
-          {
-            isRadio: true,
-            name: 'Employee Gender',
-            mappingColumn : 'employeeGender',
-            radioConfig : {
-              values:{
-                  valueOne: male, 
-                  valueTwo: female
-              }
-            callback: onChangeRadio
-            }
-          },
-          {
-            isAction: true,
-            name : Action,
-            mappingColumn:'action',
-            actionConfigList: [
-              {
-                name:   'Edit',
-                useEditIcon: true,
-                callback: onEdit
+    props contains config, data object 
+    config: [
+              { 
+                name:'selectAll', 
+                useInput: true, 
+                inputConfig: 
+                  {
+                    type:'checkBox',
+                    value:'selectall',
+                    checked:{onChecked},
+                    callBack: onChangeCheckBox,
+                  },
+                basicColumnConfig: 
+                  {
+                    columnFlexSize:0.10,
+                    textAlign:'center',
+                  }
               },
               {
-                name: 'Delete',
-                useDeleteIcon: true,
-                callback: onDelete
+                name:'Employee Name',
+                mappingColumn:'employeeName',
+                basicColumnConfig: 
+                  {
+                    columnFlexSize:0.20,
+                    textAlign:'center',
+                  }
+              },
+              {
+                name:'Year Batch',
+                mappingColumn:'yearBatch',
+                basicColumnConfig: 
+                  {
+                    columnFlexSize:0.20,
+                    textAlign:'center',
+                  }
+              },
+              { 
+                name:'Gender',
+                useInput:true,
+                inputConfig:
+                  {
+                    type:'radio',
+                    value:'male',
+                    callBack:{onChangeGender},
+                    checked:{checkGender}
+                  },
+                basicColumnConfig: 
+                  {
+                    columnFlexSize:0.10,
+                    textAlign:'center',
+                  }     
+              },
+              {
+                name:'evaluator',
+                useDropDown:true,
+                dropDownConfig:
+                  {
+                    value:{evaluatorName},
+                    option:
+                      {
+                        evaluatorName: ['prabha', 'dinesh', 'karthick']
+                      },
+                    callBack:onChangeEvaluator,
+                  }
+                basicColumnConfig: 
+                  {
+                    columnFlexSize:0.20,
+                    textAlign:'center',
+                  }
+              },
+              {
+                name:'Action',
+                mappingColumn:'action',
+                isAction:true,
+                actionConfigList:
+                  [
+                    {
+                      name:   'Edit',
+                      useEditIcon: true,
+                      callback: onEdit
+                    },
+                    {
+                      name: 'Delete',
+                      useDeleteIcon: true,
+                      callback: onDelete
+                    }
+                  ],
+                  basicColumnConfig: 
+                    {
+                      columnFlexSize:0.20,
+                      textAlign:'center',
+                    }
               }
-            ]
-            }
-           ]
-       data : [
-           {
-             employeeName: 'Rocky', 
-             employeeAge: 21, 
-           },
-           {
-             employeeName: 'Nagu',
-             employeeAge: 22, 
-           }
          ]
-       footer: [
-         {
-             textContent: 'Remarks',
-             useInputBox : true,
-             inputBoxConfig : {
-                     type : 'Text',
-                     placeholder : 'Enter Remarks',
-                     value : '',
-                     callBack: onChangeInputBox (function)  
-              }
-          },    
-          {
-             textContent: 'evaluated by',
-          }
-        ]
-     sample usage:  <Grid header={header} data={data} footer={footer} />
+    
+       data : 
+             [
+               {
+                 employeeName: 'Rocky', 
+                 yearBatch: 2019 B1, 
+               },
+               {
+                 employeeName: 'Nagu',
+                 yearBatch: 2019 B2, 
+               }
+             ]   
+      
+     sample usage:  <Grid config={config} data={data} />
         
 ### Implementation:
 
