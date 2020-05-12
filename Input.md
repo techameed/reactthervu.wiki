@@ -18,25 +18,25 @@
  * sample props
  * const input = [
 
-		{
-			type: 'text',
-			value: 'System Environment',
-			placeholder: 'Enter a parameter',
-                        onChange: function 
-		},
+		 {
+			  type: 'text',
+			  value: 'System Environment',
+			  placeholder: 'Enter a parameter',
+                          onChange: function 
+		 },
 	
-            	{
-			type: 'radio',
-			value: '0' or '1',
-                        checked: function,
-                        onChange: function
-                },
+            	 {
+			  type: 'radio',
+			  value: '0' or '1',
+                          checked: function,
+                          onChange: function
+                 },
 	
-         	{
-			type: 'checkbox',
-                        onCheckbox: function,
-                        onChange: function
-                }
+         	 {
+			  type: 'checkbox',
+                          onCheckbox: function,
+                          onChange: function
+                 }
 	]
  * sample usage:
 
@@ -89,12 +89,12 @@
    ### //Prototypes for the inputs
 	
       Input.propTypes = {
-		inputType: React.PropTypes.string,
-                onCheckbox: React.PropTypes.func,
-                checked: React.PropTypes.boolean,
-		onChange: React.PropTypes.func,
-                value: React.PropTypes.string,
-		placeholder: React.PropTypes.string,
+		 inputType: React.PropTypes.string,
+                 onCheckbox: React.PropTypes.func,
+                 checked: React.PropTypes.boolean,
+		 onChange: React.PropTypes.func,
+                 value: React.PropTypes.string,
+		 placeholder: React.PropTypes.string,
 	};
 
 export default Input;
