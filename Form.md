@@ -14,7 +14,7 @@
     validation: {
       config: {
         required: true,
-        customValidation: true,
+        isCustomValidationNeeded: true,
         isEmail: false,
         onlyLetter: true,
         min: 5,
