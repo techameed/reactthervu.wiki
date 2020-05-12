@@ -9,6 +9,7 @@
       labelValue: "User Name",
       placeholder: "Enter User Name",
       type: "text",
+      key: "employeName",
       id: "name"
     },
     validation: {
