@@ -12,8 +12,8 @@
        - create a addTrainee.css in trainer folder.
 ###  component creation
        - create a component name it as AddTrainee which returns jsx.
-       - destructure the props{employeeName,bath,year,
-         onChangeEmployeeName,onChangeBatch,onChangeYear}.
+       - destructure the props{onChangeEmployeeName,
+         onChangeEmployeeBatch,onChangeEmployeeYear}.
        - export default AddTrainee container.
 
 ###  Create a wrapper for add trainee page 
@@ -48,7 +48,7 @@
       - create a div and give a class name as employee-year-row, create a div width 40% of
         employee-year-row for label Year give a class name as employee-year-label then 
         create a div width 60% of employee-year-row for input box give a class name as 
-        employee-year-input-box then use <Input> with some props value. 
+        employee-year-input-box then use <Input> with some props value.  
 > Example : <Input type="number" placeholder="Enter the year" value={this.state.employeeYear} onChange={onChangeEmployeeYear } />       
 
 
@@ -73,9 +73,6 @@
      - Fields with null values (Add Trainee button disabled).
      - Fields with with non allowed characters and special characters.
 ## Implementation Plan :
-- create a function name it as onChangeEmployeeId which accepts event as parameter
-        get the event target value and set to property employeeId in state using set state,
-        give this method to props of input for onChange.
 
       - create a function name it as onChangeEmployeeName which accepts event as parameter
         get the event target value and set to property employeeName in state using set state,
@@ -99,7 +96,14 @@
 
 ### create a onClick event function for cancel
       - create a function name it as onClearEmployee.
-      - set the null values for employeeId, employeeName, employeeBatch, employeeYear in state 
+      - create a one object
+          event = { 
+            target : {
+            value:''
+          }
+      - Invoke the onChangeEmployeeId, onChangeEmployeeName , 
+        onChangeEmployeeBatch, onChangeEmployeeYear with event object
+      - set the empty values for employeeId, employeeName, employeeBatch, employeeYear in state 
         using set state method.
       - give this method for onClick attribute of cancel button.
 
