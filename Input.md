@@ -91,10 +91,9 @@
       Input.propTypes = {
 		inputType: React.PropTypes.string,
                 onCheckbox: React.PropTypes.func,
-                checked: React.PropTypes.func,
+                checked: React.PropTypes.boolean,
 		onChange: React.PropTypes.func,
-                onSumbit: React.PropTypes.func,
-		value: React.PropTypes.string,
+                value: React.PropTypes.string,
 		placeholder: React.PropTypes.string,
 	};
 
