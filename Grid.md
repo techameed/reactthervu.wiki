@@ -20,7 +20,7 @@
     props contains config, data object 
     config: [
               { 
-                name:'selectAll', 
+                headerName:'selectAll', 
                 useInput: true, 
                 inputConfig: 
                   {
@@ -37,7 +37,7 @@
                   }
               },
               {
-                name:'Employee Name',
+                headerName:'Employee Name',
                 mappingColumn:'employeeName',
                 basicColumnConfig: 
                   {
@@ -46,7 +46,7 @@
                   }
               },
               {
-                name:'Year Batch',
+                headerName:'Year Batch',
                 mappingColumn:'yearBatch',
                 basicColumnConfig: 
                   {
@@ -55,7 +55,7 @@
                   }
               },
               { 
-                name:'Gender',
+                headerName:'Gender',
                 useInput:true,
                 inputConfig:
                   {
@@ -71,7 +71,7 @@
                   }     
               },
               {
-                name:'evaluator',
+                headerName:'evaluator',
                 useDropDown:true,
                 dropDownConfig:
                   {
@@ -89,7 +89,7 @@
                   }
               },
               {
-                name:'Action',
+                headerName:'Action',
                 mappingColumn:'action',
                 isAction:true,
                 actionConfigList:
