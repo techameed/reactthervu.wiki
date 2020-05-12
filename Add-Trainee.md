@@ -1,28 +1,19 @@
 ## Event : OnLoad (Add trainee page)
 ## Jobs to be done : 
-     - create a container with constructor and state object. 
+     - create a component and destructure the props.
      - create a div wrapper for add trainee page.
      - create a div for add trainee text content.
      - create a labels and import input box. 
      - create a div wrapper for buttons.
      - create a div for cancel and add trainee button. 
-     
-## Possibilities :
-     - Fields with correct filled values (Add Trainee button enabled).
-     - Fields with null values (Add Trainee button disabled).
-     - Fields with with non allowed characters and special characters.
 ## Implementation Plan :
 ###  Files creation 
        - create a AddTrainee.container in trainee folder.
        - create a addTrainee.css in trainer folder.
-###  Container creation
-       - create a container name it as AddTrainee which extends Component then have 
-         constructor, state and render method which returns jsx.
-       - create constructor with state object, constructor which accepts props 
-         call super with props and create state object with employeeId, employeeName,
-         employeeBatch, employeeYear with default values 0, null, 0, 0.
-       - bind the on change methods and on add methods in constructor.
-       - create a render method which returns jsx.  
+###  component creation
+       - create a component name it as AddTrainee which returns jsx.
+       - destructure the props{employeeName,bath,year,
+         onChangeEmployeeName,onChangeBatch,onChangeYear}.
        - export default AddTrainee container.
 
 ###  Create a wrapper for add trainee page 
@@ -71,14 +62,20 @@
         disabled give conditionally css class name when if employeeid,name,batch,year is not null
         give enabled css class name using template literal,then use primary button from
         control folder make it as right of buttons wrapper. 
+
+
 ## Event : OnChange (Add trainee page)
 ## Jobs to be done : 
-     - create a onChange methods for employee id, name, batch, year.
-
+     - create a onChange methods for employee id, name, batch, year 
+       should be create in parent(trainee page).
+## Possibilities :
+     - Fields with correct filled values (Add Trainee button enabled).
+     - Fields with null values (Add Trainee button disabled).
+     - Fields with with non allowed characters and special characters.
 ## Implementation Plan :
-- create a function name it as onChangeEmployeeId which accepts event as parameter
+- create a function name it as onChangeEmployeeId which accepts id as parameter
         get the event target value and set to property employeeId in state using set state,
-        give this method toprops of input for onChange.
+        give this method to props of input for onChange.
 
       - create a function name it as onChangeEmployeeName which accepts event as parameter
         get the event target value and set to property employeeName in state using set state,
