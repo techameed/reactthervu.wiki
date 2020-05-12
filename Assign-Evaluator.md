@@ -70,7 +70,7 @@
     
     export default AssignEvaluator ;
 
-
+**With select dropdowns**
 ### Implementation Plan - 1
 1. Create **AssignEvaluator.js** 
 2. Import Grid Component, DropDown component and Button component
@@ -113,3 +113,40 @@
                                     **onChange={onChangeSubcourse }**
                                     **id="subcourse "**
                               **>**
+
+**On Load**
+### Implementation Plan
+1. Create **AssignEvaluator.js** 
+2. Import Grid Component, DropDown component and Button component
+3. By default, dropdowns have their respective label of Year, Batch, Subcourse
+4. constructor(){
+   super()
+   this.state = {
+    year: [
+      {
+         id = "year";
+         value = "2018";
+         onChange = onYearChange();
+         option = { 
+               "year": [ "2015", "2016" ] 
+          }
+      },
+    batch: [
+      {
+         id = "batch";
+         value = "2018";
+         onChange = onBatchChange();
+         option = { 
+               "batch": [ "2015", "2016" ] 
+          }
+      },
+    subcourse: [
+      {
+         id = "course";
+         value = "subcourse";
+         onChange = onSubcourseChange();
+         option = { 
+               "subcourse": [ "java basics", "web service" ] 
+          }
+      }
+      
