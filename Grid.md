@@ -3,11 +3,10 @@
  
 ### Jobs to be done: 
 1. create a functional component for grid.
-1. Destructure the props
+1. Destructure the props {config, data}
 1. Create a wrapper for grid and header.
-1. Create a function of calculateFlexLength(header).  
 1. Create a functional component for header.
-     * Create header data based on keys length.
+     * Create header data based on config length.
 1.create a wrapper for row data
 1. Create a functional component for rows. 
      * Create a list and row data based on data length.
@@ -135,35 +134,26 @@
     * Export it as Default.
 
 1. Then Destructure the props
-    * Destructure the props header, data, footer.
+    * Destructure the props config, data.
 
 1. Create a wrapper for grid and header.
     * create a wrapper for grid and give a class name as grid.
     * create a wrapper for header row and give a class name as header
       class contains display flex which is parent for header data.
 
-1. Create a function of calculateFlexLength(header).
-      - create a variable length = 1
-      - check if isCheckable true then return 0.15
-      - If basicColumnConfig is used then give as per the type 'wider' means return 
-        (length*header.basicColumnConfig.length)
-      - smaller means divide with length(length/header.basicColumnConfig.length).
-      - Return length.
-
-
 1. Create a functional component for header.
 
     * create a file in control folder name it as GridHeader.component
     * create a functional component name it as GridHeader which is 
       of type const and export it.
-    * destructure the props header.
-    * Inside the return create header data based on header length so 
+    * destructure the props config.
+    * Inside the return create header data based on config length so 
       use map function for create a header data,
-    *  inside the map function create a div give a class name as header-data
-       check if header.isCheckable true then import input from control folder
-       with props type, onChange for when select all checks whole data will 
-       select so we can give data object to that handler. 
-       example <Input type='checkBox' onchange={() => { header.callBack(data) }}
+    * inside the map function create a div give a class name as header-data
+      check if config.useInput and  true then import input from control folder
+      with props type, onChange for when select all checks whole data will 
+      select so we can give data object to that handler. 
+      example <Input type='checkBox' onchange={() => { header.callBack(data) }}
     *  Display the header.name it is a column name which is already formatted. 
     *  Sorting will also come here in future
 
