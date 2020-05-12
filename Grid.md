@@ -28,6 +28,7 @@
                     value:'selectall',
                     checked:{onChecked},
                     callBack: onChangeCheckBox,
+                    useForHeader:true
                   },
                 basicColumnConfig: 
                   {
