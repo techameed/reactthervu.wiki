@@ -14,7 +14,7 @@
 ### Generic input component
 
  * @param - props
- * props contains id, type, value, onChange, onSubmit, checked, onCheckbox and placeholder
+ * props contains id, type, value, onChange, checked, onCheckbox and placeholder
  * sample props
  * const input = [
 
@@ -22,24 +22,21 @@
 			type: 'text',
 			value: 'System Environment',
 			placeholder: 'Enter a parameter',
-                        onChange: function
-                        onSubmit: function
+                        onChange: function 
 		},
 	
             	{
 			type: 'radio',
 			value: '0' or '1',
                         checked: function,
-                        onChange: function,
-                        onSubmit: function
-		},
+                        onChange: function
+                },
 	
          	{
 			type: 'checkbox',
                         onCheckbox: function,
-                        onChange: function,
-                        onSubmit: function
-		}
+                        onChange: function
+                }
 	]
  * sample usage:
 
@@ -50,7 +47,6 @@
            checked={function}
            onCheckbox={function}
 	   onChange={function}
-           onSubmit={function}
            placeholder={placeholder}/>
 
 
@@ -83,8 +79,6 @@
                 onCheckbox={props.onCheckbox}// used for type checkbox
            			
                 onChange={props.onChange}  // update the parameter
-		
-		onSubmit={props.onSubmit}  // submit the parameter
 	
                 placeholder={props.placeholder} /> 
  
@@ -107,4 +101,4 @@
 export default Input;
 
 ### Sequence diagram
-![Input ](http://www.plantuml.com/plantuml/png/RLEnZjim3Dtz5ToojFc052aEkDxGfGYQGvTsKIp65YgH0aK55nJtxvNi6AhJ38aaak-9V4z-Icf4S_3TmGYIFdE8J6K37p_3LufPOGS9oKBFT7P35gEEAO6EmdaO8Gh7r14hWiUp0fyNM4Ka1JUTzl3p5y6VyWEzHjp1Hl5DDnzgmDdTXap0-NGnFjVyyPeK0xpGnGbJGBfLHszw7DbRb5BrGee21gAHmb3sSn7JysXeA3pdJ7tj-1O-vbDmUXykrTZ_Fl7RNQAlORGj2l3UxVVm1PDAxZKBmdxVpGCtmLPv7H44UtGNjBDQbI6XpfCcAAV_6Owe4x9d4KoHoJeQ5eIZMzsh6JhZ5IhZGLYvQWi_Z7TsjkbXTw-bQ9giKkg82-tIvUock65SsJcjspf19IZK_zfvMCBRf59ur_Arx8dPDviVuvfvBLiDABdcu8FSwcKy8dx_DAaLEJajWyBtITc4iqHDeRcvvffBDU9ibVaR3cO5Naby_n7je71Es1ldMJYidyDZjLl_zNOcVrtKhEvRlA3d6EeLWMsXPO68KfPWgA-jcyIKjXsIxPxANmx-Bm00)
+![Input](http://www.plantuml.com/plantuml/png/RLF1Rjim3BtxAtZhPSi7PF1GeEjXbo5OYrssYshHjZ2952WwQ33qtoT6JLrlEII2-FYUoFVWsw9ET4aH0kL5kuCJ9BtZb9cG53v-Xgy6m1uAaeU1QGpJ8au3Km6TXPTfXYoSIqUi21571HulD6CKRUhGmyzV17_g3_IKSGytYizwyy4AmUzlo2LijwEBY-4FfwAOu9wEGPWIaZOyHpVWpD6ZrAvxKXHma9rK1KLfJKntiwEfwemB3JRnMnc7tq_y_0ymM1dzMWLuwVeUlc1HMGPT1A7lkxRPwim6rnb1SC1mHDziCOM2sbOgK6__ApnKt9W3Ys39J3xGT644UkrxT5Fdee8f7eILpKJuuMBmBO-hqptMflDc9ccFDDctALji4gRvVMxjtDa69b2bt-Tsk9HtHQNgRkrRqIVckEPvdRUcjA8MW66RcA-HNpwT7SbSWjPbuFlPlOBDXjM5Di2QJ2XM2Twi_8QJsv0tDcw_29EgccVkg-OedBQHNtTqdTzUPugdYsEMiCSZHix9daZigomBP9Hw94U3ZUuAKzbrIBwxhNzBYdy1)
