@@ -28,11 +28,12 @@
     }
   }
  2. const value = {id: "10677", name: "Sai Ramya", year:"2019", batch: "B1" }
- 3. const customValidation = this.onCheckPasswordWithAtleastOneLetter()
- 3. const setValuesInState = this.updateState()
- sample usage < Form field={field} 
+ 3. const customValidation = this.onCheckPasswordWithAtleastOneNumber()
+      * customValidation is invoked only when customValidation property in validation is true
+ 4. const validatedFormValues = this.updateState()
+ 5. sample usage < Form field={field} 
                      value={value}
-                     validateFormValues={validateFormValues}
+                     validatedFormValues={validatedFormValues}
                      customValidatation={customValidatation}
                />  
 # Problem Statement:
