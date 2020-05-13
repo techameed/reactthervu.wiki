@@ -1,7 +1,7 @@
 # Heading
 * Form Component
 * @param - props
-* props contain field, button
+* props contain field, value, validatedFormValues, customValidation
 * sample props
     1. const field = {
   name: {
@@ -29,7 +29,10 @@
     }
   }
  2. const value = {id: "10677", name: "Sai Ramya", year:"2019", batch: "B1" }
- 3. const customValidation = this.onCheckPasswordWithAtleastOneNumber()
+ 3. const customValidation = () => {
+       this.onCheckPasswordWithAtleastOneNumber() 
+       this.onCheckUserNameWithNoCaptialLetter()
+    }
       * customValidation is invoked only when isCustomValidationNeeded property in validation is true
  4. const validatedFormValues = this.updateState()
  5. sample usage < Form field={field} 
