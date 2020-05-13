@@ -10,7 +10,7 @@
       placeholder: "Enter User Name",
       type: "text",
       key: "employeName",
-      id: "name"
+      bindingKey: "name"
     },
     validation: {
       config: {
@@ -29,9 +29,9 @@
     }
   }
  2. const value = {id: "10677", name: "Sai Ramya", year:"2019", batch: "B1" }
- 3. const customValidation = () => {
-       this.onCheckPasswordWithAtleastOneNumber() 
-       this.onCheckUserNameWithNoCaptialLetter()
+ 3. const customValidation = {
+       password: (event) => { this.onCheckPasswordWithAtleastOneNumber(event) }
+       name: (event) => { this.onCheckUserNameWithNoCaptialLetter(event) }
     }
       * customValidation is invoked only when isCustomValidationNeeded property in validation is true
  4. const validatedFormValues = this.updateState()
