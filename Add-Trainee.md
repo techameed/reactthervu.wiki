@@ -66,7 +66,7 @@
 
 ## Event : OnChange (Add trainee page)
 ## Jobs to be done : 
-     - create a onChange methods for employee id, name, batch, year 
+     - create a onChange methods for  name, batch, year 
        should be create in parent(trainee page).
 ## Possibilities :
      - Fields with correct filled values (Add Trainee button enabled).
