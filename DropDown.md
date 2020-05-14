@@ -1,7 +1,7 @@
 # Heading
 * Drop Down Component
 * @param - props
-* props contain id, value, onChange, option
+* props contain id, value, onChange, option, isAllOptionNeeded
 * sample props
     1. const id = "year";
     2. const value = "2018";
@@ -44,8 +44,11 @@ const {
     * < select id={id}  value={value} onChange={onChange} >
        {
           option.length !== 0 ? option.map()(data => (<option>{data}</option>))
-                            : (<option>No data found</option>)
+                              : (<option>No data found</option>)
        } 
+       {
+          isAllOptionNeeded ? (<option>{"All"}</option>) : null
+       }
      < select/>
 
 ### Sequence diagram
