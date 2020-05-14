@@ -187,21 +187,21 @@
        of type const and export it.
      * destructure the props config and data.
        config 
-         1.BasicCloumnConfig 
-           1.a columnFlexSize
-           1.b textAlign 
-         2.useInput
-           2.a type
-           2.b value
-           2.c checked
-           2.d callBack
-         3.useDropDown
-           3.1 value
-           3.2 option
-           3.3  callBack
-         4.isAction  
-           4.a useEditIcon
-           4.b useDeleteIcon      
+*      BasicCloumnConfig 
+         - columnFlexSize
+         - textAlign 
+*      useInput
+         - type
+         - value
+         - checked
+         - callBack
+*      useDropDown
+         - value
+         - option
+         - callBack
+*      isAction  
+         - useEditIcon
+         - useDeleteIcon      
      * Inside the return create row data based on config length so 
        use map function for create a row data,
        inside the map function create a div give a class name as row-data
