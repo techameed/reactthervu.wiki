@@ -99,7 +99,7 @@
    **code**
 
         import React, { Component } from 'react';
-        import DropDown from './option.js'
+        import DropDown from './DropDown.js'
         import Details from './yearBatch.json';
 
         class AssignEvaluator extends Component {
