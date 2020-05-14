@@ -23,6 +23,7 @@
 * When admin used to click Assign Evaluator in leftpanel, 
 * The Assign Evaluator page should render in the right side 
 * Each drop-down in the right panel will placed with their respective label of Year, Batch, Subcourse
+* The details in the dropdowns are stored in the json file, import them and use it
 * Next to drop-downs button, search button should be placed
 * Every drop-down should display in a row order
 * The grid in the page should be empty below the drop-down
@@ -43,32 +44,6 @@
 * After every dropdown in evaluator column is filled, then click assign button below the grid, so that the details will 
   save in database using the axios call
 * Once it is saved, the grid should be emptied and dropdowns will return to its default value 
-
-**Implementation plan:**
-
-    import React, { Component } from 'react';    
-    import Button from './control/Button.js';
-    import Dropdown from './control/Dropdown.js';
-
-    class AssignEvaluator extends Component {
-      
-       constructor() {
-          super();
-          this.state = {};
-       }
-
-
-        return (
-           <div>
-              <Dropdown>
-                  {state}
-              </Dropdown>
-           </div>
-    );
-
-    }
-    
-    export default AssignEvaluator ;
 
 **With select dropdowns**
 ### Implementation Plan - 1
@@ -98,19 +73,19 @@
      1. If year filter, then **<** **DropDown**
                                     **option={yearDetails}**
                                     **value={yearDetails}**
-                                    **onChange={onChangeYear}**
+                                    **onChange={onYearValueChange}**
                                     **id="year"**
                              **>**
      2. If batch filter, then **<** **DropDown**
                                     **option={batchDetails}**
                                     **value={batchDetails}**
-                                    **onChange={onChangeBatch}**
+                                    **onChange={onBatchValueChange}**
                                     **id="batch"**
                               **>**
      3. If subcourse filter, then **<** **DropDown**
                                     **option={subcourseDetails}**
                                     **value={subcourseDetails}**
-                                    **onChange={onChangeSubcourse }**
+                                    **onChange={onsubcourseValueChange}**
                                     **id="subcourse "**
                               **>**
 
@@ -119,64 +94,97 @@
 1. Create **AssignEvaluator.js** 
 2. Import Grid Component, DropDown component and Button component
 3. By default, dropdowns have their respective label of Year, Batch, Subcourse
+4. Import year, batch, subcourse details from yearBatch.json file 
      
    **code**
 
-        constructor() {
-         super()
-         this.state = {
-         year: [
-           {
-             id = "year",
-             value = "2018",
-             onChange = onYearChange(),
-             option = { 
-               "year": [ "2015", "2016" ] 
-             },
-           }
-          ]
-         batch: [
-           {
-              id = "batch",
-              value = "2018",
-              onChange = onBatchChange(),
-              option = { 
-                 "batch": [ "2015", "2016" ] 
-              },
-           }
-         ]
-         subcourse: [
-          {
-             id = "course",
-             value = "subcourse",
-             onChange = onSubcourseChange(),
-             option = { 
-                 "subcourse": [ "java basics", "web service" ] 
-             },
-           }
-         ]
-         button : [
-          {
-           name:"Search", 
-           isPrimary: true,
-           onClick : onButtonClick()
+        import React, { Component } from 'react';
+        import DropDown from './option.js'
+        import Details from './yearBatch.json';
+
+        class AssignEvaluator extends Component {
+ 
+           constructor() {
+              super();
+              this.state = {
+                yearDetails: [],
+                batchDetails: [],
+                subCourseDetails: [],
+                year: [],
+                batch: [],
+                subcourse: []
+              }
+            }
+
+          componentDidMount() {
+              this.setState({
+                 yearDetails: Details.year,
+                 batchDetails: Details.batch,
+                 subCourseDetails: Details.subcourse
+              })
           }
-         ]
+  
+         onYearValueChange = (event) => {
+            this.setState({
+                year: event.target.value
+                }, () => {
+                console.log(this.state.year)
+            })
+         }
+
+         onBatchValueChange = (event) => {
+             this.setState({
+                 batch: event.target.value
+                 }, () => {
+                 console.log(this.state.batch)
+              })
+         }
+
+         onSubcourseValueChange = (event) => {
+             this.setState({
+                 subcourse: event.target.value
+                  }, () => {
+                  console.log(this.state. subcourse)
+             })
+         }
+
+         render() {
+           return (
+             <div>
+                <DropDown id="year" 
+                    option={this.state.yearDetails} 
+                    onChange={this.onYearValueChange} 
+                    value={this.state.year} />
+                <DropDown id="batch" 
+                    option={this.state.batchDetails} 
+                    onChange={this.onBatchValueChange} 
+                    value={this.state.batch} />
+                <DropDown id="subcourse" 
+                    option={this.state.subCourseDetails} 
+                    onChange={this.onSubcourseValueChange} 
+                    value={this.state.subcourse} />
+              </div>
+           );
+         }
         }
+
+        export default AssignEvaluator ;
+
+**yearBatch.json**
+
+        {
+          "year" : [
+             "2015",
+             "2016",
+             "2017"
+          ],
+          "batch" : [
+             "B1",
+             "B2",
+             "B3"
+          ],
+          "subcourse" : [
+             "java",
+             "HTML/CSS"
+          ]
        }
-      
-        onYearChange = (event) => {
-           this.setState({ value: event.target.value });
-        };
-
-        onBatchChange = (event) => {
-           this.setState({ value: event.target.value });
-        };
-      
-        onSubcourseChange = (event) => {
-           this.setState({ value: event.target.value });
-        };
-
-        onButtonClick = () => {
-          console.log('Ajax call');
-        }
