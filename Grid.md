@@ -116,7 +116,8 @@
                           url : '',
                           callBack: onDelete,
                         }
-                    }
+                    },
+
                   ],
                   basicColumnConfig: 
                     {
@@ -131,17 +132,6 @@
                {
                  employeeName: 'Rocky', 
                  yearBatch: 2019 B1, 
-                 isCurrentlyEdit: true,
-                 inputboxConfig : [
-                   { 
-                     placeHolder:'Enter Name',
-                     onChange:onchangeName,
-                   },
-                   { 
-                     placeHolder:'Enter year batch',
-                     onChange:onchangeYearBatch,
-                   }
-                 ]
                },
                {
                  employeeName: 'Nagu',
@@ -207,9 +197,11 @@
        dropDownConfig.option. 
      * check if header.isAction true then create a action based on 
        header.actionConfigList length so use map function Inside the 
-       map function check if useEditIcon true then import from material ui
-       icons with props onClick= { () => action.callBack(current data) )
-       also check if useDeleteIcon true then import from material ui icons
+       map function check if !data.useDoneIcon and useEditIcon true then import from material ui
+       icons(Edit) with props onClick= { () => action.callBack(current data) )
+     * check if data.useDoneIcon true the use material ui icons(Done) 
+       with props onClick= { () => action.callBack(current data) ).  
+     * check if useDeleteIcon true then import from material ui icons(Delete)
        with props onClick= { () => action.callBack(current data) ).
      * check if useLink is true use link from control folder with props
        url and callBack.  
@@ -222,3 +214,45 @@
 
 ### Sequence Diagram : 
 ![Grid](https://user-images.githubusercontent.com/63367358/81655029-961e8380-9453-11ea-902b-1984f3c3a879.png)
+
+
+## Event : onEdit (editable row).
+
+### Jobs to be done: 
+1.    create a handler for edit icon in parent.
+1.    get the respective row data index.
+1.    add the state data[index] values 
+1.    In grid part pass the current index of row data.
+
+### Implementation plan:
+
+1. create a handler for edit icon in parent.
+     - create a function name it as OnEdit which accepts index as parameter.
+
+1. add the state data[index] values.
+     - get the state.data store it in one varaible modifiedData.
+     -  {   
+           employeeName: 'Rocky', 
+           yearBatch: 2019 B1,     
+           isCurrentlyEdit: true,
+           inputboxConfig : [
+             { 
+               placeHolder:'Enter Name',
+               onChange:onchangeName,
+             },
+             { 
+               placeHolder:'Enter year batch',
+               onChange:onchangeYearBatch,
+             }
+           ],
+           useDoneIcon: true, 
+           iconConfig : 
+             {               
+               name:   'Done',
+               callBack: onEditDone,
+             },
+        }
+     - set above object to data[index] which is select row.
+1. In grid pass the index to callBack for edit icon onClick function
+
+     
