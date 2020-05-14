@@ -1,5 +1,4 @@
-### Problem Statement:
-1. To create a grid which can be used as generic component .
+## Event : Generic component Grid (onLoad)  
  
 ### Jobs to be done: 
 1. create a functional component for grid.
@@ -19,8 +18,8 @@
     props contains config, data object 
     config: [
               { 
-                headerName:'selectAll', 
-                useInput: true, 
+                columnName:'selectAll', 
+                doUseInput: true, 
                 inputConfig: 
                   {
                     type:'checkBox',
@@ -36,7 +35,7 @@
                   }
               },
               {
-                headerName:'Employee Name',
+                columnName:'Employee Name',
                 mappingColumn:'employeeName',
                 basicColumnConfig: 
                   {
@@ -45,7 +44,7 @@
                   }
               },
               {
-                headerName:'Year Batch',
+                columnName:'Year Batch',
                 mappingColumn:'yearBatch',
                 basicColumnConfig: 
                   {
@@ -54,8 +53,8 @@
                   }
               },
               { 
-                headerName:'Gender',
-                useInput:true,
+                columnName:'Gender',
+                doUseInput:true,
                 inputConfig:
                   {
                     type:'radio',
@@ -70,15 +69,12 @@
                   }     
               },
               {
-                headerName:'evaluator',
-                useDropDown:true,
+                columnName:'evaluator',
+                doUseDropDown:true,
                 dropDownConfig:
                   {
                     value:{evaluatorName},
-                    option:
-                      {
-                        evaluatorName: ['prabha', 'dinesh', 'karthick']
-                      },
+                    option: ['prabha', 'dinesh', 'karthick'],
                     callBack:onChangeEvaluator,
                   }
                 basicColumnConfig: 
@@ -88,20 +84,38 @@
                   }
               },
               {
-                headerName:'Action',
+                columnName:'Action',
                 mappingColumn:'action',
                 isAction:true,
                 actionConfigList:
                   [
                     {
-                      name:   'Edit',
-                      useEditIcon: true,
-                      callback: onEdit
+                      useEditIcon: true, 
+                      iconConfig : 
+                        {               
+                          name:   'Edit',
+                          callBack: onEdit,
+                        },
+                      useLink : true,
+                      linkConfig :
+                        {
+                          url : '',
+                          callBack: onEdit,
+                        }
                     },
                     {
-                      name: 'Delete',
-                      useDeleteIcon: true,
-                      callback: onDelete
+                      useEditIcon: true, 
+                      iconConfig : 
+                        {               
+                          name:   'Delete',
+                          callBack: onDelete,
+                        },
+                      useLink : true,
+                      linkConfig :
+                        {
+                          url : '',
+                          callBack: onDelete,
+                        }
                     }
                   ],
                   basicColumnConfig: 
@@ -117,6 +131,17 @@
                {
                  employeeName: 'Rocky', 
                  yearBatch: 2019 B1, 
+                 isCurrentlyEdit: true,
+                 inputboxConfig : [
+                   { 
+                     placeHolder:'Enter Name',
+                     onChange:onchangeName,
+                   },
+                   { 
+                     placeHolder:'Enter year batch',
+                     onChange:onchangeYearBatch,
+                   }
+                 ]
                },
                {
                  employeeName: 'Nagu',
@@ -150,57 +175,50 @@
     * Inside the return create header data based on config length so 
       use map function for create a header data,
     * inside the map function create a div give a class name as header-data
-      check if config.useInput and  true then import input from control folder
+      check if useInput and inputConfig.useForHeader true then import input from control folder
       with props type, onChange for when select all checks whole data will 
       select so we can give data object to that handler. 
-      example <Input type='checkBox' onchange={() => { header.callBack(data) }}
-    *  Display the header.name it is a column name which is already formatted. 
-    *  Sorting will also come here in future
+      example <Input type={config.inputConfig.type} onchange={() => { config.inputConfig.callBack(header) }}
+    *  Display the config.columnName it is a column name which is already formatted. 
 
     *  css : 
-        Header data have flex property(as a inline css) which is assign to calculateFlexLength(header). 
+        Header data have flex property and pass the value from 
+        config.basicColumnConfig.columnFlexSize(as a inline css).
+        style align is also configurable so pass it as textAlign. 
 
 1. create a wrapper for row data
     * create a row based on data length so use data.map function for create
       a wrapper give a css class name as row.
-    * Inside that wrapper use GridRow component with props header, data.
+    * Inside that wrapper use GridRow component with props config, data.
 
 1. Create a functional component for rows. 
      * create a file in control folder name it as GridRow.component.
      * create a functional component name it as GridRow which is 
        of type const and export it.
-     * destructure the props header and data.
-     * Inside the return create row data based on header length so 
+     * destructure the props config and data.
+     * Inside the return create row data based on config length so 
        use map function for create a row data,
        inside the map function create a div give a class name as row-data
-     * we used header.map so we get each header check if isCheckable then 
-       import input checkbox from control folder. 
-     * Same like checkbox check isRadio is true then import radio from 
-       control folder based on radioConfig.values keys use map function 
-       for each value create radio button.
+     * we used config.map so we get each header.
+     * check if doUseInput true then use input from control with props value 
+       (pass the props type,onChange,placeHolder from inputConfig)
+     * check if config.doUseDropDown true then import a drop down list 
+       from control folder with props dropDownConfig.callback function
+       dropDownConfig.option. 
      * check if header.isAction true then create a action based on 
        header.actionConfigList length so use map function Inside the 
        map function check if useEditIcon true then import from material ui
        icons with props onClick= { () => action.callBack(current data) )
        also check if useDeleteIcon true then import from material ui icons
        with props onClick= { () => action.callBack(current data) ).
-     * check if header.isDropDown true then import a drop down list 
-       from control folder with header.dropDownConfig.callback function
-       dropDownConfig.option array. 
-     * Give row data which is data[header.mappingcolumn].
+     * check if useLink is true use link from control folder with props
+       url and callBack.  
+     * Give row data which is data[config.mappingcolumn].
    css : 
-       Row data have flex property(as a inline css) which is assign to calculateFlexLength(header). 
+        Row data have flex property and pass the value from 
+        config.basicColumnConfig.columnFlexSize(as a inline css).
+        style align is also configurable so pass it as textAlign. 
        
-1. Create a footer
-     * create a wrapper for footer in Grid component give
-      css class name as footer data which dont have flex 
-      display because it has no column.
-     * Import footer with props footer.
-     * create a component in another file Grid.Footer
-     * based on footer length create a footer data
-     * check if useInput then import input from control folder
-      with props.
-     
 
 ### Sequence Diagram : 
 ![Grid](https://user-images.githubusercontent.com/63367358/81655029-961e8380-9453-11ea-902b-1984f3c3a879.png)
