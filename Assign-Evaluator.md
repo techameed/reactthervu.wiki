@@ -51,7 +51,7 @@
 2. Import Grid Component, DropDown component and Button component
 3. Maintain **traineeDetail** in state
 4. Create a method **onFilterTrainee()** in **AssignEvaluator**
-     1. Pass **selectedYear**, **selectedBatch** as parameters to **onFilterTrainee** method
+     1. Pass **selectedYear**, **selectedBatch** and **selected subCourse**as parameters to **onFilterTrainee** method
      2. Get trainees list from db and set to **traineeDetail** in state
      3. Filter trainees based on **selectedBatch**, **selectedYear** 
           1. Get trainees based on **selectedYear**, **selectedBatch** using **filter()**
@@ -188,3 +188,45 @@
              "HTML/CSS"
           ]
        }
+5. Import button component 
+     
+        **code**
+
+        import React, { Component } from 'react';
+        import DropDown from './DropDown.js'
+        import Button from './Button.js'
+        import Details from './yearBatch.json';
+
+        class AssignEvaluator extends Component {
+ 
+           constructor() {
+              super();
+              this.state = {
+                searchButton : [ {
+                   name : 'Search';
+                   isPrimary : true;
+                  }
+                ]
+                assignButton : [ {
+                   name : 'Assign';
+                   isPrimary : true;
+                  }
+                ]
+              }
+            }
+
+         render() {
+           return (
+             <div>
+                <Button name={this.state.searchButton.name}
+                        isPrimary={this.state.searchButton.isPrimary}
+                        onClick={this.onButtonClick} />
+                <Button name={this.state.assignButton.name}
+                        isPrimary={this.state.assignButton.isPrimary}
+                        onClick={this.onButtonClick} />
+              </div>
+           );
+         }
+        }
+          
+        export default AssignEvaluator;
