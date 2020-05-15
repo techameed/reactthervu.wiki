@@ -201,7 +201,11 @@
          - callBack
 *      isAction  
          - useEditIcon
-         - useDeleteIcon      
+         - useDeleteIcon   
+     data 
+       - isCurrentlyEdit
+       - inputboxConfig 
+       - useDoneIcon
      * Inside the return create row data based on config length so 
        use map function for create a row data,
        inside the map function create a div give a class name as row-data
