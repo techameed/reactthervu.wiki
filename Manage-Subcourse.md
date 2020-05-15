@@ -32,7 +32,7 @@
 	
 ## Possibilities:
 
-	###   Event: OnFilter()
+	 Event: OnFilter()
 		
 		possibilities:
 			1.selected a course in filter
@@ -40,14 +40,14 @@
 				
 				1.2 course list is not provided 
 				
-	 ### Event: OnClick()
+	 Event: OnClick()
 		
 		possibilities:
 		    1.selected a configure button
 				
                            1.1 Navigate to configure Evaluation sheet
 			   
-	###  Event: OnEdit() 
+	 Event: OnEdit() 
 	
 		possibilities:
 			1.selected  a edit link
