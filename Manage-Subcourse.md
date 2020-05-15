@@ -58,4 +58,5 @@
 				
 				2.1 Navigate to configure Evaluation sheet with partially filled data submitted as draft.
 
-	
+	## Sequence Diagram:
+         ![](http://www.plantuml.com/plantuml/uml/XP11Ry8m38Nl_HKM5q1Yuzx3X3QaxSA9AnVJc3PQcaIECyQ_NxoXQQsWyo5Iw-yzss-J15boxofq0Y_EDk-mGuyjxVEn2PaJmOvyhg3KtXhQCfw9uU7fxrSDmU_9KIFABkO_3l1hCL_UqB_P984lHHnpwXRpzHtLbLF9QBCQck2JS6uAyCsYap4qPhJ6p6rl9XI29FgU0aElXFKj60xHXBDVX2Ysk2zN1m_KHxb0ozP0HsY8rmO5TVh9jfbHoODVmJ6B13_ylm9Y3hoZbB2bz5X1AVBcxarScZHvZiCZkJeL3ZxGPGBG7J-nZuvWDevw1bDUs-kzDQZVTNMGZaDkEuYbcwRahoMJeLIJ6UedvpzhPFzErsQbeMtAatlt1G00)
