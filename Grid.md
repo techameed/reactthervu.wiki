@@ -8,9 +8,7 @@
      * Create header data based on config length.
 1.create a wrapper for row data
 1. Create a functional component for rows. 
-     * Create a list and row data based on data length.
-1. create a footer.
-     * create a footer list data based on footer length
+     * Create a list and row data based on data length
 
 ### Heading:
     Generic Grid component
