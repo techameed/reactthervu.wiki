@@ -62,7 +62,8 @@
         disabled give conditionally css class name when if employeeid,name,batch,year is not null
         give enabled css class name using template literal,then use primary button from
         control folder make it as right of buttons wrapper. 
-
+### Sequence diagram:
+![AddTraineeOnLoad](https://user-images.githubusercontent.com/63367358/82192335-7a165880-9911-11ea-83e9-d7d3926eaf45.png)
 
 ## Event : OnChange (Add trainee page)
 ## Jobs to be done : 
