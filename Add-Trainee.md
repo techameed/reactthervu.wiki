@@ -108,6 +108,9 @@
       - set the empty values for employeeId, employeeName, employeeBatch, employeeYear in state 
         using set state method.
       - give this method for onClick attribute of cancel button.
+### Sequence Diagram:
+![AddTraineeOnClear](https://user-images.githubusercontent.com/63367358/82195806-746f4180-9916-11ea-8394-65af9f908d41.png)
+
 
 ## Event : OnAdd (Add trainee page)
 
