@@ -11,7 +11,9 @@
 ### JOBS TO BE DONE
     * Employee id, name, batch, year input fields must have the datas about a selected employee.
     * Three buttons DELETE, CANCEL, UPDATE at the bottom of the page.
-    ![update trainee page on load](https://user-images.githubusercontent.com/42385823/82217219-bb216380-9937-11ea-9155-9f9dac38ca51.png)
+   
+ ![update trainee page on load](https://user-images.githubusercontent.com/42385823/82217219-bb216380-9937-11ea-9155-9f9dac38ca51.png)
+
 ### 2.When Update button is clicked
 ### JOBS TO BE DONE
     * Update the form with entered data when update is clicked
