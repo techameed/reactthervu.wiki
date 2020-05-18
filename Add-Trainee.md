@@ -86,7 +86,8 @@
       - create a function name it as onChangeEmployeeYear which accepts event as parameter
         get the event target value and set to property employeeYear in state using set state.
         give this method to props of input for onChange.
-
+### Sequence diagram:
+![AddTraineeOnChange](https://user-images.githubusercontent.com/63367358/82194758-f199b700-9914-11ea-9a5e-3fe8c67f37fe.png)
 
 ## Event : OnClear (Add trainee page)
 
