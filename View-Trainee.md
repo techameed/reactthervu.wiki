@@ -53,7 +53,7 @@ When no trainees list were imported
 ### Implementation Plan
 1. Replace Grid Component with label message **No Trainees to display**
 # Event: 2
-on-load
+on-change
 ### Possibilities
 View trainees list based on **selectedYear**, **selectedBatch**
 ### Jobs to Done
@@ -73,5 +73,19 @@ View trainees list based on **selectedYear**, **selectedBatch**
 8. Pass year and batch to **onFilterTrainee(selectedYear, selectedBatch)** from state
 9. Get **filteredTraineeList** and set to **traineeDetails** in state 
 10. Populate Grid Component with **traineeDetails** in state 
+# Event: 3
+on-click
+### Possibilities
+When Add Trainee is clicked
+### Jobs to Done
+1. Prepare Link for add trainee
+2. Prepare route for add trainee
+### Implementation Plan - 1
+1. Prepare link using **Link** from react-router-dom
+2. Set '/addTrainee' to the **to** attribute in Link
+### Implementation Plan - 2
+1. Import ProtectedRoute from route.js
+2. Prepare ProtectedRoute for '/addTrainee' and Pass props to it
+
 
 
