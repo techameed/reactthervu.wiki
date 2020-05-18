@@ -229,8 +229,7 @@
        
 
 ### Sequence Diagram : 
-![Grid](https://user-images.githubusercontent.com/63367358/81655029-961e8380-9453-11ea-902b-1984f3c3a879.png)
-
+![Grid](https://user-images.githubusercontent.com/63367358/82193499-168d2a80-9913-11ea-8884-fe11dd56f862.png)
 
 ## Event : onEdit (editable row).
 
@@ -295,5 +294,6 @@
       *  In Grid component check if data.length is zero display the
          NO RECORDS FOUND message in body part of grid 
       *  NO changes in header part. 
-
+### Sequence Diagram :
+![Grid](https://user-images.githubusercontent.com/63367358/82193634-46d4c900-9913-11ea-83e9-46a19c5bc55a.png)
      
