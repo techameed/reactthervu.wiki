@@ -17,18 +17,16 @@
     config: [
               { 
                 columnName:'selectAll', 
-                doUseInput: true, 
-                inputConfig: 
+                doUseCheckBox:true, 
+                checkBoxConfig: 
                   {
-                    type:'checkBox',
-                    value:'selectall',
                     checked:{onChecked},
                     callBack: onChangeCheckBox,
                     useForHeader:true
                   },
                 basicColumnConfig: 
                   {
-                    columnFlexSize:0.10,
+                    flexSize:0.10,
                     textAlign:'center',
                   }
               },
@@ -37,7 +35,7 @@
                 mappingColumn:'employeeName',
                 basicColumnConfig: 
                   {
-                    columnFlexSize:0.20,
+                    flexSize:0.20,
                     textAlign:'center',
                   }
               },
@@ -46,7 +44,7 @@
                 mappingColumn:'yearBatch',
                 basicColumnConfig: 
                   {
-                    columnFlexSize:0.20,
+                    flexSize:0.20,
                     textAlign:'center',
                   }
               },
@@ -62,7 +60,7 @@
                   },
                 basicColumnConfig: 
                   {
-                    columnFlexSize:0.10,
+                    flexSize:0.10,
                     textAlign:'center',
                   }     
               },
@@ -77,7 +75,7 @@
                   }
                 basicColumnConfig: 
                   {
-                    columnFlexSize:0.20,
+                    flexSize:0.20,
                     textAlign:'center',
                   }
               },
@@ -119,7 +117,7 @@
                   ],
                   basicColumnConfig: 
                     {
-                      columnFlexSize:0.20,
+                      flexSize:0.20,
                       textAlign:'center',
                     }
               }
@@ -163,7 +161,7 @@
     * Inside the return create header data based on config length so 
       use map function for create a header data,
     * inside the map function create a div give a class name as header-data
-      check if useInput and inputConfig.useForHeader true then import input from control folder
+      check if doUseCheckBox and checkBoxConfig.useForHeader true then import input from control folder
       with props type, onChange for when select all checks whole data will 
       select so we can give data object to that handler. 
       example <Input type={config.inputConfig.type} onchange={() => { config.inputConfig.callBack(header) }}
@@ -272,5 +270,30 @@
         }
      - set above object to data[index] which is select row.
 1. In grid pass the index to callBack for edit icon onClick function
+
+## Event : onDone (after filling values)
+
+### Job to be done:
+1.   create a on function for done icon onclick event
+1.   Do ajax call with item
+
+### Implementation plan : 
+1.  create a on function for done icon onclick event 
+      * In parent component create a onclick handler for done icon
+        which accepts item
+2.  Do ajax call with item
+      * Ingrid part pass the item to callBack for done icon onClick function
+        get the items and do ajax call with recpective url and put method.
+
+## Event : NoRecordFound
+
+### Jobs to be done:
+1.  Give a no record message when data length is zero.
+
+### Implementation plan : 
+1.  Give a no record message when data length is zero.
+      *  In Grid component check if data.length is zero display the
+         NO RECORDS FOUND message in body part of grid 
+      *  NO changes in header part. 
 
      
