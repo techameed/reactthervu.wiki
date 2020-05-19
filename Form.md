@@ -72,7 +72,7 @@
 ## Create Form
 1. Define a constant form as empty array
 2. Create a loop for which field values will be set into html elements
-     * For each element  *formField** in **field**, set values to <label> , <input> , <span> element 
+     * For each element  **formField** in **field**, set values to label , input , span element 
          * Example : <label>{field[formField].config.labelValue}</label>
      * <span> element will display error message for each input's value
      * Maintained **error** in state for each input 
@@ -96,7 +96,8 @@
      * Using **currentValue** length, check following validations for **required**, **min**, **max** from 
        **fields[currentField]**
      * And if **isEmail** is true, then check given value matches the pattern
-     * And if **isCustomValidation** is true, invoke call back through props
+     * And if **isCustomValidation** is true, then check whether custom validation is available for **currentField** 
+     * If available invoke call back for respective **currentField** through props
      * If **currentValue** does not matches with validation, then change **isCurrentValueValid** as false
      * And display error message for respective **currentField** in **fields**
     
