@@ -4,32 +4,51 @@
 * props contain field, value, onValidatedValuesCallback
 * sample props
     1. const field = {
-  name: {
-    config: {
-      labelValue: "User Name",
-      placeholder: "Enter User Name",
-      type: "text",
-      key: "employeName",
-      bindingKey: "name"
-    },
-    validation: {
-      config: {
-        required: true,
-        isCustomValidationNeeded: true,
-        customValidationCallBack: {
-          address: (e) => {
-             //custom validation methods
-          }
-        }
-        isEmail: false,
-        onlyLetter: true,
-        min: 5,
-        max: 12
+
+         name: {
+
+             config: {
+
+                       labelValue: "User Name",
+
+                       placeholder: "Enter User Name",
+
+                       type: "text",
+
+                       key: "employeName",
+
+                       bindingKey: "name"
+              }
+            },
+        validation: {
+     
+             config: {
+       
+                        required: true,
+                
+                        isCustomValidationNeeded: true,
+        
+                        customValidationCallBack: {
+                                                   address: (e) => {
+                                             //custom validation methods
+                                                   }
+                         }
+           
+                        isEmail: false,
+       
+                        onlyLetter: true,
+                      
+                        min: 5,
+                       
+                        max: 12
       },
+      
       message: {
-        required: "User Name should not be empty",
-        min: "User Name must contain minimum of 5 character",
-        max: "User Name should be within 12 character"
+                 required: "User Name should not be empty",
+        
+                 min: "User Name must contain minimum of 5 character",
+        
+                 max: "User Name should be within 12 character"
       }
     }
   }
