@@ -60,11 +60,46 @@
                         onChange={onChange}
                  />  
 # Problem Statement:
-     To create a form component
+    To create a form component
+# Event - 1
+    On-load
 # Jobs to be Done:
-     * Get props from parent component
-     * Destructure props 
-     * Set the values to Input Tag accordingly
+    * Destructure props
+    * Create Form
+# Implementation Plan - 1
+## Destructure props
+1. In **render()** method destructure props as **field** and **value**
+## Create Form
+1. Define a constant form as empty array
+2. Create a loop for which field values will be set into html elements
+     * For each element  *formField** in **field**, set values to <label> , <input> , <span> element 
+         * Example : <label>{field[formField].config.labelValue}</label>
+     * <span> element will display error message for each input's value
+     * Maintained **error** in state for each input 
+3. For each change in value, invoke **onFieldValueChange()**
+4. And push elements into **form** using **push()**
+# Event - 2
+    On Change
+# Jobs to be Done:
+    * Get value
+    * Validate Value
+    * Set value
+# Implementation Plan - 1
+1. In **onFieldValueChange()**,
+     * Get current event
+     * Invoke **onValidateValues()** and pass current event **value**, **id** as arguments
+     * Based on **onValidateValues()**, if it returns true invoke call back to set value in state
+     * And then pass current event to it
+2. In **onValidateValues(currentValue, currentField)**,
+     * Store **field** from **props** in a constant variable **fields**
+     * And also declare **error** as empty object and **isCurrentValueValid** variable as true
+     * Using **currentValue** length, check following validations for **required**, **min**, **max** from 
+       **fields[currentField]**
+     * And if **isEmail** is true, then check given value matches the pattern
+     * And if **isCustomValidation** is true, invoke call back through props
+     * If **currentValue** does not matches with validation, then change **isCurrentValueValid** as false
+     * And display error message for respective **currentField** in **fields**
+    
 # Sequence Diagram:
 ![onload Form](http://www.plantuml.com/plantuml/png/RLDDRnCn4BttLppb4f2AAf1wMP6g8Yq88LL85JtrugmdMLD_BFOixOhclpEsjo4i7DOPUzwyUUCyNoPMaGTdJvHbu6E83f6yfdW2V5KIyZguFdW9yEQY0XhS2WJhuBTcDqJ59dXm5yEmwz37q2SfVdv-bjK79aIpwnXXEoTiq0QV65j3LcE5N_SUNZb2KqAqfK7TMBKXUwViG0qMtn95t0XoSIgftggMkc15jEIkFKloRmIFVIvZUkAoVw1HjkHw6qOwe3R6Q-DtNqhIvrFS-ttE_5JMw3BcVvH5-Z6OIBe1nu4otAJra3YukqFP3P4-822GTWPOAsi_gFP1A7DQQHqffGQlw3LM5_NmxAnM7Sc18-w2Jbbe-KowTihO1bjbKn4Jl1qjCLDiNlJ16T_WF8TEFJLu-qwYVTbAKxMZsM175uxKXS5gR0YFXZlZfHXjfw9gcMAvHge25aK8RZC-so2NaEjvBA2YO35ZbCFiadDKlMbnK5YH4xImqLDBfANxGZ30Fg-ox0_EMwrmHKb6Rdc89DkJoTwJYniaLap2xsNYwi44vJKenX0HDj-fvJIhGeDFnDNa1QoFUaodgP8L3RD7KbGeoxWQlNAcnLOuZreKbwCvL16MVuo_18S9iOt1JPAFgZ_xVk2NrxayUXRBKopp6yY_HkTL7DSflwkSfMx6EHlwkjo9yTEbFHfhuPJnBDzqOPDtyaWWrNQLIseg_x-SLoQ9nX4AxrEl_0N8aYFFnLbpKX5NUmiFUJtzpPSI3ix-1W00)
 
