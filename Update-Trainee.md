@@ -17,17 +17,22 @@
 ### 2.When Update button is clicked
 ### JOBS TO BE DONE
     * Update the form with entered data when update is clicked
-![on click update button](https://user-images.githubusercontent.com/42385823/82217461-13f0fc00-9938-11ea-936e-657fa2d70d13.png)
+
+![on click update button](https://user-images.githubusercontent.com/42385823/82289551-ab9b2c80-99c2-11ea-9c26-4af337cc3e0e.png)
+
 ### 3.When delete button is clicked
 ### JOBS TO BE DONE
     * Popup appears with two button YES and NO when Delete button is clicked 
     * Delete the employee when YES is clicked in the popup
     * Do not delete the employee when NO is clicked in the popup
-![on click delete button](https://user-images.githubusercontent.com/42385823/82217818-98dc1580-9938-11ea-9b34-27d1da5b501d.png)
+
+![on click delete button](https://user-images.githubusercontent.com/42385823/82289643-ddac8e80-99c2-11ea-9065-646e4dd6b70d.png)
 
 ### 4. When cancel button is clicked
 ### JOBS TO BE DONE
     * Clear the deatils in the form
-![on click cancel button](https://user-images.githubusercontent.com/42385823/82216745-07b86f00-9937-11ea-9a11-0bf620de5395.png)
+
+![on click cancel button](https://user-images.githubusercontent.com/42385823/82289684-f9179980-99c2-11ea-9597-a4847c1de3b5.png)
+
 ### 5.Update Trainee on change
 ![updateTrainee on change](https://user-images.githubusercontent.com/42385823/82217984-d476df80-9938-11ea-9913-27c86da8976d.png)
