@@ -7,7 +7,7 @@ When trainees list were imported
 ### Jobs to Done
 1. Display last uploaded trainee's list 
 2. Populate option in drop down menu with year and batches available
-     1. previousYear and previousBatch should be selected default
+     1. yearUploadedLast and batchUploadedLast should be selected default
 ### Implementation Plan - 1
 1. Create **view.trainee.js** 
 2. Create container **ViewTrainee**
@@ -21,9 +21,11 @@ When trainees list were imported
           2. Store Filtered trainees in a **filteredTraineeList** 
           3. Set **filteredTraineeList** to **traineeDetail** in state 
      4. Populate grid component with **traineeDetail**
-5. Maintain **previousYear**, **previousBatch** in **state**
+5. Maintain **yearUploadedLast**, **batchUploadedLast**, **year**, **batch** in **state**
 6. In **componentDidMount()** method invoke **onFilterTrainee()**
-7. And pass **previousYear**, **previousBatch** from state to **onFilterTrainee(previousYear, previousBatch)**
+7. Get**yearUploadedLast**, **batchUploadedLast** from state as **previousYear** and **previousBatch** 
+8. Set **previousYear** and **previousBatch** to **year** and **batch** in **state**
+9. Pass **year**, **batch** to **onFilterTrainee()**
 ### Implementation Plan - 2
 1. Import **dropDown.component.js**
 2. Maintain **yearDetails** and **batchDetails** in state
@@ -31,18 +33,19 @@ When trainees list were imported
 4. Store it in a **yearAndBatches** variable, set **yearAndBatches.year** to **yearDetails** in state
 4. And, set **yearAndBatches.batch** to **batchDetails** in state
 5. In **return()**, year and batches are separated as two drop drowns using **<****DropDown****>** component
-6. Get **previousYear** and **previousBatch** from state 
-7. Pass **previousYear**, **previousBatch** to **value** parameter dynamically to **<****DropDown****>** in **return()**
+6. Get **yearUploadedLast** and **batchUploadedLast** from state 
+7. Pass **yearUploadedLast**, **batchUploadedLast** to **value** parameter dynamically to **<****DropDown****>** in 
+   **return()**
 8. Pass properties to **<****DropDown****>**
      1. If year filter, then **<** **DropDown**
                                     **option={yearDetails}**
-                                    **value={previousYear}**
+                                    **value={yearUploadedLast}**
                                     **onChange={onChangeYear}**
                                     **id="year"**
                              **>**
      2. If batch filter, then **<** **DropDown**
                                     **option={batchDetails}**
-                                    **value={previousYear}**
+                                    **value={batchUploadedLast}**
                                     **onChange={onChangeBatch}**
                                     **id="batch"**
                               **>**
