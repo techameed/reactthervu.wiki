@@ -56,7 +56,7 @@
  3. const validatedFormValues = this.updateState()
  4. sample usage < Form field={field} 
                      value={value}
-                     validatedFormValues={validatedFormValues}
+                     onChange={onChange}
                />  
 # Problem Statement:
      To create a form component
