@@ -92,7 +92,9 @@
                 .then((response) => response.json())
                 .then(list => {
                  this.setState({ 
+                     // get the list from database and store in details
                      details : list,
+                     // seperate year, batch, subcourse from details and set to respected object 
                      yearDetails: this.state.details.year,
                      batchDetails: this.state.details.batch,
                      subCourseDetails: this.state.details.subcourse });
