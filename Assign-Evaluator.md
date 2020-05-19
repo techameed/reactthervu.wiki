@@ -55,9 +55,9 @@
    **code**
 
         import React, { Component } from 'react';
-        import DropDown from './Control/DropDown.js'
-        import Button from './Control/Button.js'
-        import Grid from './Control/Grid.js'
+        import DropDown from './Control/DropDown/DropDown.js'
+        import Button from './Control/Button/Button.js'
+        import Grid from './Control/Grid/Grid.js'
         import Details from './yearBatch.json';
 
         class AssignEvaluator extends Component {
@@ -65,6 +65,7 @@
            constructor() {
               super();
               this.state = {
+                details : [],
                 yearDetails: [],
                 batchDetails: [],
                 subCourseDetails: [],
@@ -87,12 +88,27 @@
             }
 
           componentDidMount() {
-              this.setState({
-                 yearDetails: Details.year,
-                 batchDetails: Details.batch,
-                 subCourseDetails: Details.subcourse
-              })
+
+              fetch( //GET Call )
+                .then((response) => response.json())
+                .then(list => {
+                 this.setState({ 
+                     details : list,
+                     yearDetails: this.state.details.year,
+                     batchDetails: this.state.details.batch,
+                     subCourseDetails: this.state.details.subcourse });
+                });
           }
+
+
+          fetchData = () => {
+
+            fetch( //GET Call )
+           .then((response) => response.json())
+           .then(dataList => {
+              this.setState({ data: dataList });
+           });
+         }
   
          onYearValueChange = (event) => {
             this.setState({
@@ -155,7 +171,7 @@
 
         export default AssignEvaluator ;
 
-**yearBatch.json**
+**yearBatch.json** // Sample data for year, batch, subcourse
 
         {
           "year" : [
