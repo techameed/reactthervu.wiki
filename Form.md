@@ -74,6 +74,12 @@
 2. Create a loop for which field values will be set into html elements
      * For each element  **formField** in **field**, set values to label , input , span element 
          * Example : <label>{field[formField].config.labelValue}</label>
+         * Example : <input> id={field[formField].config.bindingKey}
+                             type={field[formField].config.type} 
+                             placeholder={field[formField].config.placeholder}
+                             onChange={onFieldValueChange}
+                             value={value[field[formField].config.bindingKey]} />
+        * Example : <span>{error[field[formField].config.bindingKey]}</span>
      * <span> element will display error message for each input's value
      * Maintained **error** in state for each input 
 3. For each change in value, invoke **onFieldValueChange()**
