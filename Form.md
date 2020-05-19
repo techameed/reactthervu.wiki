@@ -1,7 +1,7 @@
 # Heading
 * Form Component
 * @param - props
-* props contain field, value, validatedFormValues, customValidation
+* props contain field, value, onValidatedValuesCallback
 * sample props
     1. const field = {
   name: {
@@ -16,6 +16,11 @@
       config: {
         required: true,
         isCustomValidationNeeded: true,
+        customValidationCallBack: {
+          address: (e) => {
+             //custom validation methods
+          }
+        }
         isEmail: false,
         onlyLetter: true,
         min: 5,
@@ -29,16 +34,10 @@
     }
   }
  2. const value = {id: "10677", name: "Sai Ramya", year:"2019", batch: "B1" }
- 3. const customValidation = {
-       password: (event) => { this.onCheckPasswordWithAtleastOneNumber(event) }
-       name: (event) => { this.onCheckUserNameWithNoCaptialLetter(event) }
-    }
-      * customValidation is invoked only when isCustomValidationNeeded property in validation is true
- 4. const validatedFormValues = this.updateState()
- 5. sample usage < Form field={field} 
+ 3. const validatedFormValues = this.updateState()
+ 4. sample usage < Form field={field} 
                      value={value}
                      validatedFormValues={validatedFormValues}
-                     customValidatation={customValidatation}
                />  
 # Problem Statement:
      To create a form component
