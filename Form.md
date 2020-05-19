@@ -55,9 +55,9 @@
  2. const value = {id: "10677", name: "Sai Ramya", year:"2019", batch: "B1" }
  3. const onChange = this.updateState()
  4. sample usage < Form field={field} 
-                     value={value}
-                     onChange={onChange}
-               />  
+                        value={value}
+                        onChange={onChange}
+                 />  
 # Problem Statement:
      To create a form component
 # Jobs to be Done:
