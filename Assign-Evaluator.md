@@ -81,8 +81,7 @@
                    name : 'Assign';
                    isPrimary : true;
                   }
-                ]
-               }
+                ],
                config : [],
                data : []
             }
