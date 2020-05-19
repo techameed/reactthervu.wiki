@@ -18,39 +18,40 @@
                        key: "employeName",
 
                        bindingKey: "name"
-              }
-            },
-        validation: {
+              
+             },
+            
+             validation: {
      
-             config: {
+                           config: {
        
-                        required: true,
+                                      required: true,
                 
-                        isCustomValidationNeeded: true,
+                                      isCustomValidationNeeded: true,
         
-                        customValidationCallBack: {
+                                      customValidationCallBack: {
                                                    address: (e) => {
                                              //custom validation methods
                                                    }
-                         }
+                                      }
            
-                        isEmail: false,
+                                      isEmail: false,
        
-                        onlyLetter: true,
+                                      onlyLetter: true,
                       
-                        min: 5,
+                                      min: 5,
                        
-                        max: 12
-      },
+                                      max: 12
+            },
       
-      message: {
-                 required: "User Name should not be empty",
+             message: {
+                          required: "User Name should not be empty",
         
-                 min: "User Name must contain minimum of 5 character",
+                          min: "User Name must contain minimum of 5 character",
         
-                 max: "User Name should be within 12 character"
-      }
-    }
+                          max: "User Name should be within 12 character"
+             }
+     }
   }
  2. const value = {id: "10677", name: "Sai Ramya", year:"2019", batch: "B1" }
  3. const onChange = this.updateState()
