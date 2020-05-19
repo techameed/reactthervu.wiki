@@ -6,13 +6,13 @@
     1. const id = "year";
     2. const value = "2018";
     3. const onChange = onBatchChange();
-    4. const option = [2015, 2016, 2017, 2018]
+    4. const options = [2015, 2016, 2017, 2018]
                       
     5. const isAllOptionNeeded = {true}
 * sample usage < DropDown id={id} 
                          value={value} 
                          onChange= {onChange} 
-                         option={option} 
+                         option={options} 
                          isAllOptionNeeded={isAllOptionNeeded}/>  
 # Problem Statement
 To prepare drop down component
