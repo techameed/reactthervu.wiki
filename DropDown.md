@@ -6,12 +6,8 @@
     1. const id = "year";
     2. const value = "2018";
     3. const onChange = onBatchChange();
-    4. const option = {
-                         "year": [
-                                   "2015",
-                                   "2016"
-                                 ]
-                      }
+    4. const option = [2015, 2016, 2017, 2018]
+                      
     5. const isAllOptionNeeded = {true}
 * sample usage < DropDown id={id} 
                          value={value} 
