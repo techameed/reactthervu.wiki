@@ -86,6 +86,17 @@ When Add Trainee is clicked
 ### Implementation Plan - 2
 1. Import ProtectedRoute from route.js
 2. Prepare ProtectedRoute for '/addTrainee' and Pass props to it
+### Possibilities
+When Update Trainee is clicked
+### Jobs to Done
+1. Prepare Link for Update trainee
+2. Prepare route for Update trainee
+### Implementation Plan - 1
+1. Prepare link using **Link** from react-router-dom
+2. Set '/updateTrainee' to the **to** attribute in Link
+### Implementation Plan - 2
+1. Import ProtectedRoute from route.js
+2. Prepare ProtectedRoute for '/updateTrainee' and Pass props to it
 
 
 
