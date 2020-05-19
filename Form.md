@@ -53,7 +53,7 @@
     }
   }
  2. const value = {id: "10677", name: "Sai Ramya", year:"2019", batch: "B1" }
- 3. const validatedFormValues = this.updateState()
+ 3. const onChange = this.updateState()
  4. sample usage < Form field={field} 
                      value={value}
                      onChange={onChange}
