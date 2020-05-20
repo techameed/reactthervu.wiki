@@ -9,7 +9,7 @@ To add the evaluator with  subcourse by the admin.
     dropdown for selecting subcourse.
 1.  Add button has to be created for adding evaluator with course/subcourse which has to be displayed like a grid with 
     edit and delete icons.
-
+     
 ## Possibilities: 
 1.   No parameters are provided in the input box by default.(user has to enter the evaluator name).
 1.   Parameter contains alphanumeric values anad uppercase values.
@@ -119,24 +119,7 @@ To add the evaluator with  subcourse by the admin.
                 </div>
          );
         } export default Evaluator } />
-               
-
-        
-            
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+             
 
 
 	class Grid extends React.Component { 
