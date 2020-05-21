@@ -11,9 +11,10 @@ import classes from './popup.css'
 import Modal from 'react-modal'
 import Button from './ButtonComponent'
 
-1. create a functional component and name it as Popup.
-2. get open, onClose, onClickYes, onClickNo from props.
-3. return Modal and button.
+1. create popup.container.js
+2. create a functional component and name it as Popup.
+3. get open, onClose, onClickYes, onClickNo from props.
+4. return Modal and button.
 
 ### SEQUENCE DIAGRAM 
 ![when button is clicked](https://user-images.githubusercontent.com/42385823/82290057-a2f72600-99c3-11ea-9e2f-abd630e61bb0.png)
