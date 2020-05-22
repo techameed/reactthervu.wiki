@@ -11,7 +11,7 @@ import classes from './popup.css'
 import Modal from 'react-modal'
 import Button from './ButtonComponent'
 
-1. create popup.container.js
+1. create popup.js
 2. create a functional component and name it as Popup.
 3. get open, onClose, onClickYes, onClickNo from props.
 4. return Modal and button.
