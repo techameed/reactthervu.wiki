@@ -14,7 +14,7 @@
 ### Generic input component
 
  * @param - props
- * props contains id, type, value, onChange, checked, onCheckbox and placeholder
+ * props contains id, type, value, disabled, onChange, checked, onCheckbox and placeholder
  * sample props
  * const input = [
 
@@ -44,6 +44,7 @@
            id={id}
     	   type ={type} 
            value={value}
+           disabled={disabled}
            checked={function}
            onCheckbox={function}
 	   onChange={function}
@@ -73,6 +74,8 @@
 		type={props.inputType} //type of the parameter
 					
                 value={props.value}  // content of the parameter
+                
+                disabled={props.diabled}  // used for disable the input
 		
                 checked={props.checked}// used for type radio
                 
@@ -92,6 +95,7 @@
 		 inputType: React.PropTypes.string,
                  onCheckbox: React.PropTypes.func,
                  checked: React.PropTypes.boolean,
+                 disabled: React.PropTypes.boolean,
 		 onChange: React.PropTypes.func,
                  value: React.PropTypes.string,
 		 placeholder: React.PropTypes.string,
