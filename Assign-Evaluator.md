@@ -188,5 +188,5 @@
           "subcourse" : [
              "java",
              "HTML/CSS"
-          ]
+          ],
        }
