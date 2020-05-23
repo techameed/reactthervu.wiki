@@ -75,11 +75,13 @@
                 searchButton : [ {
                    name : 'Search';
                    isPrimary : true;
+                   className : classes.searchButton;
                   }
                 ]
                 assignButton : [ {
                    name : 'Assign';
                    isPrimary : true;
+                   className : classes.assignButton;
                   }
                 ],
                config : [],
@@ -160,10 +162,12 @@
                     value={this.state.subcourse} />
                 <Button name={this.state.searchButton.name}
                         isPrimary={this.state.searchButton.isPrimary}
-                        onClick={this.onSearchButtonClick} />
+                        onClick={this.onSearchButtonClick} 
+                        className={this.state.searchButton.className}/>
                 <Button name={this.state.assignButton.name}
                         isPrimary={this.state.assignButton.isPrimary}
-                        onClick={this.onAssignButtonClick} />
+                        onClick={this.onAssignButtonClick} 
+                        className={this.state.assignButton.className}/>
                 <Grid config={config} data={data} />
               </div>
            );
