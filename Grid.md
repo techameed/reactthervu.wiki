@@ -221,6 +221,9 @@
        with props onClick= { () => action.callBack(current data) ).
      * check if useLink is true use link from control folder with props
        url and callBack.  
+     * check if data.currentEdit and data.doUseDropDown true then import a drop down list 
+       from control folder with props dropDownConfig.callback function
+       dropDownConfig.option. 
      * Give row data which is data[config.mappingcolumn].
    css : 
         Row data have flex property and pass the value from 
