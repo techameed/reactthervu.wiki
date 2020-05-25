@@ -143,6 +143,9 @@
 
          onAssignButtonClick = () => {
            // Create axios call
+           // Once assign button is clicked, data in grid should be empty
+           this.setState({ data : []}
+           );
          }
 
          render() {
