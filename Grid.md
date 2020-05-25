@@ -263,12 +263,20 @@
                onChange:onchangeYearBatch,
              }
            ],
-           useDoneIcon: true, 
+           currentEdit:true,
+           useDoneIcon: true,           
            iconConfig : 
              {               
                name:   'Done',
                callBack: onEditDone,
              },
+           doUseDropDown:true,
+           dropDownconfig:
+             {
+               mappingColumn:'employeeName',
+               id:1,
+               option: ['prabha ', 'dinesh', 'karthick'],
+             }
         }
      - set above object to data[index] which is select row.
 1. In grid pass the index to callBack for edit icon onClick function
@@ -282,7 +290,7 @@
 ### Implementation plan : 
 1.  create a on function for done icon onclick event 
       * In parent component create a onclick handler for done icon
-        which accepts item
+        which accepts item and index  
 2.  Do ajax call with item
       * Ingrid part pass the item to callBack for done icon onClick function
         get the items and do ajax call with recpective url and put method.
