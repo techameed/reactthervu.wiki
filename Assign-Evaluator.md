@@ -84,8 +84,50 @@
                    className : classes.assignButton;
                   }
                 ],
-               config : [],
-               data : []
+               config: [ 
+                {
+                  columnName:'Year Batch',
+                  mappingColumn:'yearBatch',
+                  basicColumnConfig: 
+                  {
+                    flexSize:0.20,
+                    textAlign:'center',
+                  }
+                },
+	       {
+                 columnName:'Employee Id',
+                 mappingColumn:'employeeName',
+                 basicColumnConfig: 
+                 {
+                   flexSize:0.20,
+                   textAlign:'center',
+                 }
+               },
+	      {
+                 columnName:'Employee Name',
+                 mappingColumn:'employeeName',
+                 basicColumnConfig: 
+                 {
+                   flexSize:0.20,
+                   textAlign:'center',
+                 }
+              },
+             {
+                columnName:'Evaluator',
+                doUseDropDown:true,
+                dropDownConfig:
+                {
+                   value:{evaluatorName},
+                   option: ['prabha', 'dinesh', 'karthick'],
+                   callBack:onChangeEvaluator,
+                }
+                basicColumnConfig: 
+                {
+                   flexSize:0.20,
+                   textAlign:'center',
+                }
+              } ],
+              data : []
             }
 
           componentDidMount() {
