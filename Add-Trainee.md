@@ -6,14 +6,20 @@
      - create a labels and import input box. 
      - create a div wrapper for buttons.
      - create a div for cancel and add trainee button. 
+## Heading :
+     Add trainee component
+     @param - props
+     props contains onChangeEmployee,onClear,onAdd(functions)
+     
+     sample usage : <AddTrainee onChangeEmployee={onChangeEmployee} onClear={onClear} onAdd={onAdd} />
+      
 ## Implementation Plan :
 ###  Files creation 
        - create a AddTrainee.container in trainee folder.
        - create a addTrainee.css in trainer folder.
 ###  component creation
        - create a component name it as AddTrainee which returns jsx.
-       - destructure the props{onChangeEmployeeName,
-         onChangeEmployeeBatch,onChangeEmployeeYear}.
+       - destructure the props{onChangeEmployee}
        - export default AddTrainee container.
 
 ###  Create a wrapper for add trainee page 
@@ -49,7 +55,7 @@
         employee-year-row for label Year give a class name as employee-year-label then 
         create a div width 60% of employee-year-row for input box give a class name as 
         employee-year-input-box then use <Input> with some props value.  
-> Example : <Input type="number" placeholder="Enter the year" value={this.state.employeeYear} onChange={onChangeEmployeeYear } />       
+> Example : <Input type="number" placeholder="Enter the year" value={year} onChange={onChangeEmployee } />       
 
 ### create a wrapper for buttons 
       - create a wrapper for display the cancel button and add trainee button and give css
