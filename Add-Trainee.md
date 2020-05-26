@@ -69,7 +69,7 @@
         give enabled css class name using template literal,then use primary button from
         control folder make it as right of buttons wrapper. 
 ### Sequence diagram:
-![AddTraineeOnLoad](https://user-images.githubusercontent.com/63367358/82192335-7a165880-9911-11ea-83e9-d7d3926eaf45.png)
+![AddTraineeOnLoad](https://user-images.githubusercontent.com/63367358/82887091-1e794a00-9f65-11ea-8c20-b65f3ce7fd40.png)
 
 ## Event : OnChange (Add trainee page)
 ## Jobs to be done : 
@@ -88,7 +88,7 @@
       - check if fieldName equals to employeeBatch then set employeeBatch 
         property as value in state using set state
 ### Sequence diagram:
-![AddTraineeOnChange](https://user-images.githubusercontent.com/63367358/82194758-f199b700-9914-11ea-9a5e-3fe8c67f37fe.png)
+![AddTraineeOnChange](https://user-images.githubusercontent.com/63367358/82887210-4f597f00-9f65-11ea-808c-9f5e44cfc643.png)
 
 ## Event : OnClear (Add trainee page)
 
@@ -103,8 +103,7 @@
         using set state method.
       - give this method for onClick attribute of cancel button.
 ### Sequence Diagram:
-![AddTraineeOnClear](https://user-images.githubusercontent.com/63367358/82195806-746f4180-9916-11ea-8394-65af9f908d41.png)
-
+![AddTraineeOnClear](https://user-images.githubusercontent.com/63367358/82887335-7b750000-9f65-11ea-85e9-02d5df37c252.png)
 
 ## Event : OnAdd (Add trainee page)
 
