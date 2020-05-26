@@ -160,6 +160,10 @@
                         />
  
    * Return **field** array
+# Sequence Diagram:
+### onload Form
+[![onloadForm](https://user-images.githubusercontent.com/63391496/82906272-9bff8300-9f82-11ea-82f0-e91e7eb7ff6a.png)]
+
 # Event - 2
     On Change
 # Jobs to be Done:
@@ -178,10 +182,7 @@
      * If **currentValue** does not matches with validation, then change **isCurrentValueValid** as false
      * And display error message for respective **currentField** in **fields**
      * Invoke onChange of respective field and pass current event, isCurrentValueValid as arguments
-    
+   
 # Sequence Diagram:
-### onload Form
-[![onloadForm](https://user-images.githubusercontent.com/63391496/82906272-9bff8300-9f82-11ea-82f0-e91e7eb7ff6a.png)]
-
 ### onChange Form
 [![onChangeField](https://user-images.githubusercontent.com/63391496/82908518-b5ee9500-9f85-11ea-9310-7b9f972a11d9.png)]
