@@ -27,7 +27,7 @@
                        
                        onChange : { name : () => {method you want to invoke for name on change}}
 
-                       defaultValidation : true
+                       isDefaultValidation : true
                           
              },
             
@@ -79,7 +79,7 @@
 
           className: //give css class name,
 
-          defaultValidation: false,
+          isDefaultValidation : false,
 
           isPrimary: false,
 
@@ -171,7 +171,7 @@
      * Store **field** from **props** in a constant variable **fields**
      * And also declare **error** as empty object and **isCurrentValueValid** variable as true
      * Using **currentValue** length, check following validations for **required**, **min**, **max** from 
-       **fields[currentField]** only **dafaultValidation** is true
+       **fields[currentField]** only **isDefaultValidation** is true
      * And if **isEmail** is true, then check given value matches the pattern
      * And if **isCustomValidation** is true, then check whether custom validation is available for **currentField** 
      * If available invoke call back for respective **currentField** through props 
