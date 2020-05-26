@@ -51,7 +51,6 @@
         employee-year-input-box then use <Input> with some props value.  
 > Example : <Input type="number" placeholder="Enter the year" value={this.state.employeeYear} onChange={onChangeEmployeeYear } />       
 
-
 ### create a wrapper for buttons 
       - create a wrapper for display the cancel button and add trainee button and give css
         class name as buttons.
@@ -67,25 +66,20 @@
 
 ## Event : OnChange (Add trainee page)
 ## Jobs to be done : 
-     - create a onChange methods for  name, batch, year 
+     - create a onChange method for  name, batch, year 
        should be create in parent(trainee page).
 ## Possibilities :
      - Fields with correct filled values (Add Trainee button enabled).
      - Fields with null values (Add Trainee button disabled).
      - Fields with with non allowed characters and special characters.
 ## Implementation Plan :
-
-      - create a function name it as onChangeEmployeeName which accepts event as parameter
-        get the event target value and set to property employeeName in state using set state,
-        give this method to props of input for onChange.
-
-      - create a function name it as onChangeEmployeeBatch which accepts event as parameter
-        get the event target value and set to property employeeBatch in state using set state.
-        give this method to props of input for onChange.
-
-      - create a function name it as onChangeEmployeeYear which accepts event as parameter
-        get the event target value and set to property employeeYear in state using set state.
-        give this method to props of input for onChange.
+      - create a function name it as onChangeEmployee(fieldName,value)
+      - check if fieldName equals to employeeName then set employeeName 
+        property as value in state using set state
+      - check if fieldName equals to employeeYear then set employeeYear 
+        property as value in state using set state
+      - check if fieldName equals to employeeBatch then set employeeBatch 
+        property as value in state using set state
 ### Sequence diagram:
 ![AddTraineeOnChange](https://user-images.githubusercontent.com/63367358/82194758-f199b700-9914-11ea-9a5e-3fe8c67f37fe.png)
 
@@ -98,13 +92,6 @@
 
 ### create a onClick event function for cancel
       - create a function name it as onClearEmployee.
-      - create a one object
-          event = { 
-            target : {
-            value:''
-          }
-      - Invoke the onChangeEmployeeId, onChangeEmployeeName , 
-        onChangeEmployeeBatch, onChangeEmployeeYear with event object
       - set the empty values for employeeId, employeeName, employeeBatch, employeeYear in state 
         using set state method.
       - give this method for onClick attribute of cancel button.
