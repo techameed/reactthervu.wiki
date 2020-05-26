@@ -1,9 +1,11 @@
 # Heading
 * Form Component
 * @param - props
-* props contain field, value, onValidatedValuesCallback
+* props contain field
 * sample props
     1. const field = {
+
+         //Example Configuration for input type text box
 
          name: {
 
@@ -17,8 +19,16 @@
 
                        key: "employeName",
 
-                       bindingKey: "name"
-              
+                       bindingKey: "name",
+
+                       value : "Sai Ramya",
+
+                       component : "input",
+                       
+                       onChange : { name : () => {method you want to invoke for name on change}}
+
+                       defaultValidation : true
+                          
              },
             
              validation: {
@@ -51,14 +61,41 @@
         
                           max: "User Name should be within 12 character"
              }
-     }
+     },
+
+     //Example Configurations for button
+
+     update : {
+
+        config : {
+
+          bindingKey: "update",
+
+          component: "button",
+
+          name : "Update",
+
+          key: "update",
+
+          className: //give css class name,
+
+          defaultValidation: false,
+
+          isPrimary: false,
+
+          onClick : {
+
+            update :  (e) => {//method that should be invoked when update button is clicked}
+
+          },
+
+          disabled: false 
+
+        }
+
   }
- 2. const value = {id: "10677", name: "Sai Ramya", year:"2019", batch: "B1" }
- 3. const onChange = this.updateState()
- 4. sample usage < Form field={field} 
-                        value={value}
-                        onChange={onChange}
-                 />  
+ 
+ 2. sample usage < Form field={field} />  
 # Problem Statement:
     To create a form component
 # Event - 1
@@ -68,22 +105,61 @@
     * Create Form
 # Implementation Plan - 1
 ## Destructure props
-1. In **render()** method destructure props as **field** and **value**
+1. In **render()** method destructure props as **field** 
 ## Create Form
-1. Define a constant form as empty array
+1. Define a constant **form** as empty array
 2. Create a loop for which field values will be set into html elements
-     * For each element  **formField** in **field**, set values to label , input , span element 
-         * Example : <label>{field[formField].config.labelValue}</label>
-         * Example : <input> id={field[formField].config.bindingKey}
-                             type={field[formField].config.type} 
-                             placeholder={field[formField].config.placeholder}
-                             onChange={onFieldValueChange}
-                             value={value[field[formField].config.bindingKey]} />
-        * Example : <span>{error[field[formField].config.bindingKey]}</span>
-     * <span> element will display error message for each input's value
-     * Maintained **error** in state for each input 
-3. For each change in value, invoke **onFieldValueChange()**
-4. And push elements into **form** using **push()**
+
+     * For each element  **formField** in **field**, invoke **onFieldRender()** and pass field[formField] as argument
+
+     * **onFieldRender()** will return a component,which will be pushed into **form** 
+3. In **onFieldRender(currentFieldConfiguration)**
+     * Declare a array variable **field**
+     * Get **component** configuration from **currentFieldConfiguration**
+     * Import Input, DropDown, Button component files
+     * If **component** is **input**, then set configurations to label and input then push to **field**
+         * Example : <label>{currentFieldConfiguration.config.labelValue}</label>
+
+         * Example : <Input  id={currentFieldConfiguration.config.bindingKey}
+
+                             type={currentFieldConfiguration.config.type} 
+
+                             placeholder={currentFieldConfiguration.config.placeholder}
+
+                             onChange={validateForm}
+
+                             value={value[currentFieldConfiguration.config.bindingKey]} />
+
+         * Example : <span>{error[currentFieldConfiguration.config.bindingKey]}</span>
+         * <span> element will display error message for each input's value
+         * Maintained **error** in state for each input 
+     * If **component** is **button**, then set configurations to button component then push to **field**
+         * Example : <Button name = {currentFieldConfiguration.config.name}
+
+                             disabled = {currentFieldConfiguration.config.disabled}
+ 
+                             className={currentFieldConfiguration.config.className}
+
+                             isPrimary={currentFieldConfiguration.config.isPrimary}
+
+                             onClickFunction= 
+                                   {currentFieldConfiguration.config.onClick[currentFieldConfiguration.config.bindingKey]}
+  
+                      />
+      * If **component** is **drop down**, then set configurations to drop down component then push to **field**
+          * Example : <DropDown option={currentFieldConfiguration.config.options}
+
+                                value={currentFieldConfiguration.config.value}
+
+                                onChange = {validateForm}
+
+                                id={currentFieldConfiguration.config.bindingKey}
+
+                                isAllOptionNeeded={currentFieldConfiguration.config.isAllOptionNeeded}
+
+                        />
+ 
+   * Return **field** array
 # Event - 2
     On Change
 # Jobs to be Done:
