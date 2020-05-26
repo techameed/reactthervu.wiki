@@ -11,7 +11,8 @@
      @param - props
      props contains onChangeEmployee,onClear,onAdd(functions)
      
-     sample usage : <AddTrainee onChangeEmployee={onChangeEmployee} onClear={onClear} onAdd={onAdd} />
+     sample usage : <AddTrainee onChangeEmployee={onChangeEmployee} 
+                      onClear={onClear} onAdd={onAdd} />
       
 ## Implementation Plan :
 ###  Files creation 
