@@ -1,6 +1,6 @@
 ## Problem Statement:
 
-	To add, remove and edit a parameter in Evaluation Parameter by the User
+	To add, remove and edit a parameter in Evaluation Parameter
 
 ## Jobs to be done :
 
