@@ -167,19 +167,14 @@
     * Validate Value
     * Set value
 # Implementation Plan - 1
-1. In **onFieldValueChange()**,
-     * Get current event
-     * Invoke **onValidateValues()** and pass current event **value**, **id** as arguments
-     * Based on **onValidateValues()**, if it returns true invoke call back to set value in state
-     * And then pass current event to it
-2. In **onValidateValues(currentValue, currentField)**,
+1. In **onValidateValues(currentValue, currentField)**,
      * Store **field** from **props** in a constant variable **fields**
      * And also declare **error** as empty object and **isCurrentValueValid** variable as true
      * Using **currentValue** length, check following validations for **required**, **min**, **max** from 
-       **fields[currentField]**
+       **fields[currentField]** only **dafaultValidation** is true
      * And if **isEmail** is true, then check given value matches the pattern
      * And if **isCustomValidation** is true, then check whether custom validation is available for **currentField** 
-     * If available invoke call back for respective **currentField** through props
+     * If available invoke call back for respective **currentField** through props 
      * If **currentValue** does not matches with validation, then change **isCurrentValueValid** as false
      * And display error message for respective **currentField** in **fields**
     
