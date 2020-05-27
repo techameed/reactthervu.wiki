@@ -109,11 +109,11 @@
 
 ## Jobs to be done : 
      - create a validate function for employee.
-     - create onClick event methods for add trainee button.
+     - create onClick event method for add trainee button.
 
 ## Implementation Plan :
 ### create a validate function            
-      - create a function name it as validateEmployeeNameBatch which accepts employee object as parameter.
+      - create a function name it as validateEmployeeNameBatch which accepts name,batch as parameter.
       - check employee.name allow only alphabets using regex [A-Z a-z] if not match with this
         pattern display a error message. 
       - check employee.batch allow only alphabets and numbers using regex [A-Z a-z 0-9] if not
@@ -121,15 +121,16 @@
 
 ### create a onClick event function for add trainee 
       - create a function name it as onAddEmployee.
-      - invoke validateEmployeeNameBatch function.
-      - prepare a object name it as employee with id,name,batch,year properties
+      - invoke validateEmployeeNameBatch function. 
+      - prepare a object name it as employee with name,batch,year properties
       - assign the values with respective state properties.
       - import axios instance from app.axios.js using that instance create post request
       - pass url(backend) and employee object to post method. 
       - use promise .then and .catch method for getting response or error.
       - check the response if positive display the created message,
       - finally invoke OnclearEmployee for clear the boxes.  
-
+### Sequence Diagram:
+![AddTraineeOnAdd](https://user-images.githubusercontent.com/63367358/82985340-808f8900-a011-11ea-887e-4a32c7e51c45.png)
 
 
 
