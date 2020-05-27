@@ -426,12 +426,12 @@
                     option={this.state.subCourseDetails} 
                     onChange={this.onSubcourseValueChange} 
                     value={this.state.subcourse} />
-                <Button disabled={!(this.state.year && this.state.batch && this.state.subcourse)}
+                <Button **disabled={!(this.state.year && this.state.batch && this.state.subcourse)}**
                         name={this.state.searchButton.name}
                         isPrimary={this.state.searchButton.isPrimary}
                         onClick={this.onSearchButtonClick} 
                         className={this.state.searchButton.className}/>
-                <Button disabled={!(this.state.year && this.state.batch && this.state.subcourse)}
+                <Button **disabled={!(this.state.year && this.state.batch && this.state.subcourse)}**
                         name={this.state.assignButton.name}
                         isPrimary={this.state.assignButton.isPrimary}
                         onClick={this.onAssignButtonClick} 
