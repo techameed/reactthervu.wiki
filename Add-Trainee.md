@@ -132,6 +132,7 @@
 ### Sequence Diagram:
 ![AddTraineeOnAdd](https://user-images.githubusercontent.com/63367358/82985340-808f8900-a011-11ea-887e-4a32c7e51c45.png)
 
-
+## Over all sequence diagram:
+![AddTrainee](https://user-images.githubusercontent.com/63367358/82997825-83e04000-a024-11ea-85ac-b909942eee1f.png)
 
 
