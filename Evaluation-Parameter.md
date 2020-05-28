@@ -4,7 +4,7 @@
 
 ## Events : 
     
-  **Event 1** : onload
+  ### **Event 1** : **onload**
  
    ## Jobs to be done :
 
@@ -18,7 +18,7 @@
  ## Sequence Diagram
 ![Evaluation parameter](http://www.plantuml.com/plantuml/png/ZP1DIyD048Rl-HNlhIrKlUSWnG_KGq7erSkOJ3UBczqmEwlqtxi9jHgCZNCOM7ZUZvrDL19DhIl8AMwThTvm_qukaThWdqcePMN1bdqga6TdQxuJ-c31nVNFLudWT-ouqfvTBhvTSB9Ph2Oy7ctK88TiqANOd1KUqQoQAbcY2Zwgf2f30qzEfy1VN9ufxkySOL96r7xlWw0bJyPw0-kxfCiJkbhZDQa6tqVkhKaoMBruSDlf0KPiZOQfPhcgIMcChS4YGROS8ncEbmNoiA_F_aqomBFVUkfxbeWPFcP26md9DEWaT75E_v2BZ-H3_R47vankXjFyfuKFoX1h6aNO7tKel-w18gzYarTgtIS0)
 
- **Event 2** : onChange
+ ### **Event 2** : **onChange**
 
   ## Jobs to be done :
 
