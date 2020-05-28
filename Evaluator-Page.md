@@ -1,7 +1,7 @@
 ## Problem Statement:  
 To add the evaluator with  subcourse by the admin.  
    
-## Jobs to be done:
+## Jobs to be done: 
 1.  Create a container Evaluator.js which uses to manage state and handle events. 
 1.  Create a child component in which a text box is to be dislayed by default to enter evaluator name ,the component 
     handle parameters from the input field .
