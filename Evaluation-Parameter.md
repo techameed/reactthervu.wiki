@@ -2,7 +2,11 @@
 
 	To add, remove and edit a parameter in Evaluation Parameter
 
-## Jobs to be done :
+## Events : 
+    
+  ** Event 1** : onload
+ 
+   ## Jobs to be done :
 
    * create a container [EvaluationParameter.js] that used to manage the **state**and **handle events**
    * create a child components [Input.js] and [Grid.js]
@@ -12,7 +16,9 @@
    * The values are set in the grid component
 
 
-## Implementation Plan:
+## Implementation Plan - 1 :
+   1. Create a Evaluation Parameter.js
+   2. Import+-
 
 
 
