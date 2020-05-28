@@ -436,7 +436,7 @@
                         isPrimary={this.state.assignButton.isPrimary}
                         onClick={this.onAssignButtonClick} 
                         className={this.state.assignButton.className}/>
-                <Grid config={config} data={data} />
+                <Grid config={this.state.config} data={this.state.data} />
               </div>
            );
          }
