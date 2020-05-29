@@ -35,17 +35,20 @@ const {
       } = props;
 ### Get props and set props
 1. Set values to **select** and **option** tag from destructured props in return()
+2. Create a hidden option to represent what the drop down is inside drop down.
+   
+   * **<** option hidden **>** {Year} **<**/option **>**
+
 2. Check list length 
 3. If length is not equal to zero, then display list value else default value
-    * < select id={id}  value={value} onChange={onChange} >
+    * 
        {
-          option.length !== 0 ? option.map()(data => (<option>{data}</option>))
-                              : (<option>No data found</option>)
+          option.length !== 0 ? option.map()(data => ( **<** option **>** {data} **<** /option **>**))
+                              : ( **<** option **>** No data found **<** /option **>** )
        } 
        {
-          isAllOptionNeeded ? (<option>{"All"}</option>) : null
+          isAllOptionNeeded ? ( **<** option **>** {"All"} **<** /option **>** ) : null
        }
-     < select/>
 
 ### Sequence diagram
 ![](http://www.plantuml.com/plantuml/png/TSxFJeGm4CVnEq_nymQ9VpmJYvkiYJVVeTA19ROp3KoLXF3k0Ykh1_VKRwRDPteOrFQQWeVh9JhvucoDboLmLs7lLsBgk_ee8GeJAqe4-q43qa2G1ktv7lNbGICzEev9eJJgkupPLUlFdiMTEZVVJf_M9rfEuUF9Shjbr4vu_lT_9MYq8Nh24mRoL2iwPrOAcsH-GEoU-PLHOS8Pl_V4hPvmOmmUyRnFWurvaJkh5gP2Fgqr5mLAv6-2RTv8ObTWlkn_gB83iKl1VmC0)
