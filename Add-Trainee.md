@@ -8,7 +8,7 @@
      - create a div for cancel and add trainee button. 
 ## Heading :
      Add trainee component
-     @param - props
+     @param - props 
      props contains onChangeEmployee,onClear,onAdd(functions)
      
      sample usage : <AddTrainee onChangeEmployee={onChangeEmployee} 
@@ -69,7 +69,7 @@
         give enabled css class name using template literal,then use primary button from
         control folder make it as right of buttons wrapper. 
 ### Sequence diagram:
-![AddTraineeOnLoad](https://user-images.githubusercontent.com/63367358/82887091-1e794a00-9f65-11ea-8c20-b65f3ce7fd40.png)
+![AddTraineeOnLoad](https://user-images.githubusercontent.com/63367358/83249221-e3c11d00-a1c3-11ea-92b1-a73101331981.png)
 
 ## Event : OnChange (Add trainee page)
 ## Jobs to be done : 
@@ -133,6 +133,5 @@
 ![AddTraineeOnAdd](https://user-images.githubusercontent.com/63367358/82985340-808f8900-a011-11ea-887e-4a32c7e51c45.png)
 
 ## Over all sequence diagram:
-![AddTrainee](https://user-images.githubusercontent.com/63367358/82997825-83e04000-a024-11ea-85ac-b909942eee1f.png)
-
+![AddTrainee](https://user-images.githubusercontent.com/63367358/83249183-d310a700-a1c3-11ea-9337-cab0fa17333b.png)
 
