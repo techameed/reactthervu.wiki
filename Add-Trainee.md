@@ -88,7 +88,8 @@
       - check if fieldName equals to employeeBatch then set employeeBatch 
         property as value in state using set state
 ### Sequence diagram:
-![AddTraineeOnChange](https://user-images.githubusercontent.com/63367358/82887210-4f597f00-9f65-11ea-808c-9f5e44cfc643.png)
+![AddTraineeOnChange](https://user-images.githubusercontent.com/63367358/83252797-8203b180-a1c9-11ea-97fa-2021efd9978d.png)
+
 
 ## Event : OnClear (Add trainee page)
 
