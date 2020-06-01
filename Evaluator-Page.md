@@ -2,14 +2,29 @@
 To add the evaluator with  subcourse by the admin.  
    
 ## Jobs to be done: 
+## onLoad:
+
 1.  Create a container Evaluator.js which uses to manage state and handle events. 
-1.  Create a child component in which a text box is to be dislayed by default to enter evaluator name ,the component 
-    handle parameters from the input field .
-1.  Create another child component in which Course table with checkbox should be created for selecting course and 
-    dropdown for selecting subcourse.
-1.  Add button has to be created for adding evaluator with course/subcourse which has to be displayed like a grid with 
-    edit and delete icons.
-     
+1.  Create a child component input.js and courseGrid.js and grid.js. 
+1.  The input component receives props from container.
+1.  The values from props are set in input .
+1.  courseGrid component receives props from container.
+1.  grid component receives props from container.
+1.  The data gets prepopulated in grid component
+
+## Sequence Diagram:
+
+## onChange:
+
+1.  Enter a parameter [evaluator name]
+1.  Display a coursegrid component with selective course
+1.  select a course by clicking checkbox.
+1.  click the add button.
+1.  Display the entered data and selected data in grid
+
+## Sequence Diagram :
+  
+       
 ## Possibilities: 
 1.   No parameters are provided in the input box by default.(user has to enter the evaluator name).
 1.   Parameter contains alphanumeric values anad uppercase values.
