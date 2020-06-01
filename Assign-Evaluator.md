@@ -445,4 +445,3 @@
         export default AssignEvaluator ;
 
 
-![](C:\Yaswanth\documents\Assign2.svg)
