@@ -322,7 +322,13 @@
                    textAlign:'center',
                 }
               } ],
-              data : []
+              data : [],
+              this.fetchData = this.fetchData.bind(this);
+              this.onYearValueChange = this.onYearValueChange.bind(this);
+              this.onBatchValueChange = this.onBatchValueChange.bind(this);
+              this.onSubcourseValueChange = this.onSubcourseValueChange.bind(this);
+              this.onSearchButtonClick = this.onSearchButtonClick.bind(this);
+              this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
             }
 
            componentDidMount() {
