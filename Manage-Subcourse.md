@@ -59,9 +59,5 @@
 				2.1 Navigate to configure Evaluation sheet with partially filled data submitted as draft.
 
 
-
-
-
-
 ##  Sequence Diagram:
-[onChange ManageSubcourse](![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/83529163-9f0ced00-a507-11ea-80ac-c2dacfef76f0.png))
+![onChange](![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/83529163-9f0ced00-a507-11ea-80ac-c2dacfef76f0.png))
