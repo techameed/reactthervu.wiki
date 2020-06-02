@@ -146,9 +146,11 @@
               } ],
               data : [],
               this.fetchData = this.fetchData.bind(this);
-               this.fetchData = this.fetchData.bind(this);
- this.fetchData = this.fetchData.bind(this);
- this.fetchData = this.fetchData.bind(this);
+              this.onYearValueChange = this.onYearValueChange.bind(this);
+              this.onBatchValueChange = this.onBatchValueChange.bind(this);
+              this.onSubcourseValueChange = this.onSubcourseValueChange.bind(this);
+              this.onSearchButtonClick = this.onSearchButtonClick.bind(this);
+              this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
             }
 
           componentDidMount() {
@@ -159,7 +161,7 @@
                 })
           }
 
-          fetchData = () => {
+          fetchData() {
 
             fetch( //GET Call )
            .then((response) => response.json())
@@ -168,7 +170,7 @@
            });
          }
   
-         onYearValueChange = (event) => {
+         onYearValueChange(event) {
             this.setState({
                 year: event.target.value
                 }, () => {
@@ -176,7 +178,7 @@
             })
          }
 
-         onBatchValueChange = (event) => {
+         onBatchValueChange(event) {
              this.setState({
                  batch: event.target.value
                  }, () => {
@@ -184,7 +186,7 @@
               })
          }
 
-         onSubcourseValueChange = (event) => {
+         onSubcourseValueChange(event) {
              this.setState({
                  subcourse: event.target.value
                   }, () => {
@@ -192,11 +194,11 @@
              })
          }
 
-         onSearchButtonClick = () => {
+         onSearchButtonClick() {
            // Search axios call
          }
 
-         onAssignButtonClick = () => {
+         onAssignButtonClick() {
            // Create axios call
            // Once assign button is clicked, data in grid should be empty
            this.setState({ data : []}
