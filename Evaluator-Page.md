@@ -33,6 +33,7 @@ To add the evaluator with  subcourse by the admin.
 1. selected button is add
 
      1.1  Name is not entered
+
      1.2  evaluator name is entered.
        1.2.1  name contains alphanumeric values  
        1.2.2  name contains uppercase values
