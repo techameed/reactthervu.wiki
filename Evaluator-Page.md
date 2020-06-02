@@ -13,6 +13,7 @@ To add the evaluator with  subcourse by the admin.
 1.  The data gets prepopulated in grid component
 
 ## Sequence Diagram:
+   
 
 ## onChange:
 
@@ -26,14 +27,30 @@ To add the evaluator with  subcourse by the admin.
   
        
 ## Possibilities: 
-1.   No parameters are provided in the input box by default.(user has to enter the evaluator name).
-1.   Parameter contains alphanumeric values anad uppercase values.
-1.   If the user clicks the add button without entering evaluator name and course a popup should be displayed that 'please 
-     enter the evaluator name or please enter course'.
-1.   Only after the user enters the another evaluator the grid row will add another row.
 
+    onAddButton()
 
-## Implementation:	
+1. selected button is add
+    1.1 Name is not entered
+    1.2 evaluator name is entered.
+      1.2.1 name contains alphanumeric values  
+      1.2.2 name contains uppercase values
+      1.2.3 name contains all in uppercase
+      1.2.4 name contains all in lower case
+    
+    onRemove()
+
+1.  selected button is removed
+    2.1 only one parameter row  in grid
+    2.2 more than one parameter row in grid
+
+    onEdit()
+
+1.  Selected button is edit
+    3.1 evaluator name is provided
+    3.2 evaluator name contains upper/lower case values
+    3.3 evaluator name is not provided.
+
 
 
 
