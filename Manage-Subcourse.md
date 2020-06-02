@@ -64,4 +64,4 @@
 
 
 ##  Sequence Diagram:
-[onload](![onloadEvaluationParameter](https://user-images.githubusercontent.com/63391496/83527942-1a6d9f00-a506-11ea-8963-09c302c6531a.png))
+[onChange ManageSubcourse](![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/83529163-9f0ced00-a507-11ea-80ac-c2dacfef76f0.png))
