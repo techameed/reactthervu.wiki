@@ -60,4 +60,7 @@
 
 
 ##  Sequence Diagram:
-![on](![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/83529163-9f0ced00-a507-11ea-80ac-c2dacfef76f0.png))
+
+![onload](![onloadManageSubcourse](https://user-images.githubusercontent.com/63391496/83530316-2eff6680-a509-11ea-91d4-596e8c19fc88.png))
+
+![onChange](![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/83530292-260e9500-a509-11ea-9807-dc5b1bd7d115.png))
