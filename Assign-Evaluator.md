@@ -144,7 +144,11 @@
                    textAlign:'center',
                 }
               } ],
-              data : []
+              data : [],
+              this.fetchData = this.fetchData.bind(this);
+               this.fetchData = this.fetchData.bind(this);
+ this.fetchData = this.fetchData.bind(this);
+ this.fetchData = this.fetchData.bind(this);
             }
 
           componentDidMount() {
