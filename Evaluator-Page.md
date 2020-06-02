@@ -35,9 +35,13 @@ To add the evaluator with  subcourse by the admin.
      1.1  Name is not entered
 
      1.2  evaluator name is entered.
+
        1.2.1  name contains alphanumeric values  
+
        1.2.2  name contains uppercase values
+
        1.2.3  name contains all in uppercase
+
        1.2.4  name contains all in lower case
      
      onRemove()
@@ -45,6 +49,7 @@ To add the evaluator with  subcourse by the admin.
 1.  selected button is removed
 
      2.1  only one parameter row  in grid
+
      2.2  more than one parameter row in grid
 
      onEdit()
@@ -52,7 +57,9 @@ To add the evaluator with  subcourse by the admin.
 1.  Selected button is edit
 
      3.1  evaluator name is provided
+
      3.2  evaluator name contains upper/lower case values
+
      3.3  evaluator name is not provided.
 
 
