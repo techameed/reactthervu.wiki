@@ -4,4 +4,3 @@
 * [Grid](https://github.com/techameed/reactthervu/wiki/Grid)
 * [ButtonComponent](https://github.com/techameed/reactthervu/wiki/ButtonComponent)
 * [Popup](https://github.com/techameed/reactthervu/wiki/PopUp)
-* [pTagElement](https://github.com/techameed/reactthervu/wiki/-p--paragragh-Component)
