@@ -95,25 +95,12 @@
            constructor() {
               super();
               this.state = {
-                details : [],
                 yearDetails: [],
                 batchDetails: [],
                 subCourseDetails: [],
-                year: '',
-                batch: '',
-                subcourse: '',
-                searchButton : [ {
-                   name : 'Search';
-                   isPrimary : true;
-                   className : classes.searchButton;
-                  }
-                ]
-                assignButton : [ {
-                   name : 'Assign';
-                   isPrimary : true;
-                   className : classes.assignButton;
-                  }
-                ],
+                Selectedyear: '',
+                Selectedbatch: '',
+                Selectedsubcourse: '',
                config: [ 
                 {
                   columnName:'Year Batch',
@@ -161,20 +148,12 @@
             }
 
           componentDidMount() {
-
-              fetch( //GET Call )
-                .then((response) => response.json())
-                .then(list => {
-                 this.setState({ 
-                     // get the list from database and store in details
-                     details : list,
-                     // seperate year, batch, subcourse from details and set to respected object 
-                     yearDetails: this.state.details.year,
-                     batchDetails: this.state.details.batch,
-                     subCourseDetails: this.state.details.subcourse });
-                });
+                this.setState({
+                   yearDetails: Details.year,
+                   batchDetails: Details.batch,
+                   subCourseDetails: Details.subcourse
+                })
           }
-
 
           fetchData = () => {
 
@@ -221,28 +200,30 @@
          }
 
          render() {
+           const{yearDetails,batchDetails,subCourseDetails,selectedYear,selectedBatch,selectedSubcourse,config,data}
+           =this.state;
            return (
              <div>
                 <DropDown id="year" 
-                    option={this.state.yearDetails} 
+                    option={yearDetails} 
                     onChange={this.onYearValueChange} 
-                    value={this.state.year} />
+                    value={selectedYear} />
                 <DropDown id="batch" 
-                    option={this.state.batchDetails} 
+                    option={batchDetails} 
                     onChange={this.onBatchValueChange} 
-                    value={this.state.batch} />
+                    value={selectedBatch} />
                 <DropDown id="subcourse" 
-                    option={this.state.subCourseDetails} 
+                    option={subCourseDetails} 
                     onChange={this.onSubcourseValueChange} 
-                    value={this.state.subcourse} />
-                <Button name={this.state.searchButton.name}
-                        isPrimary={this.state.searchButton.isPrimary}
+                    value={selectedSubcourse} />
+                <Button name='Search'
+                        isPrimary=true
                         onClick={this.onSearchButtonClick} 
-                        className={this.state.searchButton.className}/>
-                <Button name={this.state.assignButton.name}
-                        isPrimary={this.state.assignButton.isPrimary}
+                        className={classes.searchButton}/>
+                <Button name='Assign'
+                        isPrimary=true
                         onClick={this.onAssignButtonClick} 
-                        className={this.state.assignButton.className}/>
+                        className={classes.assignButton}/>
                 <Grid config={config} data={data} />
               </div>
            );
@@ -286,25 +267,12 @@
            constructor() {
               super();
               this.state = {
-                details : [],
                 yearDetails: [],
                 batchDetails: [],
                 subCourseDetails: [],
-                year: '',
-                batch: '',
-                subcourse: '',
-                searchButton : [ {
-                   name : 'Search';
-                   isPrimary : true;
-                   className : classes.searchButton;
-                  }
-                ]
-                assignButton : [ {
-                   name : 'Assign';
-                   isPrimary : true;
-                   className : classes.assignButton;
-                  }
-                ],
+                selectedYear: '',
+                selectedBatch: '',
+                selectedSubcourse: '',
                config: [ 
                 {
                   columnName:'Year Batch',
@@ -351,19 +319,12 @@
               data : []
             }
 
-          componentDidMount() {
-
-              fetch( //GET Call )
-                .then((response) => response.json())
-                .then(list => {
-                 this.setState({ 
-                     // get the list from database and store in details
-                     details : list,
-                     // seperate year, batch, subcourse from details and set to respected object 
-                     yearDetails: this.state.details.year,
-                     batchDetails: this.state.details.batch,
-                     subCourseDetails: this.state.details.subcourse });
-                });
+           componentDidMount() {
+                this.setState({
+                   yearDetails: Details.year,
+                   batchDetails: Details.batch,
+                   subCourseDetails: Details.subcourse
+                })
           }
 
 
@@ -411,32 +372,34 @@
            );
          }
 
-         render() {
+          render() {
+           const{yearDetails,batchDetails,subCourseDetails,selectedYear,selectedBatch,selectedSubcourse,config,data}
+           =this.state;
            return (
              <div>
                 <DropDown id="year" 
-                    option={this.state.yearDetails} 
-                    onChange={this.onYearValueChange} 
-                    value={this.state.year} />
+                          option={yearDetails} 
+                          onChange={this.onYearValueChange} 
+                          value={selectedYear} />
                 <DropDown id="batch" 
-                    option={this.state.batchDetails} 
-                    onChange={this.onBatchValueChange} 
-                    value={this.state.batch} />
+                          option={batchDetails} 
+                          onChange={this.onBatchValueChange} 
+                          value={selectedBatch} />
                 <DropDown id="subcourse" 
-                    option={this.state.subCourseDetails} 
-                    onChange={this.onSubcourseValueChange} 
-                    value={this.state.subcourse} />
+                          option={subCourseDetails} 
+                          onChange={this.onSubcourseValueChange} 
+                          value={selectedSubcourse} />
                 <Button **disabled={!(this.state.year && this.state.batch && this.state.subcourse)}**
-                        name={this.state.searchButton.name}
-                        isPrimary={this.state.searchButton.isPrimary}
+                        name='Search'
+                        isPrimary=true
                         onClick={this.onSearchButtonClick} 
-                        className={this.state.searchButton.className}/>
+                        className={classes.searchButton}/>
                 <Button **disabled={!(this.state.year && this.state.batch && this.state.subcourse)}**
-                        name={this.state.assignButton.name}
-                        isPrimary={this.state.assignButton.isPrimary}
+                        name='Assign'
+                        isPrimary=true
                         onClick={this.onAssignButtonClick} 
-                        className={this.state.assignButton.className}/>
-                <Grid config={this.state.config} data={this.state.data} />
+                        className={classes.assignButton}/>
+                <Grid config={config} data={data} />
               </div>
            );
          }
