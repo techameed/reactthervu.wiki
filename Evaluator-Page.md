@@ -17,11 +17,22 @@ To add the evaluator with  subcourse by the admin.
 
 ## onChange:
 
+
 1.  Enter a parameter [evaluator name]
 1.  Display a coursegrid component with selective course
 1.  select a course by clicking checkbox.
 1.  click the add button.
 1.  Display the entered data and selected data in grid
+
+## Sequence Diagram :
+
+
+## onValueChange
+
+## Sequence Diagram :
+
+
+## Validations
 
 ## Sequence Diagram :
   
