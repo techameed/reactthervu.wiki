@@ -91,7 +91,6 @@
         import Details from './yearBatch.json';
 
         class AssignEvaluator extends Component {
- 
            constructor() {
               super();
               this.state = {
@@ -145,10 +144,9 @@
                 }
               } ],
               data : [],
+           }
               this.fetchData = this.fetchData.bind(this);
-              this.onYearValueChange = this.onYearValueChange.bind(this);
-              this.onBatchValueChange = this.onBatchValueChange.bind(this);
-              this.onSubcourseValueChange = this.onSubcourseValueChange.bind(this);
+              this.onDropdownChange = this.onDropdownChange.bind(this);
               this.onSearchButtonClick = this.onSearchButtonClick.bind(this);
               this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
             }
@@ -170,28 +168,8 @@
            });
          }
   
-         onYearValueChange(event) {
-            this.setState({
-                year: event.target.value
-                }, () => {
-                console.log(this.state.year)
-            })
-         }
-
-         onBatchValueChange(event) {
-             this.setState({
-                 batch: event.target.value
-                 }, () => {
-                 console.log(this.state.batch)
-              })
-         }
-
-         onSubcourseValueChange(event) {
-             this.setState({
-                 subcourse: event.target.value
-                  }, () => {
-                  console.log(this.state. subcourse)
-             })
+         onDropdownChange = (e, name) => {
+                this.setState({ [name]: e.target.value })
          }
 
          onSearchButtonClick() {
@@ -206,22 +184,30 @@
          }
 
          render() {
-           const{yearDetails,batchDetails,subCourseDetails,selectedYear,selectedBatch,selectedSubcourse,config,data}
-           =this.state;
+           const {
+              yearDetails,
+              batchDetails,
+              subCourseDetails,
+              selectedYear,
+              selectedBatch,
+              selectedSubcourse,
+              config,
+              data
+           } =this.state;
            return (
              <div>
                 <DropDown id="year" 
-                    option={yearDetails} 
-                    onChange={this.onYearValueChange} 
-                    value={selectedYear} />
+                          option={yearDetails} 
+                          onChange={e => this.onDropdownChange(e, 'selectedYear')} 
+                          value={selectedYear} />
                 <DropDown id="batch" 
-                    option={batchDetails} 
-                    onChange={this.onBatchValueChange} 
-                    value={selectedBatch} />
+                          option={batchDetails} 
+                          onChange={e => this.onDropdownChange(e, 'selectedBatch')} 
+                          value={selectedBatch} />
                 <DropDown id="subcourse" 
-                    option={subCourseDetails} 
-                    onChange={this.onSubcourseValueChange} 
-                    value={selectedSubcourse} />
+                          option={subCourseDetails} 
+                          onChange={e => this.onDropdownChange(e, 'selectedSubcourse')} 
+                          value={selectedSubcourse} />
                 <Button name='Search'
                         isPrimary=true
                         onClick={this.onSearchButtonClick} 
@@ -268,8 +254,7 @@
         import Grid from './Control/Grid/Grid.js'
         import Details from './yearBatch.json';
 
-        class AssignEvaluator extends Component {
- 
+        class AssignEvaluator extends Component { 
            constructor() {
               super();
               this.state = {
@@ -322,11 +307,10 @@
                    textAlign:'center',
                 }
               } ],
-              data : [],
+              data : []
+           } 
               this.fetchData = this.fetchData.bind(this);
-              this.onYearValueChange = this.onYearValueChange.bind(this);
-              this.onBatchValueChange = this.onBatchValueChange.bind(this);
-              this.onSubcourseValueChange = this.onSubcourseValueChange.bind(this);
+              this.onDropdownChange = this.onDropdownChange.bind(this);
               this.onSearchButtonClick = this.onSearchButtonClick.bind(this);
               this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
             }
@@ -339,43 +323,21 @@
                 })
           }
 
-
           fetchData = () => {
-
             fetch( //GET Call )
            .then((response) => response.json())
            .then(dataList => {
               this.setState({ data: dataList });
            });
          }
+
+        onDropdownChange = (e, name) => {
+                this.setState({ [name]: e.target.value })
+         }
   
-         onYearValueChange = (event) => {
-            this.setState({
-                year: event.target.value
-                }, () => {
-                console.log(this.state.year)
-            })
-         }
-
-         onBatchValueChange = (event) => {
-             this.setState({
-                 batch: event.target.value
-                 }, () => {
-                 console.log(this.state.batch)
-              })
-         }
-
-         onSubcourseValueChange = (event) => {
-             this.setState({
-                 subcourse: event.target.value
-                  }, () => {
-                  console.log(this.state. subcourse)
-             })
-         }
-
-         onSearchButtonClick = () => {
+        onSearchButtonClick = () => {
            // Search axios call
-         }
+        }
 
          onAssignButtonClick = () => {
            // Create axios call
@@ -385,28 +347,36 @@
          }
 
           render() {
-           const{yearDetails,batchDetails,subCourseDetails,selectedYear,selectedBatch,selectedSubcourse,config,data}
-           =this.state;
+           const {
+              yearDetails,
+              batchDetails,
+              subCourseDetails,
+              selectedYear,
+              selectedBatch,
+              selectedSubcourse,
+              config,
+              data
+           } =this.state;
            return (
              <div>
                 <DropDown id="year" 
                           option={yearDetails} 
-                          onChange={this.onYearValueChange} 
+                          onChange={e => this.onDropdownChange(e, 'selectedYear')} 
                           value={selectedYear} />
                 <DropDown id="batch" 
                           option={batchDetails} 
-                          onChange={this.onBatchValueChange} 
+                          onChange={e => this.onDropdownChange(e, 'selectedBatch')} 
                           value={selectedBatch} />
                 <DropDown id="subcourse" 
                           option={subCourseDetails} 
-                          onChange={this.onSubcourseValueChange} 
+                          onChange={e => this.onDropdownChange(e, 'selectedSubcourse')} 
                           value={selectedSubcourse} />
-                <Button **disabled={!(this.state.year && this.state.batch && this.state.subcourse)}**
+                <Button **disabled={!(selectedYear && selectedBatch && selectedSubcourse)}**
                         name='Search'
                         isPrimary=true
                         onClick={this.onSearchButtonClick} 
                         className={classes.searchButton}/>
-                <Button **disabled={!(this.state.year && this.state.batch && this.state.subcourse)}**
+                <Button **disabled={!(selectedYear && selectedBatch && selectedSubcourse)}**
                         name='Assign'
                         isPrimary=true
                         onClick={this.onAssignButtonClick} 
