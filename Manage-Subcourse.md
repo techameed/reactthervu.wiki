@@ -60,4 +60,4 @@
 
 
 ##  Sequence Diagram:
-![onChange](![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/83529163-9f0ced00-a507-11ea-80ac-c2dacfef76f0.png))
+![on](![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/83529163-9f0ced00-a507-11ea-80ac-c2dacfef76f0.png))
