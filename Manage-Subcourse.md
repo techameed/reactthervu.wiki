@@ -63,9 +63,9 @@
 10. Populate the Courses and Subcourses from state in Grid component
 
 ## Sequence Diagram:
-![onChange](http://www.plantuml.com/plantuml/png/VP11JiCm44NtESNVjPNW0aX55G5r1KAAOEywqyIAEwxiSSgYXyUrWYcbu9tzlzyRpIg8yX9t5evrhxYZPyMgeoPkj8i-K8LqbiiKloiRgSwTz51XEc-1F6xlSV4FTmXaIGkc-zQx7HwzsxVkm3U6HpTGeZQvLETEc2z-OH-YYED4SwojqGDcsl7MTD7J39iSViFghsY-WE8Mh4RJAI680zE7OAywAee9dIJbtzEeR5HYqbmzaIJjoncYc46bXt0gLWNw5-hwYjPKzdEQD-IeR4ihQpTA3mL-2RZAR4WWFKtSy1CSu4cJ6Qc5OJIYX123uGw195_dY_zqQs_Qv7Xr-sXJEOlgCr4f1noCzA3M2ApX0PbwF1wh5N4RT_OJ)
+![onChange](http://www.plantuml.com/plantuml/png/VP31IWCn48RlVOh_rXRq1Jn8SPMU567n0QR9T3TiEYd9PEkX3-yQrb1gDRTXldmVp2OfHSq7Zo1DJzBnAmbrtEQT2JacNYmmlu_44VUFk0BmWCIUZMAUzp4Sy1p3qOQJt3aPmy08qXQeAKnQhNzfdx9gaCaMn7Xd1YnDaBthSkGbTcLPPTByh5Pha5W8ZQuZPMY0yAVYI1tNnAoU8lNVoqW-axeWRS-iK_RjGb7BuCeXVOFL-QVfveMsNCz3Of7AgXxBaFSxCaELNmbkErjMQC-pDrNnF4Osx4QsS89MIHavEUcGMCkuMl-NsqPdfyPxE6PFoYNKN8Ggd71oseEjKtWd0uhrV3ulDYms7_mN)
 
-##  Event 2 : **onClick**
+##  Event 3 : **onClick**
 
 ## Possibilities-1
     ConfigureButton is clicked
@@ -98,19 +98,19 @@
 ## Sequence Diagram:
 ![onEdit](http://www.plantuml.com/plantuml/png/TOz1QiD034NtSuf_WFG2MPIK4a8NXKB80QOUnH4PQu8bfTUlHQa3nbcEdlxxcfrQ7is7YYRxmlQP9VTqzE-k-QYK4d1I6l7oYWN25XzdUC2kSdS5JN5KbYjOyDOPDq7NgW-oILYcG_ZUvCozZxI_v-ev0iSBaONPyCErGlAT-sm4Qq_N4vwYzRCF4uXZcSgKZE46ElCma29BWLesLxJpem2F1lnLhFvjEThYT2lPvaBTO6OAdbmsKRYoz52oUDAw-J1omHPVxUOrCdQXVsaSlV36Tah0ZgJuK7y1)
 
-###  Possibilities:
-## Event: OnFilter()
+#  Possibilities:
+### Event: OnFilter()
 **possibilities:**
        1.selected a course in filter
         1.1 course list is provided
        1.2 course list is not provided 
 				
-## Event: OnConfigure()
+###  Event: OnConfigure()
 **possibilities:**
        1.selected a configure button
         1.1 Navigate to configure Evaluation sheet
 
-## Event: OnEdit() 
+### Event: OnEdit() 
 **possibilities:**
       1.selected  a edit link 
        1.1 Navigate to configure Evaluation sheet
