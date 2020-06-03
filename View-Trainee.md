@@ -120,7 +120,12 @@ When trainees list were imported
 
 5. In **return()** of view trainee
      1. Create a link and prepare for add trainee and import trainee with **/addtrainee** and **/importtrainee** 
-         * Example <Link to="/addtrainee">
+         * Install Link from react-router-dom from npm
+         * Import ProtectedRoute from ./Controls/routes.js
+         * Example for Link Usage <Link to="/addtrainee">
+         * Example for Protected Route <ProtectedRoute role="admin" path="/add" component={AddTrainee} --and also props 
+           needed for AddTrainee--/>
+
      2. Prepare a Drop Down for year and batch 
 
          * **<** **DropDown**
@@ -136,14 +141,26 @@ When trainees list were imported
             **>**
 
          * **<** **DropDown**
-                 **option={batchDetails}**
-                 **value={batchUploadedLast}**
-                 **onChange={onChangeBatch}**
-                 **id="batch"**
+
+                              option={batchDetails}
+
+                              value={batchUploadedLast}
+
+                              onChange={onChangeBatch}
+
+                              id="batch"
            **>**
   
-       
-                 
+     3. Prepare Grid component
+     
+          * **<** **Grid**
+
+                            config={gridConfig}
+
+                            data={trainee}
+    
+            **>**
+           
 4. Maintain **trainee** in state.
 4. Create a method **onFilterTrainee()** in **ViewTrainee**
      1. Pass **year**, **batch** as parameters to **onFilterTrainee** method
