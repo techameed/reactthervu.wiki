@@ -9,13 +9,13 @@
 *  Display a dropdown, the filter contains the list of **course** which is given in CoursePage.
 *  The filter is used to **select a course** for respective subcourse.
 *  Display a **configure** button,on clicking the button it navigate to configure Evaluation sheet.
-*  Display a **Grid**  with columns such as Courses, Subcourses and Action
+*  Display a **Grid**  with columns such as Courses, Subcourses and Action.
 
 ## Implementation Plan:
 	            
 1. Import Dropdown, Grid and Button component from control folder. 
 2. Create a ManageSubcourse.js as a class based component to manage state and handle events.
-3. In state, it manage Courses, Data as empty array
+3. In state, it manage Courses, Subcourses, gridData 
 4. In **render()**, Pass a labelvalue to label component 
   
    Example: `<label>` value = **Create a Subcourse for** `<label/>`
@@ -35,31 +35,40 @@
 7. **Grid configurations** are passed through props to grid component 
 8. The Grid contain fields such as Course, Subcourse and Action.
 
+
 ## Sequence Diagram:
-![onload](http://www.plantuml.com/plantuml/png/dPLDJzmm48Rl-oj6Umb8Mq0zkb85xFQZ5LILzWWSJ3B9MZXsv8y2NUr_xqni5XAnETGINjllEpEFxIIS-o1TYAq6QxILrRKqii5rl2zjT1vdCwa3BBKg7s0amJMQE0DgQrNXoib7TF3XyzkPeAHhr5W6zXuLAGFiKnJ7xyH_LpvOzqp1NVIRe-BqG5JsSSY8J41fZGykbcJelLA7iMdiuJRsl9_ReGm8Fd1VMmSjEvHfe7Asg-oZER9TK9JzU75h0DikF4FZL0KRb1Mwqqe6oTLhrKGdsNbh5d0VGx1ckBu0TCwwQ_IU6Fn9puccEhWdHo9ERcT5Z2jY5E39cyj1s3WRcmrqfFfzkB61Kgfc4y3M-qWGaCuEqZPfleLRCqyr_5p03T0SOFvJ_f7pHJzSNSxvzuwxtHJVDpge0LiwhW4W723aMARBaGn2zHYELdHipI_PeYYM2RHOiD3AhgExM_QwACeNZQHxwLMPX6LEoFYmvPvQhV5fhVwYE3lvUCO1t08-XGkj6iw59g0hahAZVaV353tWeVr3pyJA6CY_74xASn0gOnq0cqARXhie-OwJSymctshA9wi8Bc9QIdh2l58-Y5pkXdz7p03HuvTAXHybvO1QQeyBU9M7nYjb7a30lbHkcfPJESYrndLoYqvJU97HNrifjRwKvGD_k1XceFCnZKPtoJ1rBRdurDLCNqwgndztKo_E9Ny__kErJd6GlvdxALzI8ZVfEQYgWcVA_tQgbUvPRFdqTvzuqPh-FyJNQD8ZiAtpYAc1FPcTsMRKpSwfYwt-1m00)
+
+![onload](http://www.plantuml.com/plantuml/png/dPNDRjim3CVlUGeY5tT0rXOxQi3GDjd7XdOOa6FRWsenZb1PClInjWloxXDDBMcCneS9Y2o9Vv8_atPy4QBqCRK6d3LEgXjfPOFBz52xv0DE9j94c1jTFyB013TeqmJoM6g52o-VqCFxJwzt8WTTei4walQauWYm2r6zUyF_cmxH-PVitAMmFgdEZdWL7RaCo0JKpeReKvq5lLQQE1GDDJI6chTZUvGH8KIQLyv3Imfj6u36QmLhb0hzcP9HKewLRfANKJjxPsSG-cgWclV1mccV6QqwIkcp4KS15zvr2_Ta1OIiBIaXhhrBpHgwR0qxT-ioizVDEe9RxJn105S3N4UWUR-1Eplb764gu1Ro7c3wG_wMqrc_N5nDwNfFqtQCxwlNwe2DItC024S8oPVeYcS68Gw2ooScjVQdR55KfPhLZ0ojxBhSZNbl5rLTR4Jz88EksJ0l0GaVDlqCi3BulDH_K9oVVZYVbSE8p_7Iw8PYeOteAxPiyxpDI_O-uCdt3pqJMOP0uLznECvHg89r16mCRHpkigOUitB89b_RT62fY3uX7x6TCQzrYAAakwNhW1aW1VoiTFnUvnYmaYRW3FRcG-6rjeyWO9-AXyd7d0vAhc6UCf8tsRqgwFjHIsEkPFqem5c2ER1JcGQhUnQCjQKa7s_DM7Cu6_tknrwSgnIZ-u_NclsW_0lkjxb9J6xvEL2AYPGEyi6W4bNV8pxKuPVNhVGlOaCzsNwaGsVxBy6NPFd1sApAggyUQSeT4V4aJvEBFANM_0K0)
+
+
+##  Event 2 : **onChange**
+
+##  Jobs to be Done:
+
+*  Select a **course** for respective subcourse from a dropdown.
+*  Click **Configure button** 
+*  Display** Courses**, **Subcourses** and **Action** fields in Grid.
+
+## Implementation Plan:
+
+1. Select a course from dropdown by invoking **onSelectCourse()**
+2. In **onSelectCourse()**, will get a value and set in state using setState
+3. After the **selection of course**, on clicking the configure button will invoke onConfigure() which handles navigation 
+   to configure Evaluation sheet.
+4. Get the configured **courses**, **subcourses** from configure Evaluation sheet.
+5. Display Courses, Subcourses and Action columns in Grid.
+6. In **componentDidMount()**, 
+       * Get courses,subcourses from database
+       * Store in **coursesDetails** variable
+       * Set courses and subcourses in state
+6. The Grid contain fields such as Course, Subcourse and Action.
+7. The course field contains the courses, selected from the dropdown filter.
+8. The Subcourse field contains the subcourses for particular courses which is configured in configure Evaluation sheet.
+9. The Action field contains edit link for editing and status of the configure Evaluation sheet 
 
 
 
-
-
-
-
-
-
-7. After the selection of course,On clicking the configure button,it navigate to configure Evaluation sheet.
-	
-               
-        
-                * The Grid contain fields such as Course, Subcourse and Action.
-        
-                * The course field contains the courses, selected from the dropdown filter.
-         
-                * The Subcourse field contains the subcourses for particular courses which is configured from configure 
-                  Evaluation sheet.
-        
-                * The Action field contains edit link for editing and status of the configure Evaluation sheet 
-        
-                * On clicking the link,it navigate to configure Evaluation sheet for editing course, subcourse and 
+10. On clicking the link,it navigate to configure Evaluation sheet for editing course, subcourse and 
                   configurations in evaluation sheet. 
    
 
