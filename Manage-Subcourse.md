@@ -4,20 +4,36 @@
 
 # Events :
    ##  Event 1 : **onload**
+   
+   ### Jobs to be Done:
+                    
+                    * Display a dropdown
 
- ### Jobs to be Done:
-                    * Display a dropdown with **Courses** list and a configure button
-                    * Display Courses, Subcourses and Action in Grid 
+                    * In Dropdown, the filter contains the list of course which is given in CoursePage.
+                    
+                    * The filter is used to select a course. 
+
+                    * Display a **configure** button
+                   
+                    * On clicking the **configure** button,it navigate to configure Evaluation sheet.
+                    
+                    * Display a Grid  with columns such as Courses, Subcourses and Action
 
  ### Implementation Plan:
-	
+	            
+                    * Import Dropdown, Grid and Button component from control folder. 
+                    
 	            * Create a ManageSubcourse.js as a class based component to manage state and handle events.
 	        
-                * Import Dropdown component & Button component from control folder. 
-	        
-                * In Dropdown component,filter contains the list of course which is given in CoursePage.
-	
-                * The filter is used to choose a course.
+                * In state, it manage Courses, Data as empty array
+                
+                * From Course Page, it receives the courses list,the values in the list are given as option for Dropdown
+                
+                * Button configurations are passed through props to button component
+            
+                * In **render()**, Display a label **Create a Subcourse for**
+
+                * 
 	
                 * After the selection of course,On clicking the configure button,it navigate to configure Evaluation 
                   sheet.
