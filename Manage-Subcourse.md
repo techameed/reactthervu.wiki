@@ -75,11 +75,11 @@
   * Navigate to Configure Evaluation page
 
 ## Implementation Plan:
-1. Prepare a history.push(
-     pathname: '/ConfigureEvaluationSheet',
-     data: this.state
-     )
-2. Pass a state value
+1. Import Link from react-router-dom
+2. Prepare a edit Link
+3. Set '/ConfigureSubcourse' in Link attribute
+   Example: `<Link to='/ConfigureSubcourse'>Edit</Link>`  
+4. pass a data along the link
 
 ## Possibilities-2
    Edit link is clicked
