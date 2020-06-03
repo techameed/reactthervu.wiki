@@ -7,7 +7,7 @@
 ##  Jobs to be Done:
 
 *  Display a dropdown, the filter contains the list of **course** which is given in CoursePage.
-*  The filter is used to select a course for respective subcourse.
+*  The filter is used to **select a course** for respective subcourse.
 *  Display a **configure** button,on clicking the button it navigate to configure Evaluation sheet.
 *  Display a **Grid**  with columns such as Courses, Subcourses and Action
 
@@ -18,7 +18,7 @@
 3. In state, it manage Courses, Data as empty array
 4. In **render()**, Pass a labelvalue to label component 
   
-   Example: `<`label value = **Create a Subcourse for** `/>`
+   Example: `<label>` value = **Create a Subcourse for** `<label/>`
 
 5. From Course Page, it receives the courses list,the values in the list are given as **option** for Dropdown component
   
