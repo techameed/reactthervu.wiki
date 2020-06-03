@@ -1,23 +1,15 @@
 # Problem Statement:
-	
-	To view and edit the course with respective subcourse.
+    To view and edit the course with respective subcourse.
 
 # Events :
-   ##  Event 1 : **onload**
+##  Event 1 : **onload**
    
-   ### Jobs to be Done:
+### Jobs to be Done:
                     
-                    * Display a dropdown
-
-                    * In Dropdown, the filter contains the list of course which is given in CoursePage.
-                    
-                    * The filter is used to select a course. 
-
-                    * Display a **configure** button
-                   
-                    * On clicking the **configure** button,it navigate to configure Evaluation sheet.
-                    
-                    * Display a Grid  with columns such as Courses, Subcourses and Action
+          * Display a dropdown, the filter contains the list of course which is given in CoursePage.
+          * The filter is used to select a course for respective subcourse.
+          * Display a **configure** button,on clicking the button it navigate to configure Evaluation sheet.
+          * Display a Grid  with columns such as Courses, Subcourses and Action
 
  ### Implementation Plan:
 	            
