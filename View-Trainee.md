@@ -64,10 +64,59 @@ When trainees list were imported
                                 }
 
                             },
+                          
+                            {
+                              columnName:'Action',
 
+                              mappingColumn:'action',
 
+                              isAction:true,
 
-                          ]  
+                              actionConfigList:
+
+                                [
+                                  {
+                                    useEditIcon: true, 
+
+                                    iconConfig : 
+
+                                      {              
+ 
+                                        name:   'Edit',
+
+                                        callBack: onEdit,
+
+                                      },
+
+                                    useLink : true,
+
+                                    linkConfig :
+
+                                     {
+
+                                       url : '',
+
+                                       callBack: onEdit,
+
+                                     }
+
+                                  },
+                
+                                ],
+
+                              basicColumnConfig: 
+
+                               {
+
+                                 flexSize:0.20,
+
+                                 textAlign:'center',
+
+                               }
+
+                           }
+
+                         ]  
 
 5. In **return()** of view trainee
      1. Create a link and prepare for add trainee and import trainee with **/addtrainee** and **/importtrainee** 
