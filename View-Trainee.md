@@ -10,6 +10,91 @@ When trainees list were imported
 1. Create **view.trainee.js** 
 2. Create container **ViewTrainee**
 3. Import Grid Component, DropDown component
+4. In **render()** prepare configurations for Grid component
+     * Declare a const variable **gridConfig**
+     * const gridConfig = [
+
+                            {
+                              columnName:'Employee Id',
+
+                              mappingColumn:'id',
+
+                              basicColumnConfig: 
+
+                                {
+
+                                  flexSize:0.20,
+
+                                  textAlign:'center',
+
+                                }
+
+                            },
+
+                            {
+                              columnName:'Trainee',
+
+                              mappingColumn:'name',
+
+                              basicColumnConfig: 
+
+                                {
+
+                                  flexSize:0.20,
+
+                                  textAlign:'center',
+
+                                }
+
+                            },
+
+                            {
+                              columnName:'Batch',
+
+                              mappingColumn:'batch',
+
+                              basicColumnConfig: 
+
+                                {
+
+                                  flexSize:0.20,
+
+                                  textAlign:'center',
+
+                                }
+
+                            },
+
+
+
+                          ]  
+
+5. In **return()** of view trainee
+     1. Create a link and prepare for add trainee and import trainee with **/addtrainee** and **/importtrainee** 
+         * Example <Link to="/addtrainee">
+     2. Prepare a Drop Down for year and batch 
+
+         * **<** **DropDown**
+
+                 options={yearDetails}
+
+                 value={yearUploadedLast}
+
+                 onChange={onChangeYear}
+
+                 id="year"
+
+            **>**
+
+         * **<** **DropDown**
+                 **option={batchDetails}**
+                 **value={batchUploadedLast}**
+                 **onChange={onChangeBatch}**
+                 **id="batch"**
+           **>**
+  
+       
+                 
 4. Maintain **trainee** in state.
 4. Create a method **onFilterTrainee()** in **ViewTrainee**
      1. Pass **year**, **batch** as parameters to **onFilterTrainee** method
@@ -40,12 +125,7 @@ When trainees list were imported
                                     **id="year"**
 
                              **>**
-     2. If batch filter, then **<** **DropDown**
-                                    **option={batchDetails}**
-                                    **value={batchUploadedLast}**
-                                    **onChange={onChangeBatch}**
-                                    **id="batch"**
-                              **>**
+     2. If batch filter, then 
 # Event: 2
 on-change
 ### Possibilities
