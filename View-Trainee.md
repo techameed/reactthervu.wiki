@@ -128,11 +128,13 @@ When trainees list were imported
 
      2. Prepare a Drop Down for year and batch 
 
+         * **yearDetails**, **year**, **batchDetails**, **batch** are maintained in state
+
          * **<** **DropDown**
 
                  options={yearDetails}
 
-                 value={yearUploadedLast}
+                 value={year}
 
                  onChange={onChangeYear}
 
@@ -144,7 +146,7 @@ When trainees list were imported
 
                               option={batchDetails}
 
-                              value={batchUploadedLast}
+                              value={batch}
 
                               onChange={onChangeBatch}
 
@@ -152,6 +154,8 @@ When trainees list were imported
            **>**
   
      3. Prepare Grid component
+
+          * **trainee** are maintained in state
      
           * **<** **Grid**
 
@@ -160,20 +164,21 @@ When trainees list were imported
                             data={trainee}
     
             **>**
-           
-4. Maintain **trainee** in state.
-4. Create a method **onFilterTrainee()** in **ViewTrainee**
+6. In **componentDidMount()** method,
+     * Get year and batches available from database and store it in a **yearAndBatchDetails** variable
+     * Set **yearAndBatchDetails.year** to **yearDetails** in state
+     * And, set **yearAndBatchDetails.batch** to **batchDetails** in state
+     * Get**yearUploadedLast**, **batchUploadedLast** from state as **previousYear** and **previousBatch** 
+     * Set **previousYear** and **previousBatch** to **year** and **batch** in **state**
+     * Invoke **onFilterTrainee()** and pass **year**, **batch** from state to **onFilterTrainee()** as arguments  
+7. In **onFilterTrainee()** in **ViewTrainee**
      1. Pass **year**, **batch** as parameters to **onFilterTrainee** method
      2. Get trainees list from db and set to **trainee** in state
      3. Filter trainees based on **year**, **batch** 
           1. Get trainees based on **year**, **batch** using **filter()**
           2. Store Filtered trainees in a **filteredTrainee** variable 
           3. Set **filteredTrainee** to **trainee** in state 
-4. Maintain **yearUploadedLast**, **batchUploadedLast**, **year**, **batch** in **state**
-5. In **componentDidMount()** method invoke **onFilterTrainee()**
-6. Get**yearUploadedLast**, **batchUploadedLast** from state as **previousYear** and **previousBatch** 
-7. Set **previousYear** and **previousBatch** to **year** and **batch** in **state**
-8. Pass **year**, **batch** to **onFilterTrainee()**
+
 ### Implementation Plan - 2
 1. Import **dropDown.component.js**
 2. Maintain **yearDetails** and **batchDetails** in state
