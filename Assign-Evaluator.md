@@ -94,12 +94,10 @@
            constructor() {
               super();
               this.state = {
-                yearDetails: [],
-                batchDetails: [],
-                subCourseDetails: [],
                 Selectedyear: '',
                 Selectedbatch: '',
                 Selectedsubcourse: '',
+               isPlaceholderHidden : true,
                config: [ 
                 {
                   columnName:'Year Batch',
@@ -151,14 +149,6 @@
               this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
             }
 
-          componentDidMount() {
-                this.setState({
-                   yearDetails: Details.year,
-                   batchDetails: Details.batch,
-                   subCourseDetails: Details.subcourse
-                })
-          }
-
           fetchData() {
 
             fetch( //GET Call )
@@ -185,29 +175,30 @@
 
          render() {
            const {
-              yearDetails,
-              batchDetails,
-              subCourseDetails,
               selectedYear,
               selectedBatch,
               selectedSubcourse,
               config,
-              data
+              data,
+              isPlaceholderHidden,
            } =this.state;
            return (
              <div>
                 <DropDown id="year" 
-                          option={yearDetails} 
+                          option={Details.year} 
                           onChange={e => this.onDropdownChange(e, 'selectedYear')} 
-                          value={selectedYear} />
+                          value={selectedYear} 
+                          isPlaceholderHidden={isPlaceholderHidden} />
                 <DropDown id="batch" 
-                          option={batchDetails} 
+                          option={Details.batch} 
                           onChange={e => this.onDropdownChange(e, 'selectedBatch')} 
-                          value={selectedBatch} />
+                          value={selectedBatch} 
+                          isPlaceholderHidden={isPlaceholderHidden} />
                 <DropDown id="subcourse" 
-                          option={subCourseDetails} 
+                          option={Details.subcourse} 
                           onChange={e => this.onDropdownChange(e, 'selectedSubcourse')} 
-                          value={selectedSubcourse} />
+                          value={selectedSubcourse} 
+                          isPlaceholderHidden={isPlaceholderHidden} />
                 <Button name='Search'
                         isPrimary=true
                         onClick={this.onSearchButtonClick} 
@@ -258,12 +249,10 @@
            constructor() {
               super();
               this.state = {
-                yearDetails: [],
-                batchDetails: [],
-                subCourseDetails: [],
                 selectedYear: '',
                 selectedBatch: '',
                 selectedSubcourse: '',
+               isPlaceholderHidden: true,
                config: [ 
                 {
                   columnName:'Year Batch',
@@ -315,14 +304,6 @@
               this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
             }
 
-           componentDidMount() {
-                this.setState({
-                   yearDetails: Details.year,
-                   batchDetails: Details.batch,
-                   subCourseDetails: Details.subcourse
-                })
-          }
-
           fetchData = () => {
             fetch( //GET Call )
            .then((response) => response.json())
@@ -348,29 +329,30 @@
 
           render() {
            const {
-              yearDetails,
-              batchDetails,
-              subCourseDetails,
               selectedYear,
               selectedBatch,
               selectedSubcourse,
               config,
-              data
+              data,
+              isPlaceholderHidden,
            } =this.state;
            return (
              <div>
                 <DropDown id="year" 
-                          option={yearDetails} 
+                          option={Details.year} 
                           onChange={e => this.onDropdownChange(e, 'selectedYear')} 
-                          value={selectedYear} />
+                          value={selectedYear} 
+                          isPlaceholderHidden={isPlaceholderHidden} />
                 <DropDown id="batch" 
-                          option={batchDetails} 
+                          option={Details.batch} 
                           onChange={e => this.onDropdownChange(e, 'selectedBatch')} 
-                          value={selectedBatch} />
+                          value={selectedBatch} 
+                          isPlaceholderHidden={isPlaceholderHidden} />
                 <DropDown id="subcourse" 
-                          option={subCourseDetails} 
+                          option={Details.subcourse} 
                           onChange={e => this.onDropdownChange(e, 'selectedSubcourse')} 
-                          value={selectedSubcourse} />
+                          value={selectedSubcourse} 
+                          isPlaceholderHidden={isPlaceholderHidden} />
                 <Button **disabled={!(selectedYear && selectedBatch && selectedSubcourse)}**
                         name='Search'
                         isPrimary=true
