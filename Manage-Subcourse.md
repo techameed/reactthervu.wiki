@@ -18,11 +18,11 @@
 3. In state, it manage Courses, Data as empty array
 4. In **render()**, Pass a labelvalue to label component 
   
-   Example: <label> **Create a Subcourse for**</>
+   Example: `<`label value = **Create a Subcourse for** `/>`
 
 5. From Course Page, it receives the courses list,the values in the list are given as **option** for Dropdown component
   
-   Example: <DropDown> options={option} value={selected course} onChange={function} </DropDown>
+   Example: `<`DropDown options={option} value={selected course} onChange={function} `/>`
 
 6. **Button configurations** are passed through props to button component   
   
