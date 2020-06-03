@@ -179,24 +179,6 @@ When trainees list were imported
           2. Store Filtered trainees in a **filteredTrainee** variable 
           3. Set **filteredTrainee** to **trainee** in state 
 
-### Implementation Plan - 2
-1. Import **dropDown.component.js**
-2. Maintain **yearDetails** and **batchDetails** in state
-3. In **componentDidMount()** get year and batches available from database
-4. Store it in a **yearAndBatchDetails** variable, set **yearAndBatchDetails.year** to **yearDetails** in state
-4. And, set **yearAndBatchDetails.batch** to **batchDetails** in state
-5. In **return()**, year and batches are separated as two drop drowns using **<****DropDown****>** component
-6. Get **yearUploadedLast** and **batchUploadedLast** from state 
-7. Pass **yearUploadedLast**, **batchUploadedLast** 
-8. Pass properties to **<****DropDown****>**
-     1. If year filter, then **<** **DropDown**
-                                    **options={yearDetails}**
-                                    **value={yearUploadedLast}**
-                                    **onChange={onChangeYear}**
-                                    **id="year"**
-
-                             **>**
-     2. If batch filter, then 
 # Event: 2
 on-change
 ### Possibilities
@@ -211,7 +193,7 @@ View trainees list based on **selectedYear**, **selectedBatch**
 3. Define **onChangeYear()** and **onChangeBatch()** to handle **onChange** in select
 4. In onChangeYear(), get target value change year state value 
    using **setState()**. Once state value is changed invoke **onFilterTrainee()**
-5. Pass year and batch to **onFilterTrainee(selectedYear, selectedBatch)** from state
+5. Pass year and batch to **onFilterTrainee(year, batch)** from state
 6. Get **filteredTraineeList** and populate in Grid
 7. In onChangeBatch(), get target value change year state value 
    using **setState()**. Once state value is changed invoke **onFilterTrainee()**
