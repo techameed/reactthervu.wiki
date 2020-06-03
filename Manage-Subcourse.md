@@ -16,16 +16,41 @@
 1. Import Dropdown, Grid and Button component from control folder. 
 2. Create a ManageSubcourse.js as a class based component to manage state and handle events.
 3. In state, it manage Courses, Data as empty array
-4. From Course Page, it receives the courses list,the values in the list are given as **option** for Dropdown
-5. Button configurations are passed through props to button component         
-6. In **render()**, Display a label **Create a Subcourse for**
+4. In **render()**, Pass a labelvalue to label component 
+  
+   Example: <label> **Create a Subcourse for**</>
 
-                * 
+5. From Course Page, it receives the courses list,the values in the list are given as **option** for Dropdown component
+  
+   Example: <DropDown> options={option} value={selected course} onChange={function} </DropDown>
+
+6. **Button configurations** are passed through props to button component   
+  
+   Example:const button = { 
+                            name:'Configure', 
+                            isPrimary:true,
+                            onClick: {function} 
+                          }   
+
+7. **Grid configurations** are passed through props to grid component 
+8. The Grid contain fields such as Course, Subcourse and Action.
+
+##   Sequence Diagram:
+
+### Event : **onload**
+![onload](http://www.plantuml.com/plantuml/png/dPLDJzmm48Rl-oj6Umb8Mq0zkb85xFQZ5LILzWWSJ3B9MZXsv8y2NUr_xqni5XAnETGINjllEpEFxIIS-o1TYAq6QxILrRKqii5rl2zjT1vdCwa3BBKg7s0amJMQE0DgQrNXoib7TF3XyzkPeAHhr5W6zXuLAGFiKnJ7xyH_LpvOzqp1NVIRe-BqG5JsSSY8J41fZGykbcJelLA7iMdiuJRsl9_ReGm8Fd1VMmSjEvHfe7Asg-oZER9TK9JzU75h0DikF4FZL0KRb1Mwqqe6oTLhrKGdsNbh5d0VGx1ckBu0TCwwQ_IU6Fn9puccEhWdHo9ERcT5Z2jY5E39cyj1s3WRcmrqfFfzkB61Kgfc4y3M-qWGaCuEqZPfleLRCqyr_5p03T0SOFvJ_f7pHJzSNSxvzuwxtHJVDpge0LiwhW4W723aMARBaGn2zHYELdHipI_PeYYM2RHOiD3AhgExM_QwACeNZQHxwLMPX6LEoFYmvPvQhV5fhVwYE3lvUCO1t08-XGkj6iw59g0hahAZVaV353tWeVr3pyJA6CY_74xASn0gOnq0cqARXhie-OwJSymctshA9wi8Bc9QIdh2l58-Y5pkXdz7p03HuvTAXHybvO1QQeyBU9M7nYjb7a30lbHkcfPJESYrndLoYqvJU97HNrifjRwKvGD_k1XceFCnZKPtoJ1rBRdurDLCNqwgndztKo_E9Ny__kErJd6GlvdxALzI8ZVfEQYgWcVA_tQgbUvPRFdqTvzuqPh-FyJNQD8ZiAtpYAc1FPcTsMRKpSwfYwt-1m00)
+
+
+
+
+
+
+
+
+
+7. After the selection of course,On clicking the configure button,it navigate to configure Evaluation sheet.
 	
-                * After the selection of course,On clicking the configure button,it navigate to configure Evaluation 
-                  sheet.
-	
-                * Import Grid component from control folder.
+               
         
                 * The Grid contain fields such as Course, Subcourse and Action.
         
@@ -39,10 +64,7 @@
                 * On clicking the link,it navigate to configure Evaluation sheet for editing course, subcourse and 
                   configurations in evaluation sheet. 
    
-##   Sequence Diagram:
 
-### Event : **onload**
-![onload](http://www.plantuml.com/plantuml/png/dPLDJzmm48Rl-oj6Umb8Mq0zkb85xFQZ5LILzWWSJ3B9MZXsv8y2NUr_xqni5XAnETGINjllEpEFxIIS-o1TYAq6QxILrRKqii5rl2zjT1vdCwa3BBKg7s0amJMQE0DgQrNXoib7TF3XyzkPeAHhr5W6zXuLAGFiKnJ7xyH_LpvOzqp1NVIRe-BqG5JsSSY8J41fZGykbcJelLA7iMdiuJRsl9_ReGm8Fd1VMmSjEvHfe7Asg-oZER9TK9JzU75h0DikF4FZL0KRb1Mwqqe6oTLhrKGdsNbh5d0VGx1ckBu0TCwwQ_IU6Fn9puccEhWdHo9ERcT5Z2jY5E39cyj1s3WRcmrqfFfzkB61Kgfc4y3M-qWGaCuEqZPfleLRCqyr_5p03T0SOFvJ_f7pHJzSNSxvzuwxtHJVDpge0LiwhW4W723aMARBaGn2zHYELdHipI_PeYYM2RHOiD3AhgExM_QwACeNZQHxwLMPX6LEoFYmvPvQhV5fhVwYE3lvUCO1t08-XGkj6iw59g0hahAZVaV353tWeVr3pyJA6CY_74xASn0gOnq0cqARXhie-OwJSymctshA9wi8Bc9QIdh2l58-Y5pkXdz7p03HuvTAXHybvO1QQeyBU9M7nYjb7a30lbHkcfPJESYrndLoYqvJU97HNrifjRwKvGD_k1XceFCnZKPtoJ1rBRdurDLCNqwgndztKo_E9Ny__kErJd6GlvdxALzI8ZVfEQYgWcVA_tQgbUvPRFdqTvzuqPh-FyJNQD8ZiAtpYAc1FPcTsMRKpSwfYwt-1m00)
 
 ## Possibilities:
 
