@@ -102,20 +102,26 @@
 ### Event: OnFilter()
 **possibilities:**
        1.selected a course in filter
-        1.1 course list is provided
-       1.2 course list is not provided 
+    
+          1.1 course list is provided
+    
+        1.2 course list is not provided 
 				
 ###  Event: OnConfigure()
 **possibilities:**
        1.selected a configure button
-        1.1 Navigate to configure Evaluation sheet
+        
+       1.1 Navigate to configure Evaluation sheet
 
 ### Event: OnEdit() 
 **possibilities:**
       1.selected  a edit link 
-       1.1 Navigate to configure Evaluation sheet
-      2. selected a edit link with status as In progress
-       2.1 Navigate to configure Evaluation sheet with partially filled data submitted as draft.
+       
+        1.1 Navigate to configure Evaluation sheet
+      
+       2. selected a edit link with status as In progress
+       
+         2.1 Navigate to configure Evaluation sheet with partially filled data submitted as draft.
 
 
 
