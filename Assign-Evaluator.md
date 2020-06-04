@@ -89,6 +89,7 @@
         import Button from './Control/Button/Button.js'
         import Grid from './Control/Grid/Grid.js'
         import Details from './yearBatch.json';
+        import axios from 'axios'; 
 
         class AssignEvaluator extends Component {
            constructor() {
@@ -143,27 +144,23 @@
               } ],
               data : [],
            }
-              this.fetchData = this.fetchData.bind(this);
               this.onDropdownChange = this.onDropdownChange.bind(this);
               this.onSearchButtonClick = this.onSearchButtonClick.bind(this);
               this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
             }
-
-          fetchData() {
-
-            fetch( //GET Call )
-           .then((response) => response.json())
-           .then(dataList => {
-              this.setState({ data: dataList });
-           });
-         }
   
          onDropdownChange = (e, name) => {
                 this.setState({ [name]: e.target.value })
          }
 
          onSearchButtonClick() {
-           // Search axios call
+            axios.get( //GET Call )
+           .then(response =>{console.log(response)
+              this.setState({ data: response });
+           })
+           .catch(error => {
+             console.log(error)
+           })
          }
 
          onAssignButtonClick() {
@@ -244,6 +241,7 @@
         import Button from './Control/Button/Button.js'
         import Grid from './Control/Grid/Grid.js'
         import Details from './yearBatch.json';
+        import axios from 'axios'; 
 
         class AssignEvaluator extends Component { 
            constructor() {
@@ -298,29 +296,26 @@
               } ],
               data : []
            } 
-              this.fetchData = this.fetchData.bind(this);
               this.onDropdownChange = this.onDropdownChange.bind(this);
               this.onSearchButtonClick = this.onSearchButtonClick.bind(this);
               this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
             }
 
-          fetchData = () => {
-            fetch( //GET Call )
-           .then((response) => response.json())
-           .then(dataList => {
-              this.setState({ data: dataList });
-           });
-         }
-
-        onDropdownChange = (e, name) => {
+        onDropdownChange (e, name) {
                 this.setState({ [name]: e.target.value })
          }
   
-        onSearchButtonClick = () => {
-           // Search axios call
+        onSearchButtonClick() {
+            axios.get( //GET Call )
+           .then(response =>{console.log(response)
+              this.setState({ data: response });
+           })
+           .catch(error => {
+             console.log(error)
+           })
         }
 
-         onAssignButtonClick = () => {
+         onAssignButtonClick() {
            // Create axios call
            // Once assign button is clicked, data in grid should be empty
            this.setState({ data : []}
