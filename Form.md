@@ -107,7 +107,8 @@
 ## Destructure props
 1. In **render()** method destructure props as **field** 
 ## Create Form
-1. Define a constant **form** as empty array
+1. In **render()**, define a constant **form** as empty array
+2  Pass **form** to **return()**
 2. Create a loop for which field values will be set into html elements
 
      * For each element  **formField** in **field**, invoke **onFieldRender()** and pass field[formField] as argument
