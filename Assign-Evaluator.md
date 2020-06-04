@@ -150,17 +150,17 @@
               this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
             }
          
-      **   componentDidMount() {**
-           **axios.get('https://jsonplaceholder.typicode.com/posts')**
-            **.then(response => {**
-            **console.log(response)**
-            **this.setState({details:response.data})**
-            **console.log(this.state.details);**
-           **})**
-           **.catch(error => {**
-             **console.log(error)**
-           **})**
-        **}**  // When using DB call for getting year, batch, subcourse
+              **componentDidMount() {**
+                **axios.get('https://jsonplaceholder.typicode.com/posts')**
+                  **.then(response => {**
+                  **console.log(response)**
+                  **this.setState({details:response.data})**
+                  **console.log(this.state.details);**
+                  **})**
+                  **.catch(error => {**
+                  **console.log(error)**
+                **})**
+              **}**  // When using DB call for getting year, batch, subcourse
          
          onDropdownChange (e, name) {
                 this.setState({ [name]: e.target.value })
