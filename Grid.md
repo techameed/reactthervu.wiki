@@ -95,7 +95,7 @@
                       useLink : true,
                       linkConfig :
                         {
-                          url : '',
+                          path : '',
                           callBack: onEdit,
                         }
                     },
@@ -109,7 +109,7 @@
                       useLink : true,
                       linkConfig :
                         {
-                          url : '',
+                          path : '',
                           callBack: onDelete,
                         }
                     },
@@ -253,25 +253,26 @@
            employeeName: 'Rocky', 
            yearBatch: 2019 B1,     
            isCurrentlyEdit: true,
-           inputboxConfig : [
+           inputConfig: [
              { 
-               placeHolder:'Enter Name',
+               mappingColumn: 'yearBatch'
                onChange:onchangeName,
+
              },
              { 
-               placeHolder:'Enter year batch',
-               onChange:onchangeYearBatch,
+               mappingColumn: 'yearBatch'
+               onChange:onchangeName,
              }
            ],
-           currentEdit:true,
+           
            useDoneIcon: true,           
            iconConfig : 
              {               
                name:   'Done',
                callBack: onEditDone,
              },
-           doUseDropDown:true,
-           dropDownconfig:
+           doUseMultiCheckDropDown:true,
+           multiCheckDropDownconfig:
              {
                mappingColumn:'employeeName',
                id:1,
