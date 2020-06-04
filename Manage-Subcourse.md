@@ -51,7 +51,7 @@
 
 *  Select a **course** for respective subcourse from a dropdown.
 *  Click **Configure button** 
-*  Display** Courses**, **Subcourses** and **Action** fields in Grid.
+*  Display **Courses**, **Subcourses** and **Action** fields in Grid.
 
 ## Implementation Plan:
 
