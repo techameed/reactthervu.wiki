@@ -33,8 +33,12 @@
                           }   
 
 7. **Grid configurations** are passed through props to grid component 
-8. In **ComponentDidMount()**
-8. The Grid contain fields such as Course, Subcourse and Action.
+8. In **ComponentDidMount()**,
+       * Get Courses and Subcourses from database if exists using Axious call
+       * Set Courses and Subcourses in state 
+       * Populate the data to Grid 
+       Example: `<Grid config={gridConfig} data={gridData}/>`
+9. The Grid contain fields such as Course, Subcourse and Action.
 
 
 ## Sequence Diagram:
@@ -77,10 +81,12 @@
 
 ## Implementation Plan:
 1. Import Link from react-router-dom
-2. Prepare a edit Link
-3. Set '/ConfigureSubcourse' in Link attribute
-   Example: `<Link to='/ConfigureSubcourse'>Edit</Link>`  
-4. pass a data along the link
+2. Import ProtectedRoute from routeconfig
+   Example: `<ProtectedRoute path="/ConfigureSubcourse" component={ConfigureSubcourse} />` 
+3. Prepare a edit Link
+4. Set '/ConfigureSubcourse' in Link attribute
+   Example: `<Link to='/ConfigureSubcourse'>Edit</Link>` along with data through props 
+5. pass a data along the link
 
 ## Possibilities-2
    Edit link is clicked
@@ -91,10 +97,12 @@
 
 ## Implementation Plan:
 1. Import Link from react-router-dom
-2. Prepare a edit Link
-3. Set '/Configure' in Link attribute
-   Example: `<Link to='/Configure'>Edit</Link>`  
-4. pass a data along the link
+2. Import ProtectedRoute from routeconfig
+   Example: `<ProtectedRoute path="/ConfigureSubcourse" component={ConfigureSubcourse} />` 
+3. Prepare a edit Link
+4. Set '/Configure' in Link attribute
+   Example: `<Link to='/Configure'>Edit</Link>` along with data through props  
+5. pass a data along the link
 
 ## Sequence Diagram:
 ![onEdit](http://www.plantuml.com/plantuml/png/TOz1QiD034NtSuf_WFG2MPIK4a8NXKB80QOUnH4PQu8bfTUlHQa3nbcEdlxxcfrQ7is7YYRxmlQP9VTqzE-k-QYK4d1I6l7oYWN25XzdUC2kSdS5JN5KbYjOyDOPDq7NgW-oILYcG_ZUvCozZxI_v-ev0iSBaONPyCErGlAT-sm4Qq_N4vwYzRCF4uXZcSgKZE46ElCma29BWLesLxJpem2F1lnLhFvjEThYT2lPvaBTO6OAdbmsKRYoz52oUDAw-J1omHPVxUOrCdQXVsaSlV36Tah0ZgJuK7y1)
