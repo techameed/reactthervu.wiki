@@ -33,6 +33,7 @@
                           }   
 
 7. **Grid configurations** are passed through props to grid component 
+8. In **ComponentDidMount()**
 8. The Grid contain fields such as Course, Subcourse and Action.
 
 
