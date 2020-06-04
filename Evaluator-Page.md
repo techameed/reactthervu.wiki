@@ -13,9 +13,7 @@ To add the evaluator with  subcourse by the admin.
 1.  The data gets prepopulated in grid component
 
 ## Sequence Diagram:
-![Grid](https://user-images.githubusercontent.com/63393934/83602373-14bc9b80-a590-11ea-94be-aa5ebc47de0c.png)
-
-   
+![Grid](https://user-images.githubusercontent.com/63393934/83752082-8a566380-a685-11ea-84ad-b8678fa38bdf.png)
 
 ## onChange:
 
@@ -26,13 +24,12 @@ To add the evaluator with  subcourse by the admin.
 1.  Display the entered data and selected data in grid
 
 ## Sequence Diagram :
-![EvaluatorOnchange](https://user-images.githubusercontent.com/63393934/83601741-c8bd2700-a58e-11ea-8d84-c3b8c8d41d52.png)
-
-
+![EvaluatorOnchange](https://user-images.githubusercontent.com/63393934/83751763-03a18680-a685-11ea-8d4e-46641027e6dc.png)
 
 ## onValueChange
 
-## Sequence Diagram :
+## Sequence Diagram 
+
 ![ValueChange](https://user-images.githubusercontent.com/63393934/83602024-5c8ef300-a58f-11ea-9ad5-fe1a53c4c0da.png)
 
 
