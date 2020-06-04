@@ -38,7 +38,7 @@
        * Set Courses and Subcourses in state 
        * Populate the data to Grid 
        Example: `<Grid config={gridConfig} data={gridData}/>`
-9. The Grid contain fields such as Course, Subcourse and Action.
+9. The Grid contain fields such as **Course**, **Subcourse** and **Action**.
 
 
 ## Sequence Diagram:
@@ -62,9 +62,9 @@
 4. Get the configured **courses**, **subcourses** from configure Evaluation sheet.
 5. Display Courses, Subcourses and Action columns in Grid.
 6. The Grid contain fields such as Course, Subcourse and Action.
-7. The course field contains the courses, selected from the dropdown filter.
+7. The course field contains the courses, **selected from the dropdown** filter.
 8. The Subcourse field contains the subcourses for particular courses which is configured in configure Evaluation sheet.
-9. The Action field contains edit link for editing and status of the configure Evaluation sheet 
+9. The Action field contains **edit link** for editing and status of the configure Evaluation sheet 
 10. Populate the Courses and Subcourses from state in Grid component
 
 ## Sequence Diagram:
