@@ -66,19 +66,19 @@
      1. If year filter, then **<** **DropDown**
                                     **option={yearDetails}**
                                     **value={yearDetails}**
-                                    **onChange={onYearValueChange}**
+                                    **onChange={onDropdownChange }**
                                     **id="year"**
                              **>**
      2. If batch filter, then **<** **DropDown**
                                     **option={batchDetails}**
                                     **value={batchDetails}**
-                                    **onChange={onBatchValueChange}**
+                                    **onChange={onDropdownChange }**
                                     **id="batch"**
                               **>**
      3. If subcourse filter, then **<** **DropDown**
                                     **option={subcourseDetails}**
                                     **value={subcourseDetails}**
-                                    **onChange={onsubcourseValueChange}**
+                                    **onChange={onDropdownChange }**
                                     **id="subcourse "**
                               **>**
      
@@ -95,10 +95,11 @@
            constructor() {
               super();
               this.state = {
+                details:[],
                 Selectedyear: '',
                 Selectedbatch: '',
                 Selectedsubcourse: '',
-               isPlaceholderHidden : true,
+                isPlaceholderHidden : true,
                config: [ 
                 {
                   columnName:'Year Batch',
@@ -148,8 +149,20 @@
               this.onSearchButtonClick = this.onSearchButtonClick.bind(this);
               this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
             }
-  
-         onDropdownChange = (e, name) => {
+         
+      **   componentDidMount() {**
+           **axios.get('https://jsonplaceholder.typicode.com/posts')**
+            **.then(response => {**
+            **console.log(response)**
+            **this.setState({details:response.data})**
+            **console.log(this.state.details);**
+           **})**
+           **.catch(error => {**
+             **console.log(error)**
+           **})**
+        **}**  // When using DB call for getting year, batch, subcourse
+         
+         onDropdownChange (e, name) {
                 this.setState({ [name]: e.target.value })
          }
 
@@ -247,6 +260,7 @@
            constructor() {
               super();
               this.state = {
+                details:[],
                 selectedYear: '',
                 selectedBatch: '',
                 selectedSubcourse: '',
@@ -300,6 +314,19 @@
               this.onSearchButtonClick = this.onSearchButtonClick.bind(this);
               this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
             }
+
+
+      **   componentDidMount() {**
+           **axios.get('https://jsonplaceholder.typicode.com/posts')**
+            **.then(response => {**
+            **console.log(response)**
+            **this.setState({details:response.data})**
+            **console.log(this.state.details);**
+           **})**
+           **.catch(error => {**
+             **console.log(error)**
+           **})**
+        **}**  // When using DB call for getting year, batch, subcourse
 
         onDropdownChange (e, name) {
                 this.setState({ [name]: e.target.value })
