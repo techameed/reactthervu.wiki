@@ -9,6 +9,7 @@
     option: [
     ],
     defaultValue:
+    Sample Usage : <Multi
 
 # Jobs to be done:
     - Create a container for MultiSelectDropDown
@@ -52,7 +53,7 @@
     CSS : 
           options-list: width  
 # Sequence Diagram : 
-
+![multiSelectDropDownOnLoad](https://user-images.githubusercontent.com/63367358/83887393-ff996580-a765-11ea-96c3-56769f5d41d8.png)
 
 # Event onClick arrow 
 
