@@ -13,10 +13,10 @@
 
 ## Implementation Plan:
 	            
-1. Import Dropdown, Grid and Button component from control folder. 
+1. Import Dropdown, Grid and Button component from Control folder. 
 2. Create a ManageSubcourse.js as a class based component to manage state and handle events.
 3. In state, it manage Courses, Subcourses, gridData 
-4. In **render()**, Pass a labelvalue to label component 
+4. In **render()**, Pass a labelValue to label component 
   
    Example: `<label>` value = **Create a Subcourse for** `<label/>`
 
