@@ -178,7 +178,7 @@ When trainees list were imported
           1. Get trainees based on **year**, **batch** using **filter()**
           2. Store Filtered trainees in a **filteredTrainee** variable 
           3. Set **filteredTrainee** to **trainee** in state 
-
+![View Trainee](https://user-images.githubusercontent.com/34266712/83876812-0a98c980-a757-11ea-8d73-f2e1331cf7b2.png)
 # Event: 2
 on-change
 ### Possibilities
