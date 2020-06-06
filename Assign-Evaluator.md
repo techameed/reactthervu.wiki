@@ -82,7 +82,7 @@
                                     **id="subcourse "**
                               **>**
      
-   **code**
+     **code**
 
         import React, { Component } from 'react';
         import DropDown from './Control/DropDown/DropDown.js'
@@ -247,7 +247,7 @@
 
 **Without dropdown selection**
 ### Implementation Plan - 3
-   **code**
+     **code**
 
         import React, { Component } from 'react';
         import DropDown from './Control/DropDown/DropDown.js'
@@ -326,14 +326,14 @@
                **.catch(error => {**
                **console.log(error)**
              **})**
-           **}**  // When using DB call for getting year, batch, subcourse
+           **}** // When using DB call for getting year, batch, subcourse
 
         onDropdownChange (e, name) {
                 this.setState({ [name]: e.target.value })
          }
   
         onSearchButtonClick() {
-            axios.get( //GET Call )
+            axios.get( //GET call )
            .then(response =>{console.log(response)
               this.setState({ data: response });
            })
@@ -380,7 +380,7 @@
                         isPrimary=true
                         onClick={this.onSearchButtonClick} 
                         className={classes.searchButton}/>
-                <Button **disabled={!(selectedYear && selectedBatch && selectedSubcourse)}**
+               <Button **disabled={!(selectedYear && selectedBatch && selectedSubcourse)}**
                         name='Assign'
                         isPrimary=true
                         onClick={this.onAssignButtonClick} 
