@@ -200,6 +200,8 @@ View trainees list based on **selectedYear**, **selectedBatch**
 8. Pass year and batch to **onFilterTrainee(selectedYear, selectedBatch)** from state
 9. Get **filteredTraineeList** and set to **traineeDetails** in state 
 10. Populate Grid Component with **traineeDetails** in state 
+![ViewTrainee](https://user-images.githubusercontent.com/34266712/84007307-cf341000-a98d-11ea-96b1-b520afc97e67.png)
+inee.png
 # Event: 3
 on-click
 ### Possibilities
@@ -213,6 +215,7 @@ When Add Trainee is clicked
 ### Implementation Plan - 2
 1. Import ProtectedRoute from route.js
 2. Prepare ProtectedRoute for '/addTrainee' and Pass props to it
+![View Trainee OnAddClick](https://user-images.githubusercontent.com/34266712/84008652-c0e6f380-a98f-11ea-855f-af3a488a442c.png)
 ### Possibilities
 When Update Trainee is clicked
 ### Jobs to Done
@@ -224,6 +227,8 @@ When Update Trainee is clicked
 ### Implementation Plan - 2
 1. Import ProtectedRoute from route.js
 2. Prepare ProtectedRoute for '/updateTrainee' and Pass props to it
+![View Trainee OnEditClick](https://user-images.githubusercontent.com/34266712/84008481-972dcc80-a98f-11ea-97e0-4c21bcbb837c.png)
+
 
 
 
