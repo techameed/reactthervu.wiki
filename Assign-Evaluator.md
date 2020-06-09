@@ -166,7 +166,7 @@
                 this.setState({ [name]: e.target.value })
          }
 
-         onSearchButtonClick() {
+         onSearchEvaluator() {
             axios.get( //GET Call )
            .then(response =>{console.log(response)
               this.setState({ data: response });
@@ -176,7 +176,7 @@
            })
          }
 
-         onAssignButtonClick() {
+         onAssignEvaluator() {
            // Create axios call
            // Once assign button is clicked, data in grid should be empty
            this.setState({ data : []}
@@ -193,30 +193,38 @@
               isPlaceholderHidden,
            } =this.state;
            return (
+
              <div>
-                <DropDown id="year" 
-                          option={Details.year} 
-                          onChange={e => this.onDropdownChange(e, 'selectedYear')} 
-                          value={selectedYear} 
-                          isPlaceholderHidden={isPlaceholderHidden} />
-                <DropDown id="batch" 
-                          option={Details.batch} 
-                          onChange={e => this.onDropdownChange(e, 'selectedBatch')} 
-                          value={selectedBatch} 
-                          isPlaceholderHidden={isPlaceholderHidden} />
-                <DropDown id="subcourse" 
-                          option={Details.subcourse} 
-                          onChange={e => this.onDropdownChange(e, 'selectedSubcourse')} 
-                          value={selectedSubcourse} 
-                          isPlaceholderHidden={isPlaceholderHidden} />
-                <Button name='Search'
-                        isPrimary=true
-                        onClick={this.onSearchButtonClick} 
-                        className={classes.searchButton}/>
-                <Button name='Assign'
-                        isPrimary=true
-                        onClick={this.onAssignButtonClick} 
-                        className={classes.assignButton}/>
+                <DropDown 
+                     id="year" 
+                     option={Details.year} 
+                     onChange={e => this.onDropdownChange(e, 'selectedYear')} 
+                     value={selectedYear} 
+                     isPlaceholderHidden={isPlaceholderHidden} />
+                <DropDown 
+                     id="batch" 
+                     option={Details.batch} 
+                     onChange={e => this.onDropdownChange(e, 'selectedBatch')} 
+                     value={selectedBatch} 
+                     isPlaceholderHidden={isPlaceholderHidden} />
+                <DropDown 
+                     id="subcourse" 
+                     option={Details.subcourse} 
+                     onChange={e => this.onDropdownChange(e, 'selectedSubcourse')} 
+                     value={selectedSubcourse} 
+                     isPlaceholderHidden={isPlaceholderHidden} />
+                <Button 
+                     **disabled={!(selectedYear && selectedBatch && selectedSubcourse)}**
+                     name='Search'
+                     isPrimary=true
+                     onClick={this.onSearchEvaluator} 
+                     className={classes.searchButton}/>
+                <Button 
+                     **disabled={!(selectedYear && selectedBatch && selectedSubcourse)}**
+                     name='Assign'
+                     isPrimary=true
+                     onClick={this.onAssignEvaluatot} 
+                     className={classes.assignButton}/>
                 <Grid config={config} data={data} />
               </div>
            );
@@ -332,7 +340,7 @@
                 this.setState({ [name]: e.target.value })
          }
   
-        onSearchButtonClick() {
+        onSearchEvaluator() {
             axios.get( //GET call )
            .then(response =>{console.log(response)
               this.setState({ data: response });
@@ -342,7 +350,7 @@
            })
         }
 
-         onAssignButtonClick() {
+         onAssignEvaluator() {
            // Create axios call
            // Once assign button is clicked, data in grid should be empty
            this.setState({ data : []}
@@ -359,32 +367,38 @@
               isPlaceholderHidden,
            } =this.state;
            return (
+
              <div>
-                <DropDown id="year" 
-                          option={Details.year} 
-                          onChange={e => this.onDropdownChange(e, 'selectedYear')} 
-                          value={selectedYear} 
-                          isPlaceholderHidden={isPlaceholderHidden} />
-                <DropDown id="batch" 
-                          option={Details.batch} 
-                          onChange={e => this.onDropdownChange(e, 'selectedBatch')} 
-                          value={selectedBatch} 
-                          isPlaceholderHidden={isPlaceholderHidden} />
-                <DropDown id="subcourse" 
-                          option={Details.subcourse} 
-                          onChange={e => this.onDropdownChange(e, 'selectedSubcourse')} 
-                          value={selectedSubcourse} 
-                          isPlaceholderHidden={isPlaceholderHidden} />
-                <Button **disabled={!(selectedYear && selectedBatch && selectedSubcourse)}**
-                        name='Search'
-                        isPrimary=true
-                        onClick={this.onSearchButtonClick} 
-                        className={classes.searchButton}/>
-               <Button **disabled={!(selectedYear && selectedBatch && selectedSubcourse)}**
-                        name='Assign'
-                        isPrimary=true
-                        onClick={this.onAssignButtonClick} 
-                        className={classes.assignButton}/>
+                <DropDown 
+                     id="year" 
+                     option={Details.year} 
+                     onChange={e => this.onDropdownChange(e, 'selectedYear')} 
+                     value={selectedYear} 
+                     isPlaceholderHidden={isPlaceholderHidden} />
+                <DropDown 
+                     id="batch" 
+                     option={Details.batch} 
+                     onChange={e => this.onDropdownChange(e, 'selectedBatch')} 
+                     value={selectedBatch} 
+                     isPlaceholderHidden={isPlaceholderHidden} />
+                <DropDown 
+                     id="subcourse" 
+                     option={Details.subcourse} 
+                     onChange={e => this.onDropdownChange(e, 'selectedSubcourse')} 
+                     value={selectedSubcourse} 
+                     isPlaceholderHidden={isPlaceholderHidden} />
+                <Button 
+                     **disabled={!(selectedYear && selectedBatch && selectedSubcourse)}**
+                     name='Search'
+                     isPrimary=true
+                     onClick={this.onSearchEvaluator} 
+                     className={classes.searchButton}/>
+                <Button 
+                     **disabled={!(selectedYear && selectedBatch && selectedSubcourse)}**
+                     name='Assign'
+                     isPrimary=true
+                     onClick={this.onAssignEvaluatot} 
+                     className={classes.assignButton}/>
                 <Grid config={config} data={data} />
               </div>
            );
