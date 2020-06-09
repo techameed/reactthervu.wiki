@@ -1,10 +1,10 @@
 ## Problem Statement:
    To view Subcourse, Evaluator along with status of Evaluation Sheet of respective trainee
 	
-##Event : Onload View Evaluation Sheet
+## Event : Onload View Evaluation Sheet
 
-###possibilities: 
-  1.Grid contains data
+### possibilities: 
+    1.Grid contains data
 
 ## Jobs to be Done:
 
