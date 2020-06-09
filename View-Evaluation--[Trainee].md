@@ -25,6 +25,8 @@
 	* If request is failed, error is catched and displayed
 5. In render(), 
 	* Pass the Config and data object to Grid component
+## Sequence Diagram:
+![onload](![onloadViewEvaluationSheet](https://user-images.githubusercontent.com/63391496/84157683-a6dd0c00-aa88-11ea-97fa-fcc918d53c91.png))
 	
 ### possibilities: 
 	1. Empty Grid
