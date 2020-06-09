@@ -6,14 +6,28 @@
      multi-select dropdown component
      @param - props
      props contain options,defaultValue.
-     option: [
+     options:[
+        {
+          id:1,
+          value:'Data Base',
+          isChecked:false,
+        },
+        {
+          id:2,
+          value:'OOPS',
+          isChecked:false
+        },
+        {
+          id:3,
+          value:'Java',
+          isChecked:false
+        },
      ],
-     defaultValue:
-     Sample Usage : <Multi
+     defaultValue: "Select the course "
+     Sample Usage : <MultiSelectDropDown options={options} defaultValue={defaultValue} callBack={function}/> 
 
 ## Jobs to be done:
      - Create a container for MultiSelectDropDown
-     - Destructure the props option,defaultValue
      - Create a wrapper div for dropdown
      - Create a div to display the selected or default items with an arrow icon
      - Create a div to display the options list
@@ -23,10 +37,9 @@
        - create a file named as MultiSelectDropDown.container in Evaluator folder
        - create  a CSS file in the same location and name it as multiSelectDropDown
        - create a container for multiSelectDropDown and mange state 
-       - create a isOpenDopDown set default as true.
-
-## Destructure the props 
-     const { options, defaultValues, className } = props
+       - create a isOpenDopDown set default as false.
+       - create a selectedItem set value as props.defaultValue
+       - create a options set value as props.options 
 
 ## Create a wrapper for dropdown 
      - create a div for dropdown which contain selected items and option give 
@@ -66,9 +79,13 @@
      - create a function and bind in the constructor.
 
 ## Implementation Plan : 
-     - create a function name it as onToggleSideDrawer 
+     - create a function name it as onToggleDropdown
      - change the isOpenDropdown to !isOpenDropdown  using set state.   
-##
+
+## Event onChange check box
+
+## problem Statement 
+    
 
    
 
