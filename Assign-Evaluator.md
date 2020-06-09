@@ -91,18 +91,10 @@
         import Details from './yearBatch.json';
         import axios from 'axios'; 
 
-        class AssignEvaluator extends Component {
-           constructor() {
-              super();
-              this.state = {
-                details:[],
-                Selectedyear: '',
-                Selectedbatch: '',
-                Selectedsubcourse: '',
-                isPlaceholderHidden : true,
-               config: [ 
+
+        const config = [ 
                 {
-                  columnName:'Year Batch',
+                  columnName:'Year/Batch',
                   mappingColumn:'yearBatch',
                   basicColumnConfig: 
                   {
@@ -143,8 +135,18 @@
                    textAlign:'center',
                 }
               } ],
-              data : [],
-           }
+
+        class AssignEvaluator extends Component {
+           constructor() {
+              super();
+              this.state = {
+                details:[],
+                Selectedyear: '',
+                Selectedbatch: '',
+                Selectedsubcourse: '',
+                isPlaceholderHidden : true, 
+                data : [],
+              }
               this.onDropdownChange = this.onDropdownChange.bind(this);
               this.onSearchButtonClick = this.onSearchButtonClick.bind(this);
               this.onAssignButtonClick = this.onAssignButtonClick.bind(this);
@@ -188,7 +190,6 @@
               selectedYear,
               selectedBatch,
               selectedSubcourse,
-              config,
               data,
               isPlaceholderHidden,
            } =this.state;
@@ -225,7 +226,7 @@
                      isPrimary=true
                      onClick={this.onAssignEvaluatot} 
                      className={classes.assignButton}/>
-                <Grid config={config} data={data} />
+                <Grid config= {config} data={data} />
               </div>
            );
          }
@@ -264,18 +265,9 @@
         import Details from './yearBatch.json';
         import axios from 'axios'; 
 
-        class AssignEvaluator extends Component { 
-           constructor() {
-              super();
-              this.state = {
-                details:[],
-                selectedYear: '',
-                selectedBatch: '',
-                selectedSubcourse: '',
-               isPlaceholderHidden: true,
-               config: [ 
+        const config = [ 
                 {
-                  columnName:'Year Batch',
+                  columnName:'Year/Batch',
                   mappingColumn:'yearBatch',
                   basicColumnConfig: 
                   {
@@ -316,7 +308,18 @@
                    textAlign:'center',
                 }
               } ],
-              data : []
+
+
+        class AssignEvaluator extends Component { 
+           constructor() {
+              super();
+              this.state = {
+                details:[],
+                selectedYear: '',
+                selectedBatch: '',
+                selectedSubcourse: '',
+               isPlaceholderHidden: true,
+               data : []
            } 
               this.onDropdownChange = this.onDropdownChange.bind(this);
               this.onSearchButtonClick = this.onSearchButtonClick.bind(this);
