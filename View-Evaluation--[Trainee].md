@@ -4,7 +4,7 @@
 ## Event : Onload View Evaluation
 
 ### possibilities: 
-    1.Grid contains data
+    1. Grid contains data
 
 ## Jobs to be Done:
 
