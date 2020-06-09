@@ -1,7 +1,6 @@
 ## Problem Statement:     
 To add the evaluator with  subcourse by the admin.  
    
-## Jobs to be done: 
 ## onLoad:
 
 1.  Create a container Evaluator.js which uses to manage state and handle events. 
