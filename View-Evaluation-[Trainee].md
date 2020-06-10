@@ -25,8 +25,7 @@
 5. In render(), 
 	* Pass the Config and data object to Grid component
 
-###  Sequence Diagram:
-
+## Sequence Diagram:
 ![onload](![onloadViewEvaluationSheet](https://user-images.githubusercontent.com/63391496/84248683-66809b00-ab27-11ea-8896-d1fb8aae7ac7.png))
 
 ### possibilities: 
