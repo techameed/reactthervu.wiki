@@ -47,9 +47,15 @@
 	
 	* On clicking status in status column in the Grid
         * Navigate to view Evaluation   
-	
+        * Prepare Link and Route for Status(Completed)
+      
 ## Implementation Plan:
 1. Import Link	
+2. Prepare link using Link from react-router-dom
+3. Set '/addTrainee' to the to attribute in Link
+	
+
+
 
 	
 ## Sequence Diagram:
