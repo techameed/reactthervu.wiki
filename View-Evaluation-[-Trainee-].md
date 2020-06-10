@@ -19,8 +19,8 @@
 4. In componentDidMount(),
 	* Get Subcourses and Evaluator from Database through Axious Get call
 	* If request is successful, get the data in state from response 
-	  * Set the Subcourses in state as  data.subcourses
-	  * Set the Evaluator in state as  data.evaluator
+	   * Set the Subcourses in state as  data.subcourses
+	   * Set the Evaluator in state as  data.evaluator
 	* If request is failed, error is catched and displayed
 5. In render(), 
 	* Pass the Config and data object to Grid component
