@@ -28,6 +28,7 @@
 ## Sequence Diagram:
 
 ![onload](http://www.plantuml.com/plantuml/png/ZLJ1Jjmm4BtdAzvjBqk5Ueoq5NIXg19Kg2lrGZaOPxBhujXRUmoeY7-laqcp6qJOMehjp7ipxyLMvYIo2fmQ2--iLzKFGu_d3yecnSQxrOQ8Ys8SnD4dl8gKk5B6SNvGALQ8IM-W8bRfJliK8isnxDQ8J5cnOdgZw4Km5Kei0sLStfRUrMQTWd2WN8Lh5IFMEn3-xXTfBfndGZ3h3SFN_se9fSGDVZeyjvFsDZNkcsged0tsucpUOetQRerRBpjAEOjxS4RlL3HQiBvicmCyTpDGMtfQcJzK7d_uU3plWqnFV6hDEfVJv9Z2J92NFB_ahMIFNFM7ueEK7vlQeL9eqjNWQyhPjBTttPtgzYg4-TgRsiTC56h98P6411URboPosSlTo3ho3AH8vvNXhphNGArif3bsy9XuQTmzIkoaPDWS5ZdqMcETNObWS_fChEyDhQpzhFHz2UzQCmC-7DDuTok4wMiPn2Ulvk3bY5hxt1PGbb__Z4lVRBtBEMUcklB9CGhquz2FlABmO3ILgFm5yPbYDP7Q4ziAfq_6n-lWcJHJLM9DF2IDiNVqji4t9j9XjJ5mAB7Dk1P62TwG6tWIVRFaAcbDCU88QLif9kbNU3IyGNiag7Ck0iMjTtlAP2CX-ePmRrm5NwDMngP0_wFvHQXPyplzJXIvIwQgooKdws8HyfR2OZ7TFAKzyeOc6d7NGeSU8fyIk-yhYfDSFJMsAFu2)
+
 ### possibilities: 
 	1. Empty Grid
 
@@ -40,7 +41,15 @@
 	1. Display a message "No Data to display" 
 
 	
-## Event : OnClick status in Status column	
+## Event : OnClick status in Status column
+	
+## Jobs to be Done:
+	
+	* On clicking status in status column in the Grid
+        * Navigate to view Evaluation   
+	
+## Implementation Plan:
+1. Import Link	
 
 	
 ## Sequence Diagram:
