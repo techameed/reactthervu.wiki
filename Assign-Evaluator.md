@@ -153,7 +153,7 @@
             }
          
               **componentDidMount() {**
-                **axios.get('https://jsonplaceholder.typicode.com/posts')**
+                  **axios.get('https://jsonplaceholder.typicode.com/posts')**
                   **.then(response => {**
                   **console.log(response)**
                   **this.setState({details:response.data})**
@@ -174,7 +174,7 @@
               this.setState({ data: response });
            })
            .catch(error => {
-             console.log(error)
+              console.log(error)
            })
          }
 
@@ -368,7 +368,7 @@
               config,
               data,
               isPlaceholderHidden,
-           } =this.state;
+           } =this.state; // Destructure the state
            return (
 
              <div>
