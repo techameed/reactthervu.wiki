@@ -91,16 +91,14 @@
 ## Destructure props
 1. In **render()** method destructure props as **field** 
 ## Create Form
-1. In **render()**, define a constant **form** as empty array
-2  Pass **form** to **return()**
-2. Create a loop for which field values will be set into html elements
+1. In **render()**
+     * Map each **fieldConfig** in **field** to respective html element using **map()**
+     * And Invoke **onFieldRender()** and pass **fieldConfig** and **index** as arguments to it
 
-     * For each element  **formField** in **field**, invoke **onFieldRender()** and pass field[formField] as argument
-
-     * **onFieldRender()** will return a component,which will be pushed into **form** 
-3. In **onFieldRender(currentFieldConfiguration)**
-     * Declare a array variable **field**
-     * Get **component** configuration from **currentFieldConfiguration**
+2. In **onFieldRender(fieldConfig, fieldIndex)**
+     * Get **component** from **fieldConfig** 
+     * Using **component**, set configuration from **fieldConfig** to respective html element using switch case 
+     * And return that html element 
      * Import Input, DropDown, Button component files
      * If **component** is **input**, then set configurations to label and input then push to **field**
          * Example : <label>{currentFieldConfiguration.config.labelValue}</label>
