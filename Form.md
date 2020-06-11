@@ -5,96 +5,80 @@
 * sample props
     1. const field = {
 
-         //Example Configuration for input type text box
+        //Example Configuration for input type text box
 
-         name: {
+        key: "employeId",
 
-             config: {
+        component: "input",
 
-                       labelValue: "User Name",
+        labelValue: "User Name",
 
-                       placeholder: "Enter User Name",
+        id:"name",
 
-                       type: "text",
+        bindingKey: "userName",
 
-                       key: "employeName",
+        type: "text",
 
-                       bindingKey: "name",
+        placeholder: "Enter User Name",
 
-                       value : "Sai Ramya",
+        onChange: () => {--onchange method--},
 
-                       component : "input",
-                       
-                       onChange : { name : () => {method you want to invoke for name on change}}
+        disabled: false,
 
-                       isDefaultValidation : true
-                          
-             },
-            
-             validation: {
-     
-                           config: {
-       
-                                      required: true,
-                
-                                      isCustomValidationNeeded: true,
-        
-                                      customValidationCallBack: {
-                                                   address: (e) => {
-                                             //custom validation methods
-                                                   }
-                                      }
-           
-                                      isEmail: false,
-       
-                                      onlyLetter: true,
-                      
-                                      min: 5,
-                       
-                                      max: 12
-            },
-      
-             message: {
-                          required: "User Name should not be empty",
-        
-                          min: "User Name must contain minimum of 5 character",
-        
-                          max: "User Name should be within 12 character"
-             }
-     },
+        value: "Sai Ramya",
 
-     //Example Configurations for button
+        defaultValidation: true, 
+ 
+        validation: {
 
-     update : {
+          min: 5,
 
-        config : {
+          max: 12,
 
-          bindingKey: "update",
+          required: true,
+
+          isEmail: false,
+
+          isCustomValidation: false,
+
+          customValidation: () => {--any customValidation method--}
+
+        },  
+
+        message: {
+
+          min: "User Name must contain minimum of 5 character",
+
+          max: "User Name should be within 12 character",
+
+          required: "User Name should not be empty",
+
+          customValidationErrorMessage : "Address custom validation method"
+
+        },
+
+    },
+
+    {
+
+          key: "delete",
 
           component: "button",
 
-          name : "Update",
+          name : "Delete",
 
-          key: "update",
+          disabled: false,
 
-          className: //give css class name,
+          className: //css class for button component,
 
-          isDefaultValidation : false,
+          isPrimary: true,
 
-          isPrimary: false,
+          onClick : () => {-any method for onClick--},
 
-          onClick : {
-
-            update :  (e) => {//method that should be invoked when update button is clicked}
-
-          },
-
-          disabled: false 
-
-        }
+      }
 
   }
- 
+     
  2. sample usage < Form field={field} />  
 # Problem Statement:
     To create a form component
