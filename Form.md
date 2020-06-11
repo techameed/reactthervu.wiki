@@ -100,49 +100,49 @@
      * Using **component**, set configuration from **fieldConfig** to respective html element using switch case 
      * And return that html element 
      * Import Input, DropDown, Button component files
-     * If **component** is **input**, then set configurations to label and input then push to **field**
-         * Example : <label>{currentFieldConfiguration.config.labelValue}</label>
+     * If **component** is **input**, then set configurations to label and input 
+         * Example : <label>{fieldConfigu.labelValue}</label>
 
-         * Example : <Input  id={currentFieldConfiguration.config.bindingKey}
+         * Example : <Input  id={fieldConfig.bindingKey}
 
-                             type={currentFieldConfiguration.config.type} 
+                             type={fieldConfig.type} 
 
-                             placeholder={currentFieldConfiguration.config.placeholder}
+                             placeholder={fieldConfig.placeholder}
 
-                             onChange={validateForm}
+                             disabled={fieldConfig.disabled ? "disabled": ""}
 
-                             value={value[currentFieldConfiguration.config.bindingKey]} />
+                             onChange={(event) => {validateForm(event, fieldIndex)}}
 
-         * Example : <span>{error[currentFieldConfiguration.config.bindingKey]}</span>
+                             value={fieldConfig.value} />
+
+         * Example : <span>{error[fieldConfig.bindingKey]}</span>
          * <span> element will display error message for each input's value
          * Maintained **error** in state for each input 
-     * If **component** is **button**, then set configurations to button component then push to **field**
-         * Example : <Button name = {currentFieldConfiguration.config.name}
+     * If **component** is **button**, then set configurations to button component 
+         * Example : <Button name = {fieldConfig.name}
 
-                             disabled = {currentFieldConfiguration.config.disabled}
+                             disabled = {fieldConfig.disabled}
  
-                             className={currentFieldConfiguration.config.className}
+                             className={fieldConfig.className}
 
-                             isPrimary={currentFieldConfiguration.config.isPrimary}
+                             isPrimary={fieldConfig.isPrimary}
 
-                             onClickFunction= 
-                                   {currentFieldConfiguration.config.onClick[currentFieldConfiguration.config.bindingKey]}
+                             onClickFunction= {fieldConfig.onClick}
   
                       />
       * If **component** is **drop down**, then set configurations to drop down component then push to **field**
-          * Example : <DropDown option={currentFieldConfiguration.config.options}
+          * Example : <DropDown option={fieldConfig.options}
 
-                                value={currentFieldConfiguration.config.value}
+                                value={fieldConfig.value}
 
-                                onChange = {validateForm}
+                                onChange = {(event) => {validateForm(event, fieldIndex)}}
 
-                                id={currentFieldConfiguration.config.bindingKey}
+                                id={fieldConfig.bindingKey}
 
-                                isAllOptionNeeded={currentFieldConfiguration.config.isAllOptionNeeded}
+                                isPlaceholderHidden={fieldConfig.isPlaceholderHidden}
 
                         />
  
-   * Return **field** array
 # Sequence Diagram:
 ### onload Form
 [![onloadForm](https://user-images.githubusercontent.com/63391496/82906272-9bff8300-9f82-11ea-82f0-e91e7eb7ff6a.png)]
