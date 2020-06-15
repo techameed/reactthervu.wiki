@@ -39,7 +39,7 @@
 
           isEmail: false,
 
-          isCustomValidation: false,
+          isCustomValidationNeeded: false,
 
           customValidation: () => {--any customValidation method--}
 
@@ -93,9 +93,9 @@
 ## Create Form
 1. In **render()**
      * Map each **fieldConfig** in **field** to respective html element using **map()**
-     * And Invoke **onFieldRender()** and pass **fieldConfig** and **index** as arguments to it
+     * And Invoke **onFieldRender()** and pass **fieldConfig** as argument to it
 
-2. In **onFieldRender(fieldConfig, fieldIndex)**
+2. In **onFieldRender(fieldConfig)**
      * Get **component** from **fieldConfig** 
      * Using **component**, set configuration from **fieldConfig** to respective html element using switch case 
      * And return that html element 
@@ -111,7 +111,7 @@
 
                              disabled={fieldConfig.disabled ? "disabled": ""}
 
-                             onChange={(event) => {validateForm(event, fieldIndex)}}
+                             onChange={(event) => {validateForm(event, fieldConfig)}}
 
                              value={fieldConfig.value} />
 
@@ -135,7 +135,7 @@
 
                                 value={fieldConfig.value}
 
-                                onChange = {(event) => {validateForm(event, fieldIndex)}}
+                                onChange = {(event) => {validateForm(event, fieldConfig)}}
 
                                 id={fieldConfig.bindingKey}
 
@@ -149,23 +149,18 @@
 
 # Event - 2
     On Change
+
 # Jobs to be Done:
     * Get value
     * Validate Value
-    * Set value
+
 # Implementation Plan - 1
-1. In **onValidateValues(currentValue, currentField)**,
-     * Store **field** from **props** in a constant variable **fields**
-     * And also declare **error** as empty object and **isCurrentValueValid** variable as true
-     * Using **currentValue** length, check following validations for **required**, **min**, **max** from 
-       **fields[currentField]** only **isDefaultValidation** is true
-     * And if **isEmail** is true, then check given value matches the pattern
-     * And if **isCustomValidation** is true, then check whether custom validation is available for **currentField** 
-     * If available invoke call back for respective **currentField** through props 
-     * If **currentValue** does not matches with validation, then change **isCurrentValueValid** as false
-     * And display error message for respective **currentField** in **fields**
-     * Invoke onChange of respective field and pass current event, isCurrentValueValid as arguments
-   
+1. In **validateValue(event, currentFieldConfig)**,
+
+     * Declare a const variable store state of error in it
+     * Declare a const variable store current value in it
+     * 
+      
 # Sequence Diagram:
 ### onChange Form
 [![onChangeField](https://user-images.githubusercontent.com/63391496/84386831-a3c05800-ac0f-11ea-8e17-0bd985913d40.png)]
