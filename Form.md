@@ -159,7 +159,16 @@
 
      * Declare a const variable store state of error in it
      * Declare a const variable store current value in it
-     * 
+     * Check various scenario for default validation
+         * If defaultValidation is not true and customValidation is true 
+         * And if custom validation method returns false, then set custom validation error message from 
+           **currentFieldConfig** to error in state
+         * If defaultValidation is not true and customValidation is not true
+         * Then, invoke just invoke on change event 
+
+
+
+
       
 # Sequence Diagram:
 ### onChange Form
