@@ -164,12 +164,17 @@
          * And if custom validation method returns false, then set custom validation error message from 
            **currentFieldConfig** to error in state
          * If defaultValidation is not true and customValidation is not true
-         * Then, invoke just invoke on change event 
+         * Then, invoke just invoke on change event of current field and pass **event** and **error** object of current 
+           event
+     * Check if current field is required, if required is true then check length 
+     * If length is zero, then set error message from **fieldConfig** to error
+     * Then check min and max with data provided in **fieldConfig**
+     * If current values does not match with min and max condition then set error message in error
+     * Also check value isEmail or not , then if does not matches given pattern then set error to it
+     * Also invoke custom validation method for current event, if isCustomValidation is needed
+     * And also check whether custom validation return to set error
+     * If true,then set error else set error for current event as empty string value 
 
-
-
-
-      
 # Sequence Diagram:
 ### onChange Form
 [![onChangeField](https://user-images.githubusercontent.com/63391496/84386831-a3c05800-ac0f-11ea-8e17-0bd985913d40.png)]
