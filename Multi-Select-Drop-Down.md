@@ -24,11 +24,13 @@
         },
      ],
      defaultValue: "Select the course "
-     Sample Usage : <MultiSelectDropDown 
-                      options={options}
-                      defaultValue={defaultValue} 
-                      disable:true
-                      callBack={function}/> 
+     Sample Usage : <MultiSelectDropdown 
+                      disable={true} 
+                      defaultValue="Select the course names" 
+                      options={this.state.options} 
+                      optionHeight={'600px'}
+                      callBack={this.callBack}
+                    />
 
 ## Jobs to be done:
      - Create a container for MultiSelectDropDown
