@@ -344,7 +344,7 @@
          }
   
         onSearchEvaluator() {
-            axios.get( //GET call )
+           axios.get( //GET call )
            .then(response =>{console.log(response)
               this.setState({ data: response });
            })
@@ -402,7 +402,7 @@
                      isPrimary=true
                      onClick={this.onAssignEvaluatot} 
                      className={classes.assignButton}/>
-                <Grid config={config} data={data} />
+                 <Grid config={config} data={data} />
               </div>
            );
          }
