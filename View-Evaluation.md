@@ -118,9 +118,23 @@
 
                id="status"
 
+     
 
+        9. ComponentDidMount()
 
-        
+            *Get Year, Batch, Subcourse available from DB and store in a variable
+ 
+            *Set yearAndBatch.year details to yearDetails in state
+
+            *Set yearAndBatch.batch details to batchDetails in state
+            
+            *Set subCourse.course details to subCourse in state
+
+            *Set lastYear and lastBatch to year and batch in state
+
+            *Set subCourse to subCourse in state
+
+         10. 
 
     
 
