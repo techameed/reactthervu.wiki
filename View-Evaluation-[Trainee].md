@@ -8,7 +8,7 @@
 
 ## Jobs to be Done:
 
-* Get Subcourse, Evaluator name for respective trainee from Database  
+* Get Subcourse, Evaluator for respective trainee from Database  
 * Display status of evaluation sheet 
 
 ## Implementation:
