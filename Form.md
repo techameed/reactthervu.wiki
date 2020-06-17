@@ -28,7 +28,11 @@
         value: "Sai Ramya",
 
         defaultValidation: true, 
- 
+        
+        isCustomValidationNeeded: false,
+
+        customValidation: () => {--any customValidation method--}
+
         validation: {
 
           min: 5,
@@ -38,10 +42,6 @@
           required: true,
 
           isEmail: false,
-
-          isCustomValidationNeeded: false,
-
-          customValidation: () => {--any customValidation method--}
 
         },  
 
