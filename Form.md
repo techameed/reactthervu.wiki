@@ -145,7 +145,7 @@
  
 # Sequence Diagram:
 ### onload Form
-[![onload](![onloadForm](https://user-images.githubusercontent.com/63391496/84736160-d62cd500-afc2-11ea-9832-73f9c7b49936.png)]
+[![onloadForm](https://user-images.githubusercontent.com/63391496/84863589-c41a6780-b092-11ea-91f4-4bf1015c3311.png)]
 
 
 # Event - 2
@@ -178,7 +178,7 @@
 
 # Sequence Diagram:
 ### onChange Form
-[![onChange](![onChangeField](https://user-images.githubusercontent.com/63391496/84736028-89e19500-afc2-11ea-9c3a-10f3ad1234b5.png)]
+[![onChangeField](https://user-images.githubusercontent.com/63391496/84863599-caa8df00-b092-11ea-9b6c-87f6ce2e9d68.png)]
 
 
 
