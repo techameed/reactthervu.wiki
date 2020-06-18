@@ -136,6 +136,53 @@
 
 ## onChange 
 
+## Problem Statement: 
+
+            View evaluation status based on the selection of year, batch, subCourse, status and present in grid
+
+## Jobs To Be Done:
+
+           *Select year, batch, subcourse, and status in the dropdown.
+
+           *Get employees list based on the selection in the dropdown.
+
+           *Display employees list with their evaluation status in the grid,
+
+## Implementation:
+
+           *Invoke onFilterEvaluation() and pass year, batch, subcourse, status from state to onFilterEvaluation() as arguments
+
+           *onFilterEvaluation() in viewEvaluation
+
+           *Get employees list with evaluation status from db and set to viewEvaluation in state
+
+           *Filter employees based on year, batch, subCourse 
+and status
+
+           *Get employees based on year, batch, subcourse using filter()
+
+           *Store filtered employees in a filteredEmployee variable
+
+           *Set filteredEmployee to viewEvaluation in state
+
+           *Select year, batch, subCourse, status from filter.
+
+           *Define onChangeYear(), onChangeBatch(), onChangeSubCourse(), onChangeStatus() to handle onChange in select.
+
+           *In onChangeYear(), onChangeBatch(), onChangeSubCourse(), onChangeStatus(), get value change using setState()
+ 
+           *Once state value is changed invoke onFilterEvaluation()
+
+           *Get filteredEvaluationList and populate in grid
+
+           *Pass year, batch, subCourse, status to onFilterEvaluation from state
+
+           *Get filteredEvaluationList and set to evaluationDetails in state
+
+           *Populate Grid Component with evaluationDetails in state
+
+
+
     
 
    
