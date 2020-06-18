@@ -134,7 +134,7 @@
 
             *Set subCourse to subCourse in state
 
-## onChange 
+## onChange:
 
 ## Problem Statement: 
 
