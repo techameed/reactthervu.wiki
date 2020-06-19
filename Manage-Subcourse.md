@@ -34,9 +34,13 @@
 
 7. **Grid configurations** are passed through props to grid component 
 8. In **ComponentDidMount()**,
+
        * Get Courses and Subcourses from database if exists using Axious call
+
        * Set Courses and Subcourses in state 
+
        * Populate the data to Grid 
+
        Example: `<Grid config={gridConfig} data={gridData}/>`
 9. The Grid contain fields such as **Course**, **Subcourse** and **Action**.
 
