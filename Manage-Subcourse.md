@@ -1,5 +1,5 @@
 # Problem Statement:
-    To view and edit the course with respective subcourse.
+    To view and edit the Course with respective Subcourse.
 
 # Events :
 ##  Event 1 : **onload**
