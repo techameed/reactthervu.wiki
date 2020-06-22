@@ -37,7 +37,7 @@
                    basicColumnConfig: 
 
                      {
-
+ 
                        flexSize:0.20,
 
                        Align:'center',
