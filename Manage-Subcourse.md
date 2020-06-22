@@ -72,7 +72,7 @@
 10. Populate the Courses and Subcourses from state in Grid component
 
 ## Sequence Diagram:
-[![onChange](![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/85262177-0aa10500-b48b-11ea-83d4-7567a3655ad0.png)]
+[![onChange]![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/85262177-0aa10500-b48b-11ea-83d4-7567a3655ad0.png)]
 
 ##  Event 3 : **onClick**
 
