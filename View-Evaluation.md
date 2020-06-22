@@ -150,14 +150,15 @@
 
 ## Implementation:
 
-           *Invoke onFilterEvaluation() and pass year, batch, subcourse, status from state to onFilterEvaluation() as arguments
+           *Invoke onFilterEvaluation() and pass year, batch, subcourse, status from state to onFilterEvaluation() as 
+            arguments
 
            *onFilterEvaluation() in viewEvaluation
 
            *Get employees list with evaluation status from db and set to viewEvaluation in state
 
            *Filter employees based on year, batch, subCourse 
-and status
+            and status
 
            *Get employees based on year, batch, subcourse using filter()
 
@@ -180,6 +181,22 @@ and status
            *Get filteredEvaluationList and set to evaluationDetails in state
 
            *Populate Grid Component with evaluationDetails in state
+
+           *Create grid Component
+              
+                     *ViewEvaluation is maintained in state
+  
+                     *Grid Component
+                        
+                           *config = {gridConfig}
+
+                           *data = {viewEvaluation}
+
+## onClick :
+
+## ProblemStatement : 
+ 
+             *When the publish button is clicked
 
 
 
