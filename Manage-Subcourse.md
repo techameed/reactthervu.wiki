@@ -46,7 +46,7 @@
 
 
 ## Sequence Diagram:
-[![onload](![onloadManageSubcourse](https://user-images.githubusercontent.com/63391496/85262193-1260a980-b48b-11ea-9055-bf98a55a8690.png))]
+[![onloadManageSubcourse](https://user-images.githubusercontent.com/63391496/85262193-1260a980-b48b-11ea-9055-bf98a55a8690.png)]
 
 
 ##  Event 2 : **onChange**
@@ -72,7 +72,7 @@
 10. Populate the Courses and Subcourses from state in Grid component
 
 ## Sequence Diagram:
-[![onChange]![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/85262177-0aa10500-b48b-11ea-83d4-7567a3655ad0.png)]
+[![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/85262177-0aa10500-b48b-11ea-83d4-7567a3655ad0.png)]
 
 ##  Event 3 : **onClick**
 
@@ -109,7 +109,7 @@
 5. pass a data along the link
 
 ## Sequence Diagram:
-[![onEdit](![onEditManageSubcourse](https://user-images.githubusercontent.com/63391496/85262244-24dae300-b48b-11ea-8203-5073689cfda2.png))]
+[![onEditManageSubcourse](https://user-images.githubusercontent.com/63391496/85262244-24dae300-b48b-11ea-8203-5073689cfda2.png)]
 
 #  Possibilities:
 ### Event: OnFilter()
