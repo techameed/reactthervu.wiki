@@ -166,10 +166,12 @@ When trainees list were imported
             **>**
 6. In **componentDidMount()** method,
      * Get year and batches available from database and store it in a **yearAndBatchDetails** variable
+     * Modify **yearAndBatchDetails** by, adding "All" as options to both **yearAndBatchDetails.year** and 
+         **yearAndBatchDetails.batch** for drop down
      * Set **yearAndBatchDetails.year** to **yearDetails** in state
      * And, set **yearAndBatchDetails.batch** to **batchDetails** in state
-     * Get**yearUploadedLast**, **batchUploadedLast** from state as **previousYear** and **previousBatch** 
-     * Set **previousYear** and **previousBatch** to **year** and **batch** in **state**
+     * Get **yearUploadedLast**, **batchUploadedLast** from state as **yearUploadedLast** and **batchUploadedLast** 
+     * Set **yearUploadedLast** and **batchUploadedLast** to **year** and **batch** in **state**
      * Invoke **onFilterTrainee()** and pass **year**, **batch** from state to **onFilterTrainee()** as arguments  
 7. In **onFilterTrainee()** in **ViewTrainee**
      1. Pass **year**, **batch** as parameters to **onFilterTrainee** method
