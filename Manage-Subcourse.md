@@ -46,8 +46,8 @@
 
 
 ## Sequence Diagram:
+[![onload](![onloadManageSubcourse](https://user-images.githubusercontent.com/63391496/85262193-1260a980-b48b-11ea-9055-bf98a55a8690.png))]
 
-![onload](http://www.plantuml.com/plantuml/png/dPHDRzim38Rl-HL4Bkw0h2rsr82XRRAF3Uqm8CSk1yQM7I6oPEXZRHValqyqXQGn6Xyce8gazoNvgBHzumEw45iDrcYBrGCQREGohaiRdPUJ2Ue0SwtABGmaU90cJY2DfQhamk6JTF3-q-kTI4cNKiioaFUYu0nmI56yUoF-c_B1kfSKt4M_kIYkpaHb7uKCo0IKrlZWOfaClHTr69g67Xf3pzkvdSGWmGUQQ-kW9OSo3R33py2JEwyRfwe51hpiYqXJdGLoIPIZB0jdkuLzCW9yyj8DQjL0s3WRcmrqIVM7S6CJdbFD9e2j3v4WW2yEjWlAqdu7lyqququ5F4BQ0qn_u1-SplhbucvAlokQzcDyNzDTJzYkAWnu2WXd22cMw79a0Y4EWaidEhRc9xPI57C6BMOajDXroZJpNXT5cJMYNgDN9Glpd93mOTVF0BMMpqlrLuhhom_NitmOv7EurQgXND84wGfMzcdUfoL7d_2a-qFFHCeGwF0SS9wpK1dhBDW8sYZSRKazPkUG3LzhohDL11Sb7x7EcFVA1v7BFTBlW1aWUlcvKk5xcN90ZThB6HpbK-EzCbiGS2p5GwTZBWUvrh1E7j7f55vazECeKUixBBVqrI6O4vt-JOFLYWrZRSd5nreptXokHd-hiHVdBePW_-ErvZZ87xp3bfh4v8QVWwfYeafvN6jPYQBl4Hyg_ykf5jsBs55FzX_fq9h-e_yb6dumTdLUxKabJxuH4K_IDBb9KsprFm00)
 
 ##  Event 2 : **onChange**
 
@@ -72,7 +72,7 @@
 10. Populate the Courses and Subcourses from state in Grid component
 
 ## Sequence Diagram:
-![onChange](http://www.plantuml.com/plantuml/png/VP31IWCn48RlVOh_rXRq1Jn8SPMU567n0QR9T3TiEYd9PEkX3-yQrb1gDRTXldmVp2OfHSq7Zo1DJzBnAmbrtEQT2JacNYmmlu_44VUFk0BmWCIUZMAUzp4Sy1p3qOQJt3aPmy08qXQeAKnQhNzfdx9gaCaMn7Xd1YnDaBthSkGbTcLPPTByh5Pha5W8ZQuZPMY0yAVYI1tNnAoU8lNVoqW-axeWRS-iK_RjGb7BuCeXVOFL-QVfveMsNCz3Of7AgXxBaFSxCaELNmbkErjMQC-pDrNnF4Osx4QsS89MIHavEUcGMCkuMl-NsqPdfyPxE6PFoYNKN8Ggd71oseEjKtWd0uhrV3ulDYms7_mN)
+[![onChange](![onchangeManageSubcourse](https://user-images.githubusercontent.com/63391496/85262177-0aa10500-b48b-11ea-83d4-7567a3655ad0.png)]
 
 ##  Event 3 : **onClick**
 
@@ -109,7 +109,7 @@
 5. pass a data along the link
 
 ## Sequence Diagram:
-![onEdit](http://www.plantuml.com/plantuml/png/TOz1QiD034NtSuf_WFG2MPIK4a8NXKB80QOUnH4PQu8bfTUlHQa3nbcEdlxxcfrQ7is7YYRxmlQP9VTqzE-k-QYK4d1I6l7oYWN25XzdUC2kSdS5JN5KbYjOyDOPDq7NgW-oILYcG_ZUvCozZxI_v-ev0iSBaONPyCErGlAT-sm4Qq_N4vwYzRCF4uXZcSgKZE46ElCma29BWLesLxJpem2F1lnLhFvjEThYT2lPvaBTO6OAdbmsKRYoz52oUDAw-J1omHPVxUOrCdQXVsaSlV36Tah0ZgJuK7y1)
+[![onEdit](![onEditManageSubcourse](https://user-images.githubusercontent.com/63391496/85262244-24dae300-b48b-11ea-8203-5073689cfda2.png))]
 
 #  Possibilities:
 ### Event: OnFilter()
