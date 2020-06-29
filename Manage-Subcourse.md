@@ -46,7 +46,7 @@
 
 
 ## Sequence Diagram:
-[![onloadManageSubcourse](https://user-images.githubusercontent.com/63391496/85262193-1260a980-b48b-11ea-9055-bf98a55a8690.png)]
+[![onloadManageSubcourse](https://user-images.githubusercontent.com/63391496/85998819-ef08a200-ba28-11ea-8f23-c47177ffe466.png)]
 
 
 ##  Event 2 : **onChange**
