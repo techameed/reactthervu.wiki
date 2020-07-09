@@ -14,128 +14,313 @@
     Generic Grid component
     @param - props
     props contains config, data object 
-    config: [
-              { 
-                columnName:'selectAll', 
-                doUseCheckBox:true, 
-                checkBoxConfig: 
-                  {
-                    checked:{onChecked},
-                    callBack: onChangeCheckBox,
-                    useForHeader:true
-                  },
-                basicColumnConfig: 
-                  {
-                    flexSize:0.10,
-                    textAlign:'center',
-                  }
-              },
-              {
-                columnName:'Employee Name',
-                mappingColumn:'employeeName',
-                basicColumnConfig: 
-                  {
-                    flexSize:0.20,
-                    textAlign:'center',
-                  }
-              },
-              {
-                columnName:'Year Batch',
-                mappingColumn:'yearBatch',
-                basicColumnConfig: 
-                  {
-                    flexSize:0.20,
-                    textAlign:'center',
-                  }
-              },
-              { 
-                columnName:'Gender',
-                doUseInput:true,
-                inputConfig:
-                  {
-                    type:'radio',
-                    value:'male',
-                    callBack:{onChangeGender},
-                    checked:{checkGender}
-                  },
-                basicColumnConfig: 
-                  {
-                    flexSize:0.10,
-                    textAlign:'center',
-                  }     
-              },
-              {
-                columnName:'evaluator',
-                doUseDropDown:true,
-                dropDownConfig:
-                  {
-                    value:{evaluatorName},
-                    option: ['prabha', 'dinesh', 'karthick'],
-                    callBack:onChangeEvaluator,
-                  }
-                basicColumnConfig: 
-                  {
-                    flexSize:0.20,
-                    textAlign:'center',
-                  }
-              },
-              {
-                columnName:'Action',
-                mappingColumn:'action',
-                isAction:true,
-                actionConfigList:
-                  [
-                    {
-                      useEditIcon: true, 
-                      iconConfig : 
-                        {               
-                          name:   'Edit',
-                          callBack: onEdit,
-                        },
-                      useLink : true,
-                      linkConfig :
-                        {
-                          path : '',
-                          callBack: onEdit,
-                        }
-                    },
-                    {
-                      useEditIcon: true, 
-                      iconConfig : 
-                        {               
-                          name:   'Delete',
-                          callBack: onDelete,
-                        },
-                      useLink : true,
-                      linkConfig :
-                        {
-                          path : '',
-                          callBack: onDelete,
-                        }
-                    },
+     state = {
+      config: [
+          {
+          columnName: 'Employee Name',
+          mappingColumn: 'employeeName',
+          basicColumnConfig:
+          {
+            flexSize: 0.35,
+            textAlign: 'left',
+          }
+        },
+        {
+          columnName: 'Sub Course',
+          mappingColumn: 'subCourse',
+          doUseMultiSelect:true,
+          basicColumnConfig:
+          {
+            flexSize: 0.40,
+            textAlign: 'center',
+          }
+        },
 
-                  ],
-                  basicColumnConfig: 
-                    {
-                      flexSize:0.20,
-                      textAlign:'center',
-                    }
-              }
-         ]
-    
-       data : 
-             [
-               {
-                 employeeName: 'Rocky', 
-                 yearBatch: 2019 B1, 
-               },
-               {
-                 employeeName: 'Nagu',
-                 yearBatch: 2019 B2, 
-               }
-             ]   
       
-     sample usage:  <Grid config={config} data={data} />
+        {
+          columnName: 'Action',
+          mappingColumn: 'action',
+          isAction: true,
+          actionConfigList: [
+            {
+              useEditIcon: true,
+              iconConfig:
+              {
+                name: 'Edit',
+                callBack: this.onEdit,
+              }
+            },
+            {
+              useDeleteIcon: true,
+              iconConfig:
+              {
+                name: 'Delete',
+                callBack: this.onDelete,
+              }
+            },
+          ],
+          basicColumnConfig:
+          {
+            flexSize: 0.30,
+            textAlign: 'center',
+          }
+        }
+      ],
+      data: [
+        {
+          yearBatch: '2019 /B1',
+          employeeId: 10670,
+          employeeName: 'Kalathur Kannama',
+          subCourse:{
+            multiSelectConfig : {
+              disabled:true,
+              placeholder:'select the cource',
+              callBack:this.callBack,
+              optionHeight:'100px',
+
+              options:[
+                {
+                  id:1,
+                  value:'Data Base',
+                  isChecked:true,
+                },
+                {
+                  id:2,
+                  value:'OOPS',
+                  isChecked:true,
+                },
+                {
+                  id:3,
+                  value:'Java',
+                  isChecked:!true
+                },
+                {
+                  id:4,
+                  value:'web service',
+                  isChecked:!true,
+                },
+                {
+                  id:5,
+                  value:'Python',
+                  isChecked:false,
+                },
+                {
+                  id:6,
+                  value:'Kotlin',
+                  isChecked:false,
+                },
+                {
+                  id:7,
+                  value:'HTML',
+                  isChecked:false,
+                },
+                {
+                  id:8,
+                  value:'Java script',
+                  isChecked:false,
+                },
+                {
+                  id:9,
+                  value:'Java script',
+                  isChecked:false,
+                }
+              ],
+            },
+          },
+          status: 'completed',
+          isChecked: false
+        },
+        {
+          yearBatch: '2019 /B1',
+          employeeId: 10671,
+          employeeName: 'Maja Mayandi',
+          subCourse:{
+            doUseMultiSelect:true,
+            multiSelectConfig : {
+              disabled:true,
+              placeholder:'select the cource',
+              callBack:this.callBack,
+              optionHeight:'100px',
+              options:[
+                {
+                  id:1,
+                  value:'Data Base',
+                  isChecked:false,
+                },
+                {
+                  id:2,
+                  value:'OOPS',
+                  isChecked:false,
+                },
+                {
+                  id:3,
+                  value:'Java',
+                  isChecked:true
+                },
+                {
+                  id:4,
+                  value:'web service',
+                  isChecked:true,
+                },
+                {
+                  id:5,
+                  value:'Python',
+                  isChecked:false,
+                },
+                {
+                  id:6,
+                  value:'Kotlin',
+                  isChecked:false,
+                },
+                {
+                  id:7,
+                  value:'HTML',
+                  isChecked:false,
+                },
+                {
+                  id:8,
+                  value:'Java script',
+                  isChecked:false,
+                },
+                {
+                  id:9,
+                  value:'Java script',
+                  isChecked:false,
+                }
+              ],
+            },
+          },  
+                  status: 'completed',
+          isChecked: false
+        },
+        {
+          yearBatch: '2019 /B1',
+          employeeId: 10672,
+          employeeName: 'Nettah Koku',
+          doUseMultiSelect:true,
+          subCourse:{
+            multiSelectConfig : {
+              disabled:true,
+              callBack:this.callBack,
+              optionHeight:'100px',
+
+              options:[
+                {
+                  id:1,
+                  value:'Data Base',
+                  isChecked:false,
+                },
+                {
+                  id:2,
+                  value:'OOPS',
+                  isChecked:false,
+                },
+                {
+                  id:3,
+                  value:'Java',
+                  isChecked:false
+                },
+                {
+                  id:4,
+                  value:'web service',
+                  isChecked:false,
+                },
+                {
+                  id:5,
+                  value:'Python',
+                  isChecked:true,
+                },
+                {
+                  id:6,
+                  value:'Kotlin',
+                  isChecked:true,
+                },
+                {
+                  id:7,
+                  value:'HTML',
+                  isChecked:false,
+                },
+                {
+                  id:8,
+                  value:'Java script',
+                  isChecked:false,
+                },
+                {
+                  id:9,
+                  value:'Java script',
+                  isChecked:false,
+                }
+              ],
+            },
+          },          status: 'completed',
+          isChecked: false
+        },
+        {
+          yearBatch: '2019 /B1',
+          employeeId: 10680,
+          employeeName: 'Mars',
+          doUseMultiSelect:true,
+          subCourse:{
+            multiSelectConfig : {
+              disabled:true,
+              callBack:this.callBack,
+              optionHeight:'100px',
+
+              options:[
+                {
+                  id:1,
+                  value:'Data Base',
+                  isChecked:false,
+                },
+                {
+                  id:2,
+                  value:'OOPS',
+                  isChecked:false,
+                },
+                {
+                  id:3,
+                  value:'Java',
+                  isChecked:!false
+                },
+                {
+                  id:4,
+                  value:'web service',
+                  isChecked:false,
+                },
+                {
+                  id:5,
+                  value:'Python',
+                  isChecked:true,
+                },
+                {
+                  id:6,
+                  value:'Kotlin',
+                  isChecked:true,
+                },
+                {
+                  id:7,
+                  value:'HTML',
+                  isChecked:false,
+                },
+                {
+                  id:8,
+                  value:'Java script',
+                  isChecked:false,
+                },
+                {
+                  id:9,
+                  value:'Java script',
+                  isChecked:false,
+                }
+              ],
+            },
+          },          status: 'completed',
+          isChecked: false
+        },
+      ]
+    }
+      
+     sample usage:  <Grid config={state.config} data={state.data} />
         
 ### Implementation:
 
